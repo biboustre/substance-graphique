@@ -1,0 +1,28 @@
+import React from "react";
+import Link from "next/link";
+
+interface ButtonProps {
+  children: React.ReactNode;
+  href?: string;
+  onClick?: () => void;
+  className?: string;
+}
+
+const Btn: React.FC<ButtonProps> = ({
+  href,
+  onClick,
+  children,
+  className,
+}) => {
+  return href ? (
+    <Link href={href} className={className}>
+      {children}
+    </Link>
+  ) : (
+    <button onClick={onClick} className={className}>
+      {children}
+    </button>
+  );
+};
+
+export default Btn;

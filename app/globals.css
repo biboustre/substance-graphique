@@ -2,3 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+
+
+body{
+  background-color:rgb(16, 36, 36);
+}
+
+
+/* ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
+@keyframes gradient-scroll {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.btn-gradient {
+  background: linear-gradient(270deg, #ff7e5f, #feb47b, #ff7e5f);
+  background-size: 400% 400%;
+}
+
+.btn-gradient:hover {
+  animation: gradient-scroll 3s linear infinite;
+}
+
+
+/* ANIMATION OUVERTURE/FERMETURE MENU */
+.navHeader {
+  transition: transform 0.5s ease-in-out;
+  transform: translateX(100%);
+}
+
+.nav-open {
+  transform: translateX(0);
+}
+
+.nav-close {
+  transform: translateX(100%);
+}
