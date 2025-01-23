@@ -1,10 +1,9 @@
-// import React, { useEffect, useState } from 'react';
 import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
 
 interface NavHeaderProps {
   isOpen: boolean;
-  toggleMenu: () => void;
+  closeMenu: () => void;
 }
 
 const links = [
@@ -19,15 +18,15 @@ const links = [
   { number: "09", href: "/faq", text: "faq" },
 ];
 
-const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, toggleMenu }) => {
+const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   return (
     <nav
-      className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-50 navHeader ${
+      className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-20 navHeader ${
         isOpen ? "nav-open" : "nav-close"
       }`}
     >
       <Btn
-        onClick={toggleMenu}
+        onClick={closeMenu}
         className="absolute top-4 right-4 text-white focus:outline-none"
       >
         <svg
@@ -46,9 +45,9 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, toggleMenu }) => {
         </svg>
       </Btn>
 
-      <ul className="text-white text-6xl uppercase space-y-4">
+      <ul className="text-white text-6xl uppercase flex flex-col gap-4">
         {links.map((link) => (
-          <li key={link.number} className="relative flex items-center justify-center">
+          <li key={link.number} className="relative flex items-center justify-center font-bigNoodle">
             <Link href={link.href} className="flex items-center">
                 <span className="text-2xl transform -translate-y-1/2">{link.number}</span>
                 <span className="ml-6">{link.text}</span>

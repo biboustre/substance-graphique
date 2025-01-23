@@ -1,19 +1,21 @@
-import Btn from "@/app/components/atoms/buttons/Btn";
 import React from "react";
 
 interface HamburgerButtonProps {
   isOpen: boolean;
-  onClick: () => void;
+  onMouseEnter: () => void;
   className?: string;
 }
 
 const HamburgerBtn: React.FC<HamburgerButtonProps> = ({
-  onClick,
+  onMouseEnter,
   className,
   isOpen,
 }) => {
   return (
-    <Btn onClick={onClick} className={className}>
+    <button
+      onMouseEnter={onMouseEnter}
+      className={`focus:outline-none ${className}`}
+    >
       {isOpen ? (
         <svg
           className="w-6 h-6"
@@ -36,7 +38,7 @@ const HamburgerBtn: React.FC<HamburgerButtonProps> = ({
           <div className="h-1 w-4 bg-slate-100"></div>
         </section>
       )}
-    </Btn>
+    </button>
   );
 };
 

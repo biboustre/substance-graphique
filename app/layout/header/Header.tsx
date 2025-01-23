@@ -1,21 +1,24 @@
 "use client";
 
-import Image from "next/image";
-import React, { useState } from "react";
-import "../../../app/globals.css";
-import HamburgerBtn from "@/app/features/hamburgerMenu/HamburgerBtn";
+import { useState } from "react";
 import NavHeader from "@/app/components/molecules/navigations/NavHeader";
 import Btn from "@/app/components/atoms/buttons/Btn";
+import HamburgerBtn from "@/app/features/hamburgerMenu/HamburgerBtn";
+import Image from "next/image";
 
-export default function Header() {
+const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const toggleMenu = () => {
-    setIsOpen(!isOpen);
+  const handleMouseEnter = () => {
+    setIsOpen(true);
+  };
+
+  const closeMenu = () => {
+    setIsOpen(false);
   };
 
   return (
-    <header className="p-5 flex justify-between items-center">
+    <header className="fixed z-20 w-full p-5 flex justify-between items-center bg-transparent">
       <section>
         <figure className="flex items-center">
           <Image
@@ -23,13 +26,13 @@ export default function Header() {
             alt="logo"
             width={100}
             height={100}
+            className="relative z-50"
           />
           <Image
             src="/images/logo/img-substance.webp"
             alt="logo"
             width={250}
             height={100}
-            className="h-16"
           />
         </figure>
       </section>
@@ -47,12 +50,14 @@ export default function Header() {
         <section className="rounded-full bg-blue-500 p-4 bg-fuchsia-950 bg-opacity-60">
           <HamburgerBtn
             isOpen={isOpen}
-            onClick={toggleMenu}
-            className="text-white focus:outline-none"
+            onMouseEnter={handleMouseEnter}
+            className="text-white focus:outline-none h-full"
           />
-          <NavHeader isOpen={isOpen} toggleMenu={toggleMenu} />
+          <NavHeader isOpen={isOpen} closeMenu={closeMenu} />
         </section>
       </section>
     </header>
   );
-}
+};
+
+export default Header;

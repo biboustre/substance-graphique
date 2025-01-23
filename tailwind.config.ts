@@ -12,6 +12,11 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
+      fontFamily: {
+        bigNoodle: ['Big Noodle Titling', 'sans-serif'],
+        montserrat: ['Montserrat', 'sans-serif'],
+        ubuntu: ['Ubuntu', 'sans-serif'],
+      },
     },
   },
   plugins: [],
