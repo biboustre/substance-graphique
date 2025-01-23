@@ -20,7 +20,7 @@ const BannerHomeMidMain: React.FC<BannerTopMainProps> = ({
   href = "",
 }) => {
   return (
-    <section className="relative h-[70vh] w-full">
+    <section className="relative h-[100vh] w-full xl:h-[70vh]">
       <Image
         src={bgSrc}
         alt="Background Image"
@@ -38,14 +38,16 @@ const BannerHomeMidMain: React.FC<BannerTopMainProps> = ({
           </h1>
           <hr className=" w-full border-t-2 border-white" />
           <h2 className="text-3xl md:text-4xl">{subtitle}</h2>
-          <p className="mt-4 text-[20px]">{text}</p>
+          <p className="mt-4 text-[20px] xl:text-[25px] xl:pt-10">{text}</p>
           {href && (
-            <Btn
-              href={href}
-              className="mx-auto md:self-start mt-6 px-4 py-2 border-2 text-center text-white rounded-full w-32 "
-            >
-              <span>Voir plus</span>
-            </Btn>
+            <div className="flex justify-center md:justify-start mt-6">
+              <Btn
+                href={href}
+                className="px-4 py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40"
+              >
+                <span>Voir plus</span>
+              </Btn>
+            </div>
           )}
         </section>
 
@@ -69,4 +71,3 @@ const BannerHomeMidMain: React.FC<BannerTopMainProps> = ({
 
 export default BannerHomeMidMain;
 
-// md:pt-10 md:pl-16 xl:pt-20 xl:pl-20

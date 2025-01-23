@@ -28,10 +28,6 @@
 }
 
 
-body{
-  background-color:rgb(16, 36, 36);
-}
-
 
 /* ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
