@@ -1,4 +1,4 @@
-import BannerHomeMidMain from "./components/molecules/banner/BannerHomeMidMain";
+import BannerHomeMidMain from "./components/molecules/bannerMainNative/BannerHomeMidMain";
 import BannerHomeTopMain from "./components/molecules/banner/BannerHomeTopMain";
 
 function Home() {
