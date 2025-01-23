@@ -33,12 +33,13 @@ const Header: React.FC = () => {
             alt="logo"
             width={250}
             height={100}
+            className="hidden md:block"
           />
         </figure>
       </section>
 
       <section className="flex items-center gap-5">
-        <Btn className="btn-gradient text-white flex items-center h-16 rounded-full px-5 font-bold gap-3">
+        <Btn className="btn-gradient text-white flex items-center h-16 rounded-full px-5 font-bold gap-3 hidden md:flex">
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"
