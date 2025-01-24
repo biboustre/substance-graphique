@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import BannerHomeMidMain from "./components/molecules/bannerMainNative/BannerHomeMidMain";
+import SectionBannerNative from "./components/molecules/sectionBannerNative/SectionBannerNative";
 import BannerHomeTopMain from "./components/molecules/banner/BannerHomeTopMain";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
 
@@ -36,7 +36,7 @@ const Home: React.FC = () => {
         videoSrc="/videos/bannerHome.mp4"
       />
       {banners.map((banner) => (
-        <BannerHomeMidMain
+        <SectionBannerNative
           key={banner.id}
           bgSrc={banner.bgSrc}
           imgSrc={banner.imgSrc}

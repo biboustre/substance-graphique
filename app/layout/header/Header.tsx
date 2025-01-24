@@ -18,7 +18,7 @@ const Header: React.FC = () => {
   };
 
   return (
-    <header className="fixed z-20 w-full p-5 flex justify-between items-center bg-transparent">
+    <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
       <section>
         <figure className="flex items-center">
           <Image
