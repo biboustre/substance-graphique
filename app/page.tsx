@@ -1,7 +1,33 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
 import BannerHomeMidMain from "./components/molecules/bannerMainNative/BannerHomeMidMain";
 import BannerHomeTopMain from "./components/molecules/banner/BannerHomeTopMain";
+import { SectionBannerData } from "./data/dataSectionBannerNative";
 
-function Home() {
+ interface BannerDataProps {
+  id: number;
+  bgSrc: string;
+  imgSrc: string;
+  title: string;
+  subtitle: string;
+  text: string;
+  href: string;
+}
+
+const Home: React.FC = () => {
+  const [banners, setBanners] = useState<BannerDataProps[]>([]);
+
+  useEffect(() => {
+    // Simuler un appel API en récupérant les données du fichier local
+    const fetchData = async () => {
+      const data: BannerDataProps[] = SectionBannerData;
+      setBanners(data);
+    };
+
+    fetchData();
+  }, []);
+
   return (
     <>
       <BannerHomeTopMain
@@ -9,16 +35,19 @@ function Home() {
         text="l'alchimie de l'image"
         videoSrc="/videos/bannerHome.mp4"
       />
-      <BannerHomeMidMain
-        bgSrc="/images/img-pages/native/backgroundIdentite.webp"
-        title="identité"
-        subtitle="l'alchimie de l'image"
-        text="l'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'imagel'alchimie de l'image"
-        href="/services"
-        imgSrc="/images/img-pages/native/identité.webp"
-      />
+      {banners.map((banner) => (
+        <BannerHomeMidMain
+          key={banner.id}
+          bgSrc={banner.bgSrc}
+          imgSrc={banner.imgSrc}
+          title={banner.title}
+          subtitle={banner.subtitle}
+          text={banner.text}
+          href={banner.href}
+        />
+      ))}
     </>
   );
-}
+};
 
 export default Home;
