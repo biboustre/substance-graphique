@@ -17,6 +17,8 @@ const Header: React.FC = () => {
     setIsOpen(false);
   };
 
+
+
   return (
     <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
       <section>
@@ -33,7 +35,7 @@ const Header: React.FC = () => {
             alt="logo"
             width={250}
             height={100}
-            className="hidden md:block"
+            className="hidden md:block transition-opacity duration-300"
           />
         </figure>
       </section>

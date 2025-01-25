@@ -1,5 +1,5 @@
 import Image from "next/image";
-import React from "react";
+// import React, { useRef, useEffect } from "react";
 
 interface BannerTopMainProps {
   imgSrc?: string;
@@ -7,6 +7,7 @@ interface BannerTopMainProps {
   text?: string;
   videoSrc?: string;
   classNameDescription?: string;
+  setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
 const BannerHomeTopMain: React.FC<BannerTopMainProps> = ({
@@ -16,6 +17,8 @@ const BannerHomeTopMain: React.FC<BannerTopMainProps> = ({
   classNameDescription = "",
   videoSrc = "",
 }) => {
+  
+
   return (
     <section className="relative h-screen w-full">
       {videoSrc ? (
@@ -27,7 +30,6 @@ const BannerHomeTopMain: React.FC<BannerTopMainProps> = ({
           className="absolute inset-0 w-full h-full object-cover z-0"
         >
           <source src={videoSrc} type="video/mp4" />
-          Your browser does not support the video tag.
         </video>
       ) : (
         <Image

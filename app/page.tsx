@@ -1,11 +1,13 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import SectionBannerNative from "./components/molecules/sectionBannerNative/SectionBannerNative";
+import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerHomeTopMain from "./components/molecules/banner/BannerHomeTopMain";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
+import SectionCitation from "./components/molecules/sectionsNative/sectionCitation/SectionCitation";
+import ComportementSubstance from "./components/molecules/sectionsNative/comportementSubtance/ComportementSubstance";
 
- interface BannerDataProps {
+interface BannerDataProps {
   id: number;
   bgSrc: string;
   imgSrc: string;
@@ -46,6 +48,8 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
+      <SectionCitation />
+      <ComportementSubstance />
     </>
   );
 };

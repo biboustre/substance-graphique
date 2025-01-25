@@ -37,7 +37,7 @@
 // export default NativeSectionText;
 
 import React from "react";
-import Btn from "../../atoms/buttons/Btn";
+import Btn from "../../../atoms/buttons/Btn";
 
 interface NativeSectionTextProps {
   title: string;
