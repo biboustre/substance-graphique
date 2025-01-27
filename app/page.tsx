@@ -2,10 +2,13 @@
 
 import React, { useEffect, useState } from "react";
 import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
-import BannerHomeTopMain from "./components/molecules/banner/BannerHomeTopMain";
+import BannerHome from "./components/molecules/banner/BannerHome";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
 import SectionCitation from "./components/molecules/sectionsNative/sectionCitation/SectionCitation";
 import ComportementSubstance from "./components/molecules/sectionsNative/comportementSubtance/ComportementSubstance";
+import RetourExperiences from "./components/molecules/sectionsNative/retourExperiences/RetourExperiences";
+import ReferencesSection from "./components/molecules/sectionsNative/references/ReferencesSection";
+import dataTextes from "./data/dataTextes";
 
 interface BannerDataProps {
   id: number;
@@ -32,10 +35,10 @@ const Home: React.FC = () => {
 
   return (
     <>
-      <BannerHomeTopMain
-        title="le laboratoire qui détient votre identité visuelle"
-        text="l'alchimie de l'image"
-        videoSrc="/videos/bannerHome.mp4"
+      <BannerHome
+        title={dataTextes.home.banner.title}
+        text={dataTextes.home.banner.text}
+        videoSrc={dataTextes.home.banner.videoSrc}
       />
       {banners.map((banner) => (
         <SectionBannerNative
@@ -48,8 +51,10 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
-      <SectionCitation />
+      <SectionCitation text={dataTextes.home.citation.text} />
       <ComportementSubstance />
+      <RetourExperiences />
+      <ReferencesSection />
     </>
   );
 };

@@ -1,63 +1,28 @@
-"use client";
-
-import Image from "next/image";
-import React, { useEffect, useRef } from "react";
+import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
+import Image from "next/image";
+import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 
-function ComportementSubstance() {
+const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      if (sectionRef.current) {
-        const rect = sectionRef.current.getBoundingClientRect();
-        const offset = window.scrollY - rect.top;
-        const maxOffset = rect.height - 50; // Limite de déplacement à 20px avant la fin de la section
-        const y = Math.min(offset * 0, maxOffset * 0); // Limite le déplacement
-        controls.start({ y: -y }); // Défilement vers le haut
-      }
-    };
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          window.addEventListener("scroll", handleScroll);
-          controls.start({ y: 0 }); // Réinitialiser la position à 0 lorsqu'elle est visible
-        } else {
-          window.removeEventListener("scroll", handleScroll);
-          controls.start({ y: 100 }); // Initialiser la position en bas lorsqu'elle n'est pas visible
-        }
-      },
-      { threshold: 0.1 }
-    );
-
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
-
-    return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
-      }
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, [controls]);
+  useScrollAnimation(sectionRef, controls);
 
   return (
     <section
-      className="h-screen relative xl:h-[80vh] overflow-hidden"
+      className=" relative h-[1500px] md:h-[80vh] overflow-hidden"
       ref={sectionRef}
     >
-      <motion.div className="w-full h-full" style={{ willChange: "transform" }}>
+      <motion.div className="size-full" style={{ willChange: "transform" }}>
         <Image
           src="/images/native/bg-comportement-substance.webp"
-          alt="Background Image"
+          alt="Background Image Desktop"
           layout="fill"
           objectFit="cover"
           quality={80}
           loading="lazy"
-          className="z-0"
+          className=""
         />
       </motion.div>
       <motion.section
@@ -65,7 +30,7 @@ function ComportementSubstance() {
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-20"
+        className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-28"
       >
         <section className="text-white flex flex-col gap-4 pt-20">
           <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle">
@@ -75,7 +40,17 @@ function ComportementSubstance() {
             Du concept à la création, nous maîtrisons la formule
           </h2>
         </section>
-        <figure>
+        <figure className="flex flex-col items-center h-auto">
+          {/* Image pour mobile */}
+          <Image
+            src="/images/native/comportement-substance-mobile.webp"
+            alt="Background Image Mobile"
+            height={500}
+            width={500}
+            quality={80}
+            loading="lazy"
+            className="block lg:hidden z-0"
+          />
           <Image
             src="/images/native/img-comportement-substance.webp"
             alt="image"
@@ -83,19 +58,29 @@ function ComportementSubstance() {
             width={500}
             quality={80}
             loading="lazy"
-            className=""
+            className="hidden lg:block z-0"
           />
-          <figcaption className="text-white text-center flex gap-4">
-            <p>analyse</p>
-            <p>think</p>
-            <p>create</p>
-            <p>result</p>
-            <p>finish</p>
+          <figcaption className="hidden md:flex text-white text-center gap-4 mt-4">
+            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
+              analyse
+            </p>
+            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
+              think
+            </p>
+            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
+              create
+            </p>
+            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
+              result
+            </p>
+            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
+              finish
+            </p>
           </figcaption>
         </figure>
       </motion.section>
     </section>
   );
-}
+};
 
 export default ComportementSubstance;

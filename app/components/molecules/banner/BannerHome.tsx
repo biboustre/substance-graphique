@@ -10,7 +10,7 @@ interface BannerTopMainProps {
   setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
-const BannerHomeTopMain: React.FC<BannerTopMainProps> = ({
+const BannerHome: React.FC<BannerTopMainProps> = ({
   imgSrc = "",
   title,
   text = "",
@@ -58,4 +58,4 @@ const BannerHomeTopMain: React.FC<BannerTopMainProps> = ({
   );
 };
 
-export default BannerHomeTopMain;
+export default BannerHome;
