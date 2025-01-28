@@ -9,6 +9,7 @@ import ComportementSubstance from "./components/molecules/sectionsNative/comport
 import RetourExperiences from "./components/molecules/sectionsNative/retourExperiences/RetourExperiences";
 import ReferencesSection from "./components/molecules/sectionsNative/references/ReferencesSection";
 import dataTextes from "./data/dataTextes";
+import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
 
 interface BannerDataProps {
   id: number;
@@ -24,7 +25,6 @@ const Home: React.FC = () => {
   const [banners, setBanners] = useState<BannerDataProps[]>([]);
 
   useEffect(() => {
-    // Simuler un appel API en récupérant les données du fichier local
     const fetchData = async () => {
       const data: BannerDataProps[] = SectionBannerData;
       setBanners(data);
@@ -55,6 +55,7 @@ const Home: React.FC = () => {
       <ComportementSubstance />
       <RetourExperiences />
       <ReferencesSection />
+      <PotentielProjet />
     </>
   );
 };

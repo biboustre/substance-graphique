@@ -1,42 +1,225 @@
 const dataTextes = {
-    home: {
-      banner: {
-        title: "le laboratoire qui détient votre identité visuelle",
-        text: "l'alchimie de l'image",
-        videoSrc: "/videos/bannerHome.mp4",
-      },
-      citation: {
-        text: `"Le design graphique de qualité est l'alchimie harmonieuse
+  home: {
+    banner: {
+      title: "le laboratoire qui détient votre identité visuelle",
+      text: "l'alchimie de l'image",
+      videoSrc: "/videos/bannerHome.mp4",
+    },
+    citation: {
+      text: `"Le design graphique de qualité est l'alchimie harmonieuse
         où la science du détail rencontre l'art de l'innovation,
         dans le laboratoire créatif de l'imagination"`,
-        src: "native/aptitudes-background.webp",
-      },
+      src: "native/aptitudes-background.webp",
     },
-    sections: {
-      comportementSubstance: {
-        title: "comportement de la substance",
-        subtitle: "Du concept à la création, nous maîtrisons la formule",
-        images: {
-          mobile: "/images/native/comportement-substance-mobile.webp",
-          desktop: "/images/native/img-comportement-substance.webp",
+    comportementSubstance: {
+      title: "comportement de la substance",
+      subtitle: "Du concept à la création, nous maîtrisons la formule",
+      images: {
+        mobile: "/images/native/comportement-substance-mobile.webp",
+        desktop: "/images/native/img-comportement-substance.webp",
+      },
+      figcaption: ["analyse", "think", "create", "result", "finish"],
+    },
+    retourExperiences: {
+      title: "Retour d'expériences",
+      textes: [
+        {
+          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
         },
-        figcaption: [
-          "analyse",
-          "think",
-          "create",
-          "result",
-          "finish",
-        ],
-      },
-      retourExperiences: {
-        title: "Retour d'expériences",
-        // Ajoutez d'autres textes spécifiques à cette section
-      },
-      references: {
-        title: "Références",
-        // Ajoutez d'autres textes spécifiques à cette section
-      },
+        {
+          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
+        },
+        {
+          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
+        },
+      ]
     },
-  };
-  
-  export default dataTextes;
+    references: {
+      title: "Références",
+      images: [
+        {
+          src: "/images/collaborateurs/collabo design webp/Yushi thai.webp",
+          href: "/page1",
+          alt: "Yushi Thai",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Wokai.webp",
+          href: "/page2",
+          alt: "Wokai",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Wasat.webp",
+          href: "/page3",
+          alt: "Wasat",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/So smash.webp",
+          href: "/page4",
+          alt: "So Smash",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Smash world.webp",
+          href: "/page5",
+          alt: "Smash World",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/safinel.webp",
+          href: "/page6",
+          alt: "Safinel",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Roar.webp",
+          href: "/page7",
+          alt: "Roar",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/objectif code - Copie.webp",
+          href: "/page8",
+          alt: "Objectif Code",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/nonnomino.webp",
+          href: "/page9",
+          alt: "Nonnomino",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/No name kitchen logo.webp",
+          href: "/page10",
+          alt: "No Name Kitchen",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/mille vertus.webp",
+          href: "/page11",
+          alt: "Mille Vertus",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Maro sushi.webp",
+          href: "/page12",
+          alt: "Maro Sushi",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/logo pke wave.webp",
+          href: "/page13",
+          alt: "PKE Wave",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/logo alpha burger.webp",
+          href: "/page14",
+          alt: "Alpha Burger",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/lgo o braisé.webp",
+          href: "/page15",
+          alt: "O Braisé",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Le rital.webp",
+          href: "/page16",
+          alt: "Le Rital",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Le noon.webp",
+          href: "/page17",
+          alt: "Le Noon",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Le club.webp",
+          href: "/page18",
+          alt: "Le Club",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/La capuche.webp",
+          href: "/page19",
+          alt: "La Capuche",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/KoulWay.webp",
+          href: "/page20",
+          alt: "KoulWay",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/kitcch.webp",
+          href: "/page21",
+          alt: "Kitcch",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Jonathan Blanc.webp",
+          href: "/page22",
+          alt: "Jonathan Blanc",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/idrissi.webp",
+          href: "/page23",
+          alt: "Idrissi",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/housse of naan.webp",
+          href: "/page24",
+          alt: "House of Naan",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Ginga night.webp",
+          href: "/page25",
+          alt: "Ginga Night",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/G sushi.webp",
+          href: "/page26",
+          alt: "G Sushi",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Damani.webp",
+          href: "/page27",
+          alt: "Damani",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/CP.webp",
+          href: "/page28",
+          alt: "CP",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Chicken's.webp",
+          href: "/page29",
+          alt: "Chicken's",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/boucherie les saveurs.webp",
+          href: "/page30",
+          alt: "Boucherie Les Saveurs",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/bao bae.webp",
+          href: "/page31",
+          alt: "Bao Bae",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Assaa oud.webp",
+          href: "/page32",
+          alt: "Assaa Oud",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/APS.webp",
+          href: "/page33",
+          alt: "APS",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/216 District.webp",
+          href: "/page34",
+          alt: "216 District",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/Iksiir.webp",
+          href: "/page35",
+          alt: "Iksiir",
+        },
+        {
+          src: "/images/collaborateurs/collabo design webp/cod n go logo.webp",
+          href: "/page36",
+          alt: "Cod N Go",
+        },
+      ],
+    },
+  },
+};
+
+export default dataTextes;

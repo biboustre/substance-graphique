@@ -1,63 +1,108 @@
 import React from "react";
-import Slider from "react-slick";
+import Slider, { Settings } from "react-slick"; // librairie react pour carousel ainsi que les settings
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Image from "next/image";
+import Link from "next/link";
 
-interface CarrouselProps {
-  images: string[];
+interface ImageData {
+  src: string;
+  href?: string;
+  alt: string;
 }
 
-const Carrousel: React.FC<CarrouselProps> = ({ images }) => {
-  const settings = {
+interface CarrouselProps {
+  images?: ImageData[];
+  texts?: string[];
+  settings?: Settings;
+}
+
+const Carrousel: React.FC<CarrouselProps> = ({ images, settings, texts }) => {
+  // paramtres par default du comportement du carousel
+  const defaultSettings = {
     dots: true,
     infinite: true,
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
     autoplay: true,
-    autoplaySpeed: 3000,
-    arrows: true,
+    autoplaySpeed: 2000,
+    arrows: false,
     centerMode: true,
     centerPadding: "30%",
     responsive: [
       {
-        breakpoint: 600, // Taille md
-        settings: {},
+        // breakpoint: 600,
       },
     ],
   };
 
+  const mergedSettings = { ...defaultSettings, ...settings };
+
   return (
     <>
-      <Slider {...settings} className="w-full">
-        {images.map((image, index) => (
-          <div key={index} className="">
-            <figure className="h-[400px] w-full flex justify-center items-center">
-              <Image
-                src={image}
-                alt={`Slide ${index}`}
-                width={300}
-                height={300}
-              />
-            </figure>
-          </div>
-        ))}
+      <Slider {...mergedSettings}>
+        {images &&
+          images.map((image, index) => (
+            <section key={index} className="px-2">
+              {image.src ? (
+                image.href ? (
+                  <Link
+                    href={image.href}
+                    className=" h-[400px] w-full flex justify-center items-center"
+                  >
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={300}
+                      height={300}
+                      className="object-cover"
+                    />
+                  </Link>
+                ) : (
+                  <section className=" h-[400px] w-full flex justify-center items-center">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={300}
+                      height={300}
+                      className="object-cover"
+                    />
+                  </section>
+                )
+              ) : null}
+            </section>
+          ))}
+        {texts &&
+          texts.map((text, index) => (
+            <section
+              key={index}
+              className="px-10 w-full flex justify-center items-center text-center"
+            >
+              <p className="text-white text-2xl">{text}</p>
+            </section>
+          ))}
       </Slider>
+
+      {/* Pour styliser les classe de la librairie react-slick */}
       <style jsx global>{`
-        .slick-center figure {
+        .slick-center p {
           opacity: 1 !important;
           transform: scale(1) !important;
         }
-        .slick-slide figure {
+        .slick-slide p {
           opacity: 0.4;
           transform: scale(0.8);
         }
         .slick-dots li button:before {
           color: white;
         }
-          .slick-dots li.slick-active button:before {
+        .slick-dots li.slick-active button:before {
           color: white !important;
+        }
+
+        .slick-slider {
+          padding-bottom: 70px;
         }
 
         @media (max-width: 600px) {

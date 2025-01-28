@@ -35,7 +35,7 @@ interface NativeSectionImgProps {
   altText: string;
 }
 
-const NativeSectionImg: React.FC<NativeSectionImgProps> = ({ imgSrc, altText }) => {
+const imgSectionNative: React.FC<NativeSectionImgProps> = ({ imgSrc, altText }) => {
   return (
     <section className="flex justify-center items-center w-full h-[30%] md:w-1/2 md:h-full lg:p-16">
       <figure className="relative w-full h-full">
@@ -53,4 +53,4 @@ const NativeSectionImg: React.FC<NativeSectionImgProps> = ({ imgSrc, altText }) 
   );
 };
 
-export default NativeSectionImg;
+export default imgSectionNative;
