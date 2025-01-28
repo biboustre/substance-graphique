@@ -15,9 +15,9 @@ const ReferencesSection: React.FC = () => {
     infinite: true, 
     responsive: [
       {
-        breakpoint: 1100,
+        breakpoint: 2000,
         settings: {
-          slidesToShow: 7,
+          slidesToShow: 5,
           centerPadding: "0",
         },
       },
@@ -39,7 +39,7 @@ const ReferencesSection: React.FC = () => {
   };
 
   return (
-    <section className="overflow-hidden h-[70vh] bg-black py-20">
+    <section className="overflow-hidden h-[80vh] bg-black flex flex-col justify-center  py-">
       <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle text-white">
         {title}
       </h1>

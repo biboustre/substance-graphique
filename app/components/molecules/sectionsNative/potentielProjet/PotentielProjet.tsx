@@ -38,24 +38,27 @@ function PotentielProjet() {
             alt="Background Image"
             layout="fill"
             objectFit="cover"
+            objectPosition="left"
             quality={80}
             loading="lazy"
-            className="z-0 "
+            className="z-0"
           />
         )}
-
       </motion.div>
       <motion.section
         initial={{ y: 500 }} // Initialiser la position en bas
         animate={controls} // Animer la section}}
-        className="absolute inset-0 flex flex-col-reverse justify-center max-w-[1900px] mx-auto md:flex-row z-10 text-white w-full sm:px-2 md:px-0"
+        className="absolute inset-0 flex flex-col justify-center items-center text-white w-full h-screen py-20 md:"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
-        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
+        <h1 className="uppercase text-white text-5xl text-center font-bold font-bigNoodle">&quot;libérez le potentiel de votre projet&quot;</h1>
+        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" width="600px" height="600px"/>}
       </motion.section>
     </section>
   );
 }
 
 export default PotentielProjet;
+
+// DEMANDER A 'ISSA DE REDUIRE LA TAILLE DE L'IMAGE BOULE DE PEINTURE

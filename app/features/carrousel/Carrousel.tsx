@@ -106,7 +106,7 @@ const Carousel: React.FC<CarouselProps> = ({ images, settings, texts }) => {
         }
 
         .slick-slider {
-          padding-bottom: 70px;
+          padding-bottom: 120px;
         }
 
         @media (max-width: 600px) {
