@@ -11,13 +11,13 @@ interface ImageData {
   alt: string;
 }
 
-interface CarrouselProps {
+interface CarouselProps {
   images?: ImageData[];
   texts?: string[];
   settings?: Settings;
 }
 
-const Carrousel: React.FC<CarrouselProps> = ({ images, settings, texts }) => {
+const Carousel: React.FC<CarouselProps> = ({ images, settings, texts }) => {
   // paramtres par default du comportement du carousel
   const defaultSettings = {
     dots: true,
@@ -32,7 +32,11 @@ const Carrousel: React.FC<CarrouselProps> = ({ images, settings, texts }) => {
     centerPadding: "30%",
     responsive: [
       {
-        // breakpoint: 600,
+        breakpoint: 800,
+        settings: {
+          slidesToShow: 1,
+          centerPadding: "0",
+        },
       },
     ],
   };
@@ -121,4 +125,4 @@ const Carrousel: React.FC<CarrouselProps> = ({ images, settings, texts }) => {
   );
 };
 
-export default Carrousel;
+export default Carousel;
