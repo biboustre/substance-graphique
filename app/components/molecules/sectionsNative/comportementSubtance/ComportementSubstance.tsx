@@ -9,6 +9,8 @@ const ComportementSubstance: React.FC = () => {
 
   useScrollAnimation(sectionRef, controls);
 
+  const texts = ["analyse", "think", "create", "result", "finish"];
+
   return (
     <section
       className=" relative h-[1500px] md:h-[80vh] overflow-hidden"
@@ -49,7 +51,7 @@ const ComportementSubstance: React.FC = () => {
             width={500}
             quality={80}
             loading="lazy"
-            className="block lg:hidden z-0"
+            className="block md:hidden z-0"
           />
           <Image
             src="/images/native/img-comportement-substance.webp"
@@ -58,25 +60,19 @@ const ComportementSubstance: React.FC = () => {
             width={500}
             quality={80}
             loading="lazy"
-            className="hidden lg:block z-0"
+            className="hidden md:block z-0"
           />
-          <figcaption className="hidden md:flex text-white text-center gap-4 mt-4">
-            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
-              analyse
-            </p>
-            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
-              think
-            </p>
-            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
-              create
-            </p>
-            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
-              result
-            </p>
-            <p className="text-[1em] md:text-[1.25em] lg:text-[1.5em] xl:text-[2em]">
-              finish
-            </p>
-          </figcaption>
+          <motion.figcaption
+            initial={{ y: 200 }}
+            animate={controls}
+            style={{ willChange: "transform" }}
+            transition={{ type: "spring", stiffness: 50, damping: 20 }}
+            className="hidden w-full md:flex text-white justify-center text-center gap-12 mt-4 mr-8 text-2xl px-5"
+          >
+            {texts.map((text, index) => (
+              <p key={index}>{text}</p>
+            ))}
+          </motion.figcaption>
         </figure>
       </motion.section>
     </section>
