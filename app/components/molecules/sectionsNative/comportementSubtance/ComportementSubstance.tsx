@@ -2,14 +2,14 @@ import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import Image from "next/image";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import Btn from "@/app/components/atoms/buttons/Btn";
 
 const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
+  const texts = ["analyse", "think", "create", "result", "finish"];
 
   useScrollAnimation(sectionRef, controls);
-
-  const texts = ["analyse", "think", "create", "result", "finish"];
 
   return (
     <section
@@ -32,9 +32,9 @@ const ComportementSubstance: React.FC = () => {
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-28"
+        className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-36 md:gap-0"
       >
-        <section className="text-white flex flex-col gap-4 pt-20">
+        <section className="text-white flex flex-col gap-4 pt-20 md:pt-10">
           <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle">
             comportement de la substance
           </h1>
@@ -42,38 +42,40 @@ const ComportementSubstance: React.FC = () => {
             Du concept à la création, nous maîtrisons la formule
           </h2>
         </section>
-        <figure className="flex flex-col items-center h-auto">
+        <figure className="flex flex-col items-center h-auto relative">
           {/* Image pour mobile */}
           <Image
             src="/images/native/comportement-substance-mobile.webp"
             alt="Background Image Mobile"
             height={500}
-            width={500}
+            width={400}
             quality={80}
             loading="lazy"
-            className="block md:hidden z-0"
+            className="block sm:hidden z-0"
           />
+          {/* Image desktop */}
           <Image
             src="/images/native/img-comportement-substance.webp"
             alt="image"
-            height={500}
-            width={500}
+            height={900}
+            width={900}
             quality={80}
             loading="lazy"
-            className="hidden md:block z-0"
+            className="hidden sm:block z-0"
           />
           <motion.figcaption
             initial={{ y: 200 }}
             animate={controls}
             style={{ willChange: "transform" }}
             transition={{ type: "spring", stiffness: 50, damping: 20 }}
-            className="hidden w-full md:flex text-white justify-center text-center gap-12 mt-4 mr-8 text-2xl px-5"
+            className="hidden absolute bottom-5 md:bottom-14 w-full sm:flex text-white justify-between text-center md:gap-20 mt-4 md:mr-12 text-2xl px-14 uppercase tracking-widest font-bigNoodle"
           >
             {texts.map((text, index) => (
               <p key={index}>{text}</p>
             ))}
           </motion.figcaption>
         </figure>
+        <Btn href="/contact" className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold">Le processus</Btn>
       </motion.section>
     </section>
   );

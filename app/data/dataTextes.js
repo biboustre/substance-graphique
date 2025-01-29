@@ -5,6 +5,9 @@ const dataTextes = {
       text: "l'alchimie de l'image",
       videoSrc: "/videos/bannerHome.mp4",
     },
+    laboratoireSubstanceGraphique: {
+      texts: [{text:"le laboratoire créatif substance graphique"},],
+    },
     citation: {
       text: `"Le design graphique de qualité est l'alchimie harmonieuse
         où la science du détail rencontre l'art de l'innovation,
@@ -32,7 +35,7 @@ const dataTextes = {
         {
           text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
         },
-      ]
+      ],
     },
     references: {
       title: "Références",

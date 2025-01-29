@@ -10,6 +10,7 @@ import RetourExperiences from "./components/molecules/sectionsNative/retourExper
 import ReferencesSection from "./components/molecules/sectionsNative/references/ReferencesSection";
 import dataTextes from "./data/dataTextes";
 import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
+import LaboratoireCreatif from "./components/molecules/sectionsNative/LaboratoireCreatif";
 
 interface BannerDataProps {
   id: number;
@@ -51,6 +52,7 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
+      <LaboratoireCreatif />
       <SectionCitation text={dataTextes.home.citation.text} />
       <ComportementSubstance />
       <RetourExperiences />

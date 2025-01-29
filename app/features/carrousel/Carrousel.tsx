@@ -15,9 +15,15 @@ interface CarouselProps {
   images?: ImageData[];
   texts?: string[];
   settings?: Settings;
+  className?: string;
 }
 
-const Carousel: React.FC<CarouselProps> = ({ images, settings, texts }) => {
+const Carousel: React.FC<CarouselProps> = ({
+  images,
+  settings,
+  texts,
+  className,
+}) => {
   // paramtres par default du comportement du carousel
   const defaultSettings = {
     dots: true,
@@ -81,7 +87,7 @@ const Carousel: React.FC<CarouselProps> = ({ images, settings, texts }) => {
           texts.map((text, index) => (
             <section
               key={index}
-              className="px-10 w-full flex justify-center items-center text-center"
+              className={`px-10 w-full flex justify-center items-center text-center ${className}`}
             >
               <p className="text-white text-2xl">{text}</p>
             </section>
@@ -108,7 +114,7 @@ const Carousel: React.FC<CarouselProps> = ({ images, settings, texts }) => {
         .slick-slider {
           padding-bottom: 120px;
         }
-
+        
         @media (max-width: 600px) {
           .slick-center figure {
             opacity: 1 !important;
