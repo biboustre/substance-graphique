@@ -24,10 +24,7 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section
-      ref={sectionRef}
-      className="relative h-auto px-2 bg-black py-28"
-    >
+    <section ref={sectionRef} className="relative h-auto px-2 bg-black py-28">
       <motion.section
         className="absolute inset-0 w-full h-full"
         style={{ willChange: "transform" }}
@@ -38,7 +35,7 @@ function SectionCitation({
             alt="Background Image"
             layout="fill"
             objectFit="cover"
-            quality={80}
+            quality={100}
             loading="lazy"
             className="z-10"
           />
