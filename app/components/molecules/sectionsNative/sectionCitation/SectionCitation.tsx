@@ -1,21 +1,33 @@
+"use client";
+
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 import Image from "next/image";
 
 interface SectionCitationProps {
+  title?: string;
   text: string;
   src?: string;
+  children?: React.ReactNode;
 }
 
-function SectionCitation({ text, src = "" }: SectionCitationProps) {
+function SectionCitation({
+  text,
+  src = "",
+  children,
+  title,
+}: SectionCitationProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className="relative h-[80vh] xl:h-[80vh] px-2 bg-black">
+    <section
+      ref={sectionRef}
+      className="relative h-auto px-2 bg-black py-28"
+    >
       <motion.section
         className="absolute inset-0 w-full h-full"
         style={{ willChange: "transform" }}
@@ -33,17 +45,21 @@ function SectionCitation({ text, src = "" }: SectionCitationProps) {
         )}
       </motion.section>
       <motion.section
-        initial={{ y: 100 }} 
+        initial={{ y: 100 }}
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="h-[80vh] xl:h-[80vh]  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10"
+        className="h-auto xl:h-[80vh]  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10"
       >
         <hr className="w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px]" />
+        {title && (
+          <h1 className="text-white text-4xl font-bold sm:text-5xl">{title}</h1>
+        )}
         <p className="text-white text-2xl font-bold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw]">
           {text}
         </p>
         <hr className="w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px]" />
+        {children}
       </motion.section>
     </section>
   );

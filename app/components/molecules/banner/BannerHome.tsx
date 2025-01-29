@@ -1,7 +1,9 @@
 import Image from "next/image";
+import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
 // import React, { useRef, useEffect } from "react";
 
 interface BannerTopMainProps {
+  bgSrc?: string;
   imgSrc?: string;
   title: string;
   text?: string;
@@ -11,16 +13,15 @@ interface BannerTopMainProps {
 }
 
 const BannerHome: React.FC<BannerTopMainProps> = ({
+  bgSrc = "",
   imgSrc = "",
   title,
   text = "",
   classNameDescription = "",
   videoSrc = "",
 }) => {
-  
-
   return (
-    <section className="relative h-screen w-full">
+    <section className="relative h-screen w-full ">
       {videoSrc ? (
         <video
           autoPlay
@@ -33,7 +34,7 @@ const BannerHome: React.FC<BannerTopMainProps> = ({
         </video>
       ) : (
         <Image
-          src={imgSrc}
+          src={bgSrc}
           alt="Background Image"
           layout="fill"
           objectFit="cover"
@@ -42,6 +43,9 @@ const BannerHome: React.FC<BannerTopMainProps> = ({
           loading="lazy"
         />
       )}
+      <figure className="absolute -bottom-72 -right-64 w-[900px] h-[900px] z-0 ">
+        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
+      </figure>
       <section
         className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-white text-center`}
       >
@@ -54,6 +58,7 @@ const BannerHome: React.FC<BannerTopMainProps> = ({
           </p>
         )}
       </section>
+      <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>
     </section>
   );
 };

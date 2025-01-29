@@ -2,7 +2,7 @@ import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import TextSection from "./NativeSectionText";
-import ImageSection from "./NativeSectionImg";
+import ImageSection from "./ImageSection";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 
 interface SectionBannerNativeProps {

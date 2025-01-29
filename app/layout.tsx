@@ -18,7 +18,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <Header />
-        <main className="">{children}</main>
+        <main className="overflow-hidden">{children}</main>
         <Footer />
       </body>
     </html>

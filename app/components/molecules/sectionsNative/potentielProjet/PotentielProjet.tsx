@@ -2,7 +2,7 @@ import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
-import ImageSection from "../../sectionsNative/sectionBannerNative/NativeSectionImg";
+import ImageSection from "../sectionBannerNative/ImageSection";
 
 function PotentielProjet() {
   const controls = useAnimation();
@@ -52,8 +52,17 @@ function PotentielProjet() {
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
-        <h1 className="uppercase text-white text-5xl text-center font-bold font-bigNoodle">&quot;libérez le potentiel de votre projet&quot;</h1>
-        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" width="600px" height="600px"/>}
+        <h1 className="uppercase text-white text-5xl text-center font-bold font-bigNoodle">
+          &quot;libérez le potentiel de votre projet&quot;
+        </h1>
+        {imgSrc && (
+          <ImageSection
+            imgSrc={imgSrc}
+            altText="Image"
+            width="600px"
+            height="600px"
+          />
+        )}
       </motion.section>
     </section>
   );

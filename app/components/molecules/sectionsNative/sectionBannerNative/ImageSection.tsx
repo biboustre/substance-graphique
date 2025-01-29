@@ -49,7 +49,7 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
       className={`flex justify-center items-center w-full h-[30%] md:w-1/2 md:h-full lg:p-16 ${className}`}
       style={{ width, height }}
     >
-      <figure className={`relative size-full `}>
+      <figure className={`relative size-full`}>
         <Image
           src={imgSrc}
           alt={altText}
