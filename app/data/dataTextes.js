@@ -1,12 +1,13 @@
+
 const dataTextes = {
   home: {
     banner: {
       title: "le laboratoire qui détient votre identité visuelle",
       text: "l'alchimie de l'image",
-      videoSrc: "/videos/bannerHome.mp4",
+      videoSrc: "/videos/banner-home.mp4",
     },
     laboratoireSubstanceGraphique: {
-      texts: [{text:"le laboratoire créatif substance graphique"},],
+      texts: [{ text: "le laboratoire créatif substance graphique" }],
     },
     citation: {
       text: `"Le design graphique de qualité est l'alchimie harmonieuse
@@ -220,6 +221,23 @@ const dataTextes = {
           href: "/page36",
           alt: "Cod N Go",
         },
+      ],
+    },
+  },
+  impression: {
+    banner: {
+      title: "l'impression réinventée",
+      bgSrc: "/images/native/impression-background.webp",
+      imgSrc: "/images/native/eclaboussure-impression.webp",
+    },
+    citation: {
+      title: "Votre solution unique pour l'impression de tous vos projets graphiques",
+      textMain: `"Bienvenue dans l’univers de l’impression sur-mesure où chaque détail compte et chaque création prend vie avec une précision inégalée. Nous sommes ravis de vous présenter notre solution d’imprimerie premium, où la créativité et l’expertise se rencontrent pour transformer vos idées en réalisations concrètes et abouties."`,
+      src: "/images/vague-violette.webp",
+      ifnfos: [
+        { number: "+20", text: "l'impression réinventée" },
+        { number: "+900000", text: "l'impression réinventée" },
+        { number: "+250", text: "l'impression réinventée" },
       ],
     },
   },

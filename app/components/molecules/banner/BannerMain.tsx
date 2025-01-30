@@ -2,7 +2,7 @@ import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
 // import React, { useRef, useEffect } from "react";
 
-interface BannerTopMainProps {
+interface BannerMainProps {
   bgSrc?: string;
   imgSrc?: string;
   title: string;
@@ -12,7 +12,7 @@ interface BannerTopMainProps {
   setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
-const BannerHome: React.FC<BannerTopMainProps> = ({
+const BannerMain: React.FC<BannerMainProps> = ({
   bgSrc = "",
   imgSrc = "",
   title,
@@ -63,4 +63,4 @@ const BannerHome: React.FC<BannerTopMainProps> = ({
   );
 };
 
-export default BannerHome;
+export default BannerMain;

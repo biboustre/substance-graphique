@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
-import BannerHome from "./components/molecules/banner/BannerHome";
+import BannerMain from "./components/molecules/banner/BannerMain";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
 import SectionCitation from "./components/molecules/sectionsNative/sectionCitation/SectionCitation";
 import ComportementSubstance from "./components/molecules/sectionsNative/comportementSubtance/ComportementSubstance";
@@ -12,7 +12,7 @@ import dataTextes from "./data/dataTextes";
 import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
 import LaboratoireCreatif from "./components/molecules/sectionsNative/LaboratoireCreatif";
 
-interface BannerDataProps {
+interface BannerSectionDataProps {
   id: number;
   bgSrc: string;
   imgSrc: string;
@@ -23,11 +23,11 @@ interface BannerDataProps {
 }
 
 const Home: React.FC = () => {
-  const [banners, setBanners] = useState<BannerDataProps[]>([]);
+  const [banners, setBanners] = useState<BannerSectionDataProps[]>([]);
 
   useEffect(() => {
     const fetchData = async () => {
-      const data: BannerDataProps[] = SectionBannerData;
+      const data: BannerSectionDataProps[] = SectionBannerData;
       setBanners(data);
     };
 
@@ -36,7 +36,7 @@ const Home: React.FC = () => {
 
   return (
     <>
-      <BannerHome
+      <BannerMain
         title={dataTextes.home.banner.title}
         text={dataTextes.home.banner.text}
         videoSrc={dataTextes.home.banner.videoSrc}

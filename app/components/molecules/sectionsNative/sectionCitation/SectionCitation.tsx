@@ -10,6 +10,7 @@ interface SectionCitationProps {
   text: string;
   src?: string;
   children?: React.ReactNode;
+  className?: string;
 }
 
 function SectionCitation({
@@ -17,6 +18,7 @@ function SectionCitation({
   src = "",
   children,
   title,
+  className,
 }: SectionCitationProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -52,7 +54,7 @@ function SectionCitation({
         {title && (
           <h1 className="text-white text-4xl font-bold sm:text-5xl">{title}</h1>
         )}
-        <p className="text-white text-2xl font-bold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw]">
+        <p className={`text-white text-2xl font-bold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw] ${className}`}>
           {text}
         </p>
         <hr className="w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px]" />
