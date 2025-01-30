@@ -51,7 +51,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       <motion.section
         initial={{ y: 100 }}
         animate={controls}
-        className="absolute inset-0 flex flex-col-reverse justify-center max-w-[1900px] mx-auto md:flex-row z-10 text-white w-full sm:px-2 md:px-0"
+        className="absolute inset-0 flex flex-col-reverse justify-center max-w-[1900px] mx-auto md:flex-row z-10 text-white w-full sm:px-2 md:pl-10 xl:pl-0"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >

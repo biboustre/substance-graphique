@@ -4,6 +4,7 @@ import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 import Image from "next/image";
+import TitleMain from "@/app/components/atoms/TitleMain";
 
 interface SectionCitationProps {
   title?: string;
@@ -52,9 +53,9 @@ function SectionCitation({
       >
         <hr className="w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px]" />
         {title && (
-          <h1 className="text-white text-4xl font-bold sm:text-5xl">{title}</h1>
+          <TitleMain title={title} className="text-white text-3xl font-bold md:text-[50px]" />
         )}
-        <p className={`text-white text-2xl font-bold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw] ${className}`}>
+        <p className={`text-white text-xl font-semibold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw] ${className}`}>
           {text}
         </p>
         <hr className="w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px]" />

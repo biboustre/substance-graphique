@@ -1,4 +1,3 @@
-
 const dataTextes = {
   home: {
     banner: {
@@ -231,7 +230,8 @@ const dataTextes = {
       imgSrc: "/images/native/eclaboussure-impression.webp",
     },
     citation: {
-      title: "Votre solution unique pour l'impression de tous vos projets graphiques",
+      title:
+        "Votre solution unique pour l'impression de tous vos projets graphiques",
       textMain: `"Bienvenue dans l’univers de l’impression sur-mesure où chaque détail compte et chaque création prend vie avec une précision inégalée. Nous sommes ravis de vous présenter notre solution d’imprimerie premium, où la créativité et l’expertise se rencontrent pour transformer vos idées en réalisations concrètes et abouties."`,
       src: "/images/vague-violette.webp",
       ifnfos: [
@@ -240,6 +240,34 @@ const dataTextes = {
         { number: "+250", text: "l'impression réinventée" },
       ],
     },
+    solution: {
+      title: "nous avons la solution",
+      subtitle: "prix trop élevés - délais non respectés - erreur d'impression",
+      text: "Pourquoi Choisir Notre Service d'imprimerie ?",
+      accordéons: [
+        {
+          title: "1. Qualité d'impression supérieure",
+          content:
+            "Nous utilisons les dernières technologies d'impression pour garantir une qualité d'impression supérieure.",
+        },
+        {
+          title: "2. Délais de livraison rapides",
+          content:
+            "Nous respectons les délais de livraison pour que vous puissiez recevoir vos impressions à temps.",
+        },
+        {
+          title: "3. Service client exceptionnel",
+          content:
+            "Notre équipe de service client est là pour vous aider à chaque étape du processus d'impression.",
+        },
+        {
+          title: "4. Prix compétitifs",
+          content:
+            "Nous proposons des prix compétitifs pour que vous puissiez obtenir les meilleurs résultats sans vous ruiner.",
+        },
+      ]
+    },
+    
   },
 };
 

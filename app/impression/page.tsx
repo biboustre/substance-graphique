@@ -3,6 +3,7 @@ import BannerMain from "../components/molecules/banner/BannerMain";
 import SectionCitation from "../components/molecules/sectionsNative/sectionCitation/SectionCitation";
 import dataTextes from "../data/dataTextes";
 import ExperiencesImpression from "../components/molecules/sectionImpression/ExperiencesImpression";
+import TheSolution from "../components/molecules/sectionImpression/LaSolution";
 
 function page() {
   return (
@@ -20,6 +21,7 @@ function page() {
       >
         <ExperiencesImpression />
       </SectionCitation>
+      <TheSolution />
     </>
   );
 }

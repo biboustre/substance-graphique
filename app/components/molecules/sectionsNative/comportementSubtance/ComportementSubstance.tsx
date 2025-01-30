@@ -3,6 +3,7 @@ import { motion, useAnimation } from "framer-motion";
 import Image from "next/image";
 import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 import Btn from "@/app/components/atoms/buttons/Btn";
+import TitleMain from "@/app/components/atoms/TitleMain";
 
 const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
@@ -35,9 +36,7 @@ const ComportementSubstance: React.FC = () => {
         className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-36 md:gap-0"
       >
         <section className="text-white flex flex-col gap-4 pt-20 md:pt-10">
-          <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle">
-            comportement de la substance
-          </h1>
+          <TitleMain title="comportement de la substance" />
           <h2 className="text-center text-xl font-bold">
             Du concept à la création, nous maîtrisons la formule
           </h2>
