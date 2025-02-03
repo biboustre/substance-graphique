@@ -10,7 +10,6 @@ import RetourExperiences from "./components/molecules/sectionsNative/retourExper
 import ReferencesSection from "./components/molecules/sectionsNative/references/ReferencesSection";
 import dataTextes from "./data/dataTextes";
 import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
-import LaboratoireCreatif from "./components/molecules/sectionsNative/laboratoireCréatif/LaboratoireCreatif";
 import ScrollingText from "./features/ScrollingText";
 
 interface BannerSectionDataProps {
