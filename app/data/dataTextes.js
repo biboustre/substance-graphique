@@ -267,6 +267,18 @@ const dataTextes = {
         },
       ]
     },
+    uploadPDF: {
+      text: `"Télécharger notre PDF "Conseil de graphiste" pour vos projets d'impression"`,
+      src: "/images/imprimerie/banniere-pdf.webp",
+    },
+    partenaireIdeal: {
+      title: "Nous Sommes Votre Partenaire Idéal",
+      text: [
+        "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire ; vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.",
+        "Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !"
+      ],
+      src: "/images/imprimerie/goutes.webp",
+    },
     
   },
 };

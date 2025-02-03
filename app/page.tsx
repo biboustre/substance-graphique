@@ -11,6 +11,7 @@ import ReferencesSection from "./components/molecules/sectionsNative/references/
 import dataTextes from "./data/dataTextes";
 import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
 import LaboratoireCreatif from "./components/molecules/sectionsNative/laboratoireCréatif/LaboratoireCreatif";
+import ScrollingText from "./features/ScrollingText";
 
 interface BannerSectionDataProps {
   id: number;
@@ -52,10 +53,10 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
-      <LaboratoireCreatif />
-      <SectionCitation text={dataTextes.home.citation.text} />
+      <ScrollingText text="Votre texte défilant ici" className="bg-black" />
+      <SectionCitation text={dataTextes.home.citation.text} classNameMain="bg-black"/>
       <ComportementSubstance />
-      <RetourExperiences />
+      <RetourExperiences className="bg-black" />
       <ReferencesSection />
       <PotentielProjet />
     </>
