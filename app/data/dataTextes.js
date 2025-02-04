@@ -279,6 +279,11 @@ const dataTextes = {
       ],
       src: "/images/imprimerie/goutes.webp",
     },
+    serviceGraphique: {
+      title: "SERVICES GRAPHIQUES",
+      text:"Nos graphistes chevronnés sont prêts à concevoir ou modifier vos supports de communication pour répondre parfaitement à vos besoins. Que ce soit pour des créations originales ou des ajustements sur des projets existants, nous mettons notre expertise à votre service pour garantir des résultats à la hauteur de vos attentes.",
+      src: "/images/imprimerie/banniere-services.webp",
+    },
     
   },
 };

@@ -4,30 +4,28 @@
 
 /* FONTS */
 @font-face {
-  font-family: 'Big Noodle Titling';
-  src: url('/fonts/big_noodle_titling.ttf') format('truetype');
+  font-family: "Big Noodle Titling";
+  src: url("/fonts/big_noodle_titling.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Montserrat';
+  font-family: "Montserrat";
   font-weight: 700;
-  src: url('/fonts/Montserrat-Bold.ttf') format('truetype');
+  src: url("/fonts/Montserrat-Bold.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Montserrat';
+  font-family: "Montserrat";
   font-weight: 400;
-  src: url('/fonts/Montserrat-Regular.ttf') format('truetype');
+  src: url("/fonts/Montserrat-Regular.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Ubuntu';
+  font-family: "Ubuntu";
   font-style: italic;
   font-weight: 400;
-  src: url('/fonts/Ubuntu-RI.ttf') format('truetype');
+  src: url("/fonts/Ubuntu-RI.ttf") format("truetype");
 }
-
-
 
 /* ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
@@ -48,7 +46,6 @@
   animation: gradient-scroll 3s linear infinite;
 }
 
-
 /* ANIMATION OUVERTURE/FERMETURE MENU */
 .navHeader {
   transition: transform 0.5s ease-in-out;
@@ -63,4 +60,7 @@
   transform: translateX(100%);
 }
 
-
+/* BG-Référence */
+.bg-ref {
+  background-color: rgb(25, 10, 40);
+}

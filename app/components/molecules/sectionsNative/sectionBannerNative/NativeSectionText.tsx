@@ -17,20 +17,20 @@ const NativeSectionText: React.FC<NativeSectionTextProps> = ({
   href,
 }) => {
   return (
-    <section className="relative w-full h-[60%] md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-2 md:h-full xl:justify-start xl:pt-20 xl:pl-20">
+    <section className="relative w-full h-[60%] md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 md:h-full xl:justify-start xl:pt-20 xl:pl-20">
       <TitleMain title={title} className="text-start" />
       <hr className="w-full border-t-2 border-white" />
       <SubtitleMain subtitle={subtitle} />
       <p className="mt-4 text-[14px] font-semibold xl:pt-10">{text}</p>
       {href && (
-        <div className="mt-auto md:mt-0 flex justify-center md:justify-start">
+        <section className="mt-auto md:mt-0 flex justify-center md:justify-start">
           <Btn
             href={href}
             className="px-4 py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40"
           >
             <span>Voir plus</span>
           </Btn>
-        </div>
+        </section>
       )}
     </section>
   );

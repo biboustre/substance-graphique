@@ -1,6 +1,10 @@
+"use client";
+
+import React, { useEffect, useRef } from "react";
+import { motion, useAnimation } from "framer-motion";
+import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
-// import React, { useRef, useEffect } from "react";
 
 interface BannerMainProps {
   bgSrc?: string;
@@ -20,6 +24,22 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameDescription = "",
   videoSrc = "",
 }) => {
+  const controls = useAnimation();
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    controls.start({
+      y: 0,
+      transition: {
+        type: "spring",
+        stiffness: 50,
+        damping: 20,
+      },
+    });
+  }, [controls]);
+
+  useScrollAnimation(sectionRef, controls);
+
   return (
     <section className="relative h-screen w-full ">
       {videoSrc ? (
@@ -46,7 +66,10 @@ const BannerMain: React.FC<BannerMainProps> = ({
       <figure className="absolute -bottom-72 -right-64 w-[900px] h-[900px] z-0 ">
         {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
       </figure>
-      <section
+      <motion.section
+        initial={{ y: "100%" }}
+        animate={controls}
+        style={{ willChange: "transform" }}
         className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-white text-center`}
       >
         <h1 className="text-4xl md:text-7xl uppercase font-bigNoodle tracking-wider max-w-[700px]">
@@ -57,7 +80,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
             {text}
           </p>
         )}
-      </section>
+      </motion.section>
       <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>
     </section>
   );

@@ -31,7 +31,7 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className={`relative h-auto px-2  py-28 ${classNameMain}`}>
+    <section ref={sectionRef} className={`relative h-auto px-2  ${classNameMain}`}>
       <motion.section
         className="absolute inset-0 w-full h-full"
         style={{ willChange: "transform" }}
@@ -53,7 +53,7 @@ function SectionCitation({
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="h-auto xl:h-[80vh]  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10"
+        className="h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10"
       >
         <hr
           className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
@@ -68,14 +68,14 @@ function SectionCitation({
           text.map((line, index) => (
             <p
               key={index}
-              className={`text-white text-xl font-semibold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw] ${className}`}
+              className={`text-white text-xl font-semibold   ${className}`}
             >
               {line}
             </p>
           ))
         ) : (
           <p
-            className={`text-white text-xl font-semibold sm:text-3xl md:w-[50vw] lg:text-5xl lg:w-[60vw] ${className}`}
+            className={`text-white text-xl font-semibold   ${className}`}
           >
             {text}
           </p>

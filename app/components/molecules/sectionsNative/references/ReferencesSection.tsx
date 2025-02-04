@@ -39,7 +39,7 @@ const ReferencesSection: React.FC = () => {
   };
 
   return (
-    <section className="overflow-hidden h-[80vh] bg-black flex flex-col justify-center  py-">
+    <section className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10">
       <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle text-white">
         {title}
       </h1>
