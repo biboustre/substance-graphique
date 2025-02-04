@@ -42,7 +42,7 @@ function SectionCitation({
             alt="Background Image"
             layout="fill"
             objectFit="cover"
-            quality={100}
+            quality={80}
             loading="lazy"
             className="z-10"
           />

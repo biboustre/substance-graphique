@@ -12,7 +12,7 @@ const links = [
   { number: "03", href: "/services", text: "échantillons" },
   { number: "04", href: "/process", text: "procesus" },
   { number: "05", href: "/qr-codes", text: "qr codes" },
-  { number: "06", href: "/printing", text: "impression" },
+  { number: "06", href: "/impression", text: "impression" },
   { number: "07", href: "/training", text: "formations" },
   { number: "08", href: "/contact", text: "Contact" },
   { number: "09", href: "/faq", text: "faq" },
@@ -48,7 +48,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
       <ul className="text-white text-6xl uppercase flex flex-col gap-4">
         {links.map((link) => (
           <li key={link.number} className="relative flex items-center justify-center font-bigNoodle">
-            <Link href={link.href} className="flex items-center">
+            <Link href={link.href} onClick={closeMenu} className="flex items-center">
                 <span className="text-2xl transform -translate-y-1/2">{link.number}</span>
                 <span className="ml-6">{link.text}</span>
             </Link>

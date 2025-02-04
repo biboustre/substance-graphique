@@ -33,14 +33,14 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
       ref={containerRef}
       className={`relative overflow-hidden w-full h-[250px] max-w-full text-white flex items-center ${className}`}
     >
-      <motion.div
+      <motion.section
         className="absolute whitespace-nowrap text-[250px] uppercase flex"
         animate={controls}
       >
         {Array.from({ length: repeatCount }).map((_, index) => (
           <span
             key={index}
-            className="font-bigNoodle mr-10 text-transparent stroke-white"
+            className="font-bigNoodle mr-10 h-full text-transparent stroke-white"
             style={{
               WebkitTextStroke: "2px white",
             }}
@@ -48,7 +48,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
             {text}.
           </span>
         ))}
-      </motion.div>
+      </motion.section>
     </section>
   );
 };

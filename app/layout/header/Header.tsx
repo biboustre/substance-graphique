@@ -5,6 +5,7 @@ import NavHeader from "@/app/components/molecules/navigations/NavHeader";
 import Btn from "@/app/components/atoms/buttons/Btn";
 import HamburgerBtn from "@/app/features/hamburgerMenu/HamburgerBtn";
 import Image from "next/image";
+import Link from "next/link";
 
 const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,6 +23,7 @@ const Header: React.FC = () => {
   return (
     <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
       <section>
+        <Link href="/">
         <figure className="flex items-center">
           <Image
             src="/images/logo/logo.webp"
@@ -38,10 +40,11 @@ const Header: React.FC = () => {
             className="hidden md:block transition-opacity duration-300"
           />
         </figure>
+        </Link>
       </section>
 
       <section className="flex items-center gap-5">
-        <Btn className="btn-gradient text-white flex items-center h-16 rounded-full px-5 font-bold gap-3 hidden md:flex">
+        <Btn className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center">
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"
@@ -50,7 +53,7 @@ const Header: React.FC = () => {
           />
           <p className="uppercase text-[25px]">contact !</p>
         </Btn>
-        <section className="rounded-full bg-blue-500 p-4 bg-fuchsia-950 bg-opacity-60">
+        <section className="rounded-full p-4 bg-fuchsia-950 bg-opacity-60">
           <HamburgerBtn
             isOpen={isOpen}
             onMouseEnter={handleMouseEnter}

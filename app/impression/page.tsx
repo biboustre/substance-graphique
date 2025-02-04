@@ -12,6 +12,7 @@ import DownloadPDF from "../components/molecules/sectionImpression/UploadPDF";
 import PartenaireIdeal from "../components/molecules/sectionImpression/PartenaireIdeal";
 import RetourExperiences from "../components/molecules/sectionsNative/retourExperiences/RetourExperiences";
 import ServiceGraphique from "../components/molecules/sectionImpression/ServiceGraphique";
+import AperçuProposition from "../components/molecules/sectionImpression/AperçuProposition";
 
 function page() {
   return (
@@ -35,6 +36,7 @@ function page() {
         text="Votre texte défilant ici"
         className="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent "
       />
+      <AperçuProposition />
       <DownloadPDF />
       <PartenaireIdeal />
       <ReferencesSection />
