@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
@@ -13,6 +13,7 @@ import PartenaireIdeal from "../components/molecules/sectionImpression/Partenair
 import RetourExperiences from "../components/molecules/sectionsNative/retourExperiences/RetourExperiences";
 import ServiceGraphique from "../components/molecules/sectionImpression/ServiceGraphique";
 import AperçuProposition from "../components/molecules/sectionImpression/AperçuProposition";
+import InfosImpression from "../components/molecules/sectionImpression/InfosImpression";
 
 function page() {
   return (
@@ -31,6 +32,7 @@ function page() {
       >
         <ExperiencesImpression />
       </SectionCitation>
+      <InfosImpression />
       <TheSolution />
       <ScrollingText
         text="Votre texte défilant ici"

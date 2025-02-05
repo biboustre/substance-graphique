@@ -240,6 +240,40 @@ const dataTextes = {
         { number: "+250", text: "l'impression réinventée" },
       ],
     },
+    infosImpression: {
+      icons: [
+        {
+          src: "/images/imprimerie/icone/large gamme.png",
+          title: "Large gamme de supports imprimés",
+          text: "Papier, carton, plastique, tissu, goodies et bien plus encore.",
+        },
+        {
+          src: "/images/imprimerie/icone/UE.png",
+          title: "Qualité d'impression européenne",
+          text: "Les meilleurs matériaux et technologies d’impression.",
+        },
+        {
+          src: "/images/imprimerie/icone/Rapid.png",
+          title: "Rapidité et fiabilité",
+          text: " Livraison ponctuelle pour tous vos projets.",
+        },
+        {
+          src: "/images/imprimerie/icone/Devis gratuit.png",
+          title: "Devis gratuits sur mesure",
+          text: "Étude de vos projets pour vous proposer des devis justes.",
+        },
+        {
+          src: "/images/imprimerie/icone/rapport qualit.png",
+          title: "Rapport qualité prix optimal",
+          text: "Des prix ultra compétitifs et dégressifs .",
+        },
+        {
+          src: "/images/imprimerie/icone/conseils pro.png",
+          title: "Conseils professionnels ",
+          text: "Graphiste expérimenté pour vous orienter .",
+        },
+      ],
+    },
     solution: {
       title: "nous avons la solution",
       subtitle: "prix trop élevés - délais non respectés - erreur d'impression",

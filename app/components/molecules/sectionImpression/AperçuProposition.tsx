@@ -15,7 +15,7 @@ function SectionCitation() {
   return (
     <section
       ref={sectionRef}
-      className={`relative min-h-screen px-2 bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white pb-40`}
+      className={`relative min-h-screen px-2 bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-40`}
     >
       <Image
         src="/images/imprimerie/bg-aperçu-proposition.webp"
@@ -24,7 +24,7 @@ function SectionCitation() {
         height={1080}
         quality={80}
         loading="lazy"
-        className="z-0 absolute w-full h-[700px]"
+        className="z-0 absolute w-full h-[700px] lg:h-[1000px] lg:right-60 lg:top-[450px]"
         // style={{ transform: "translateX(-20%)" }}
       />
       <motion.section
@@ -36,146 +36,160 @@ function SectionCitation() {
       >
         <TitleMain title="un aperçu de ce que nous pouvons vous proposer" />
         <section className="grid grid-cols-1 gap-4 md:gap-20 md:grid-cols-2 md:px-10">
-          <figure className="relative group">
-            <Image
-              src="/images/imprimerie/impress-flyer.webp"
-              alt="Image"
-              width={400}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+          <section className="">
+            <figure className="relative group inline-block">
+              <Image
+                src="/images/imprimerie/impress-flyer.webp"
+                alt="Image"
+                width={400}
+                height={1280}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl group "
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="relative group">
-            <Image
-              src="/images/imprimerie/impress-affiche.webp"
-              alt="Image"
-              width={700}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="">
+            <figure className="relative group inline-block">
+              <Image
+                src="/images/imprimerie/impress-affiche.webp"
+                alt="Image"
+                width={700}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="relative group">
-            <Image
-              src="/images/imprimerie/impress-stickers.webp"
-              alt="Image"
-              width={700}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="">
+            <figure className="relative group inline-block">
+              <Image
+                src="/images/imprimerie/impress-stickers.webp"
+                alt="Image"
+                width={700}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="md:mt-56 md:ml-14 relative group">
-            <Image
-              src="/images/imprimerie/brochure.webp"
-              alt="Image"
-              width={400}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="">
+            <figure className="md:mt-56 md:ml-14 inline-block relative group">
+              <Image
+                src="/images/imprimerie/brochure.webp"
+                alt="Image"
+                width={400}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl lg:h-[300px]"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="md:mt-16 relative group">
-            <Image
-              src="/images/imprimerie/adhesifs.webp"
-              alt="Image"
-              width={400}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="">
+            <figure className="md:mt-16 relative inline-block group">
+              <Image
+                src="/images/imprimerie/adhesifs.webp"
+                alt="Image"
+                width={400}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="relative group">
-            <Image
-              src="/images/imprimerie/impress-packaging.webp"
-              alt="Image"
-              width={700}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="">
+            <figure className="relative group inline-block">
+              <Image
+                src="/images/imprimerie/impress-packaging.webp"
+                alt="Image"
+                width={700}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
-          <figure className="relative overflow-hidden group md:col-span-2 md:flex md:justify-center">
-            <Image
-              src="/images/imprimerie/impress-materiel.webp"
-              alt="Image"
-              width={700}
-              height={1080}
-              quality={80}
-              loading="lazy"
-              className="rounded-xl"
-            />
-            <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-              <TitleMain
-                className="text-2xl font-bold text-white"
-                title="test titre"
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
+          <section className="md:col-span-2 md:flex md:justify-center">
+            <figure className="relative inline-block group">
+              <Image
+                src="/images/imprimerie/impress-materiel.webp"
+                alt="Image"
+                width={700}
+                height={1080}
+                quality={80}
+                loading="lazy"
+                className="rounded-xl"
               />
-              <p className="text-lg text-white">
-                Texte au survol de l&apos;image
-              </p>
-            </figcaption>
-          </figure>
+              <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+                <TitleMain
+                  className="text-2xl font-bold text-white"
+                  title="test titre"
+                />
+                <p className="text-lg text-white">
+                  Texte au survol de l&apos;image
+                </p>
+              </figcaption>
+            </figure>
+          </section>
         </section>
         <TitleMain title="vous guider et s'assurer que le produit final correspond exactement à vos attentes" />
       </motion.section>
@@ -186,4 +200,3 @@ function SectionCitation() {
 export default SectionCitation;
 
 // a laglo st raphael vers le palais des sports handball petite porte a gauche parking ya une passerelle et batiment sur ma gauche
-

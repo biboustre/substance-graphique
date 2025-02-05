@@ -8,7 +8,9 @@ function ExperiencesImpression() {
       {infos.map((info, index) => (
         <section key={index} className="">
           <h1 className="text-6xl ">{info.number}</h1>
-          <p className="text-2xl tracking-widest font-bold text-zinc-400">{info.text}</p>
+          <p className="text-2xl tracking-widest font-bold text-zinc-400">
+            {info.text}
+          </p>
         </section>
       ))}
     </section>

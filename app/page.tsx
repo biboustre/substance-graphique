@@ -53,7 +53,11 @@ const Home: React.FC = () => {
         />
       ))}
       <ScrollingText text="Votre texte défilant ici" className="bg-black" />
-      <SectionCitation text={dataTextes.home.citation.text} classNameMain="bg-black" className="lg:text-5xl md:w-[50vw] sm:text-3xl lg:w-[60vw]"/>
+      <SectionCitation
+        text={dataTextes.home.citation.text}
+        classNameMain="bg-black"
+        className="lg:text-5xl md:w-[50vw] sm:text-3xl lg:w-[60vw]"
+      />
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />
       <ReferencesSection />
