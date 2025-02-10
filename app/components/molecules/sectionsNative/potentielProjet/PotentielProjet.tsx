@@ -18,19 +18,27 @@ function PotentielProjet() {
       className="relative h-screen w-full xl:h-[100vh] overflow-hidden"
     >
       <motion.div
-        className="absolute inset-0 w-full h-full"
         style={{ willChange: "transform" }}
+        className="absolute inset-0 w-full h-full"
       >
         {bgSrc && (
-          <Image
-            src={bgSrc}
-            alt="Background Image"
-            layout="fill"
-            objectFit="cover"
-            quality={80}
-            loading="lazy"
-            className="z-10"
-          />
+          <motion.div
+            initial={{ y: 100 }}
+            animate={controls}
+            style={{ willChange: "transform" }}
+            transition={{ type: "spring", stiffness: 50, damping: 20 }}
+            className="absolute inset-0 z-10"
+          >
+            <Image
+              src={bgSrc}
+              alt="Background Image"
+              layout="fill"
+              objectFit="cover"
+              quality={80}
+              loading="lazy"
+              className="z-10"
+            />
+          </motion.div>
         )}
         {bgSrc2 && (
           <Image
@@ -46,15 +54,23 @@ function PotentielProjet() {
         )}
       </motion.div>
       <motion.section
-        initial={{ y: 500 }} // Initialiser la position en bas
-        animate={controls} // Animer la section}}
-        className="absolute inset-0 flex flex-col justify-center items-center text-white w-full h-screen py-20 md:"
+        initial={{ y: 100 }} 
+        animate={controls} 
+        className="absolute inset-0 flex flex-col justify-center items-center text-white w-full h-screen py-20"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
         <h1 className="uppercase text-white text-5xl text-center font-bold font-bigNoodle">
           &quot;libérez le potentiel de votre projet&quot;
         </h1>
+      </motion.section>
+      <motion.div
+        initial={{ y: 900 }} 
+        animate={controls} 
+        transition={{ type: "spring", stiffness: 50, damping: 20, delay: 0.5 }}
+        style={{ willChange: "transform" }}
+        className="absolute -bottom-10 w-full flex justify-center" 
+      >
         {imgSrc && (
           <ImageSection
             imgSrc={imgSrc}
@@ -63,11 +79,9 @@ function PotentielProjet() {
             height="600px"
           />
         )}
-      </motion.section>
+      </motion.div>
     </section>
   );
 }
 
 export default PotentielProjet;
-
-// DEMANDER A 'ISSA DE REDUIRE LA TAILLE DE L'IMAGE BOULE DE PEINTURE

@@ -299,7 +299,7 @@ const dataTextes = {
           content:
             "Nous proposons des prix compétitifs pour que vous puissiez obtenir les meilleurs résultats sans vous ruiner.",
         },
-      ]
+      ],
     },
     uploadPDF: {
       text: `"Télécharger notre PDF "Conseil de graphiste" pour vos projets d'impression"`,
@@ -309,16 +309,52 @@ const dataTextes = {
       title: "Nous Sommes Votre Partenaire Idéal",
       text: [
         "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire ; vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.",
-        "Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !"
+        "Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !",
       ],
       src: "/images/imprimerie/goutes.webp",
     },
     serviceGraphique: {
       title: "SERVICES GRAPHIQUES",
-      text:"Nos graphistes chevronnés sont prêts à concevoir ou modifier vos supports de communication pour répondre parfaitement à vos besoins. Que ce soit pour des créations originales ou des ajustements sur des projets existants, nous mettons notre expertise à votre service pour garantir des résultats à la hauteur de vos attentes.",
+      text: "Nos graphistes chevronnés sont prêts à concevoir ou modifier vos supports de communication pour répondre parfaitement à vos besoins. Que ce soit pour des créations originales ou des ajustements sur des projets existants, nous mettons notre expertise à votre service pour garantir des résultats à la hauteur de vos attentes.",
       src: "/images/imprimerie/banniere-services.webp",
     },
-    
+  },
+  contact: {
+    banner: {
+      title: "Contactez-nous",
+      bgSrc: "/images/contact/baniere contact.webp",
+      imgSrc: "/images/native/contact.webp",
+    },
+    contactForm: {
+      title: "Contactez-nous",
+      subtitle:
+        "Nous sommes à votre disposition pour répondre à toutes vos questions",
+      form: {
+        nom: "Nom",
+        prenom: "Prénom",
+        email: "Email",
+        telephone: "Téléphone",
+        message: "Message",
+        submit: "Envoyer",
+      },
+    },
+    contactInfos: {
+      title: "Informations de contact",
+      infos: [
+        {
+          title: "Adresse",
+          text: "Rue de la Science 14, 1000 Bruxelles",
+        },
+        {
+          title: "Téléphone",
+          text: "+32 2 555 55 55",
+        },
+        {
+          title: "Email",
+          text: "",
+        },
+      ],
+    },
   },
 };
 

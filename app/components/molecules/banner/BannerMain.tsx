@@ -13,6 +13,7 @@ interface BannerMainProps {
   text?: string;
   videoSrc?: string;
   classNameDescription?: string;
+  classNameTitle?: string;
   setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
@@ -22,6 +23,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   title,
   text = "",
   classNameDescription = "",
+  classNameTitle = "",
   videoSrc = "",
 }) => {
   const controls = useAnimation();
@@ -72,7 +74,9 @@ const BannerMain: React.FC<BannerMainProps> = ({
         style={{ willChange: "transform" }}
         className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-white text-center`}
       >
-        <h1 className="text-4xl md:text-7xl uppercase font-bigNoodle tracking-wider max-w-[700px]">
+        <h1
+          className={`text-4xl md:text-7xl uppercase font-bigNoodle tracking-wider max-w-[700px] ${classNameTitle}`}
+        >
           {title}
         </h1>
         {text && (
