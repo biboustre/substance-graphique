@@ -6,7 +6,7 @@ import useScrollAnimation from "@/app/hooks/useScrollAnimation";
 import Image from "next/image";
 import TitleMain from "../../atoms/TitleMain";
 
-function SectionCitation() {
+function AperçuProposition() {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -197,6 +197,6 @@ function SectionCitation() {
   );
 }
 
-export default SectionCitation;
+export default AperçuProposition;
 
 // a laglo st raphael vers le palais des sports handball petite porte a gauche parking ya une passerelle et batiment sur ma gauche

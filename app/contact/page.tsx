@@ -7,7 +7,7 @@ function page() {
   return (
     <>
       <BannerMain
-        title="CONTACT"
+        title={dataTextes.contact.banner.title}
         bgSrc={dataTextes.contact.banner.bgSrc}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"

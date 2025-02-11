@@ -321,7 +321,7 @@ const dataTextes = {
   },
   contact: {
     banner: {
-      title: "Contactez-nous",
+      title: "CONTACT",
       bgSrc: "/images/contact/baniere contact.webp",
       imgSrc: "/images/native/contact.webp",
     },
@@ -354,6 +354,31 @@ const dataTextes = {
           text: "",
         },
       ],
+    },
+  },
+  processus: {
+    banner: {
+      title: "PROCESSUS",
+      bgSrc: "/images/processus/baniere processus.webp",
+    },
+    nosEchanges: {
+      bgSrc: "/images/vague-violette.webp",
+      imgSrc: "/images/eclipse.webp",
+    },
+    citation: {
+      text: `"Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination"`,
+      src: "/images/native/bg-comportement-substance.webp",
+    },
+    liberezPotentiel: {
+      bgSrc: "/images/vague-violette.webp",
+      imgSrc: "/images/contact S.webp",
+      title: "Libérez le potentiel de votre projet contactez-nous",
+      text: "Expérimentez notre savoir faire",
+    },
+    echantillonPortfolio: {
+      title: "Échantillon",
+      text: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ...",
+      bgSrc: "/images/native/background echantillons portfolio.webp",
     },
   },
 };

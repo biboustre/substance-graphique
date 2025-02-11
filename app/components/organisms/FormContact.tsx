@@ -1,25 +1,3 @@
-// import Image from "next/image";
-// import React from "react";
-// import Btn from "../atoms/buttons/Btn";
-
-// function FormContact() {
-//   return (
-//     <section className="md:flex md:justify-around md:items-center md:px-20 md:py-20 bg-neutral-900 text-white">
-//       <section>
-
-//       </section>
-//       <form action="POST">
-//         <input type="text" placeholder="Nom et prénom" />
-//         <input type="email" placeholder="Email" />
-//         <input type="text" placeholder="Objet" />
-//         <textarea placeholder="Message"></textarea>
-//         <Btn>Envoyer</Btn>
-//       </form>
-//     </section>
-//   );
-// }
-
-// export default FormContact;
 "use client";
 
 import React, { useState } from "react";
@@ -29,6 +7,7 @@ import SubmitButton from "@/app/components/atoms/buttons/SubmitButton";
 import { useSubmitContactForm } from "@/app/hooks/use_Submit_Contact_Form";
 import { submitContactFormData } from "@/app/types/form/submitContactFormData";
 import Image from "next/image";
+import TitleMain from "../atoms/TitleMain";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<submitContactFormData>({
@@ -57,11 +36,10 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="flex w-full flex-col md:flex-row lg:justify-between lg:px-[50px] 2xl:h-[850px] bg-black">
-      {/* Section gauche avec texte et informations */}
-      <section className={`md:w-1/2 `}>
+    <section className="flex flex-col md:flex-row md:h-screen pt-20 bg-black lg:px-10">
+      <section className={` text-white flex flex-col mx-auto lg:w-2/5`}>
         <p>SUBSTANCE GRAPHIQUE</p>
-        <h1>CONTACTEZ6NOUS</h1>
+        <TitleMain title="CONTACTEZ-NOUS" className="text-start"/>
         <section>
           <p>Laboratoire créatif</p>
           <p>+212 7 70 09 10 84</p>
@@ -70,17 +48,17 @@ export default function ContactForm() {
         <Image
           src="/images/contact/pill contact.webp"
           alt="pilule"
-          width={300}
-          height={300}
+          width={500}
+          height={500}
         />
       </section>
 
-      <section className=" p-5 md:w-1/2 md:p-10 xl:p-12 relative">
+      <section className="relative lg:w-3/5 lg:px-">
         <form
           onSubmit={onSubmit}
-          className="space-y-6 xl:w-full 2xl:space-y-20"
+          className="space-y-6 md:w-full 2xl:space-y-20 "
         >
-          <div className="flex space-x-4">
+          <div className="flex gap-4">
             <div className="w-1/2">
               <Input
                 placeholder="Nom"
@@ -111,7 +89,10 @@ export default function ContactForm() {
             className="bg-transparent"
           />
 
-          <select defaultValue="" className="bg-black border-b border-b-slate-50  text-white  p-2">
+          <select
+            defaultValue=""
+            className="bg-black border-b border-b-slate-50  text-white  p-2"
+          >
             <option value="" disabled hidden>
               Sélectionnez une option
             </option>
@@ -126,7 +107,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="Message"
           />
-          <SubmitButton text="Envoyer un message" />
+          <SubmitButton text="Envoyer un message" className="w-"/>
         </form>
         {successMessage && (
           <div className="mt-4 text-green-500">{successMessage}</div>

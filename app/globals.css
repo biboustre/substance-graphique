@@ -37,6 +37,12 @@
   }
 }
 
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
 .btn-gradient {
   background: linear-gradient(270deg, #ff7e5f, #feb47b, #ff7e5f);
   background-size: 400% 400%;

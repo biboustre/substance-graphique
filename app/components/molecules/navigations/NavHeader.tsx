@@ -10,7 +10,7 @@ const links = [
   { number: "01", href: "/", text: "Home" },
   { number: "02", href: "/about", text: "Aptitudes" },
   { number: "03", href: "/services", text: "échantillons" },
-  { number: "04", href: "/process", text: "procesus" },
+  { number: "04", href: "/processus", text: "processus" },
   { number: "05", href: "/qr-codes", text: "qr codes" },
   { number: "06", href: "/impression", text: "impression" },
   { number: "07", href: "/training", text: "formations" },

@@ -43,7 +43,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section className="relative h-screen w-full ">
+    <section className="relative h-screen w-full bg-black">
       {videoSrc ? (
         <video
           autoPlay
@@ -58,10 +58,12 @@ const BannerMain: React.FC<BannerMainProps> = ({
         <Image
           src={bgSrc}
           alt="Background Image"
-          layout="fill"
-          objectFit="cover"
+          // layout="fill"
+          // objectFit="cover"
+          width={1080}
+          height={1080}
           quality={80}
-          className="z-0"
+          className="z-0  w-full h-[80vh] "
           loading="lazy"
         />
       )}

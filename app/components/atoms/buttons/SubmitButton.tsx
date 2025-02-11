@@ -2,14 +2,15 @@ import React from "react";
 
 interface SubmitButtonProps {
   text: string;
+  className?: string;
 }
 
-const SubmitButton: React.FC<SubmitButtonProps> = ({ text }) => (
+const SubmitButton: React.FC<SubmitButtonProps> = ({ text, className }) => (
   <div className="text-left">
     {/* Je dois utiliser le composant btnRounded !!!!  */}
     <button
       type="submit"
-      className="bgPrimaryStack w-full rounded-full p-5 text-[13px] font-medium uppercase  tracking-widest text-black hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-blue-500 lg:w-3/5"
+      className={`rounded-full p-5 text-[13px] font-medium uppercase  tracking-widest bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 ${className}`}
     >
       {text}
     </button>
