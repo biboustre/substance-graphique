@@ -6,7 +6,7 @@ import SubtitleMain from "../../atoms/SubtitleMain";
 
 function NosEchanges() {
   return (
-    <section className="h-[1030px] relative bg-black">
+    <section className="h-[1650px] md:h-[1030px] relative bg-black">
       <Image
         src={dataTextes.processus.nosEchanges.bgSrc}
         alt="Background Image"
