@@ -3,7 +3,6 @@ import Link from "next/link";
 
 interface ButtonProps {
   children?: React.ReactNode;
-  // text?: string;
   href?: string;
   onClick?: () => void;
   className?: string;

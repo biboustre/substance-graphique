@@ -21,7 +21,7 @@ function page() {
       <SectionCitation
         text={dataTextes.processus.citation.text}
         src={dataTextes.processus.citation.src}
-        className="md:text-4xl lg:w-[75%] lg:text-5xl"
+        className="md:text-4xl lg:w-[75%] lg:text-5xl py-20"
       />
       <PotentielProjet />
       <EchantillonsPortfolio />

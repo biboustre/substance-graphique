@@ -43,7 +43,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section className="relative h-screen w-full bg-black">
+    <section className="relative h-screen w-full bg-gradient-to-t from-black to-transparent">
       {videoSrc ? (
         <video
           autoPlay
@@ -63,7 +63,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
           width={1080}
           height={1080}
           quality={80}
-          className="z-0  w-full h-[80vh] "
+          className="z-0  w-full h-[100vh] "
           loading="lazy"
         />
       )}

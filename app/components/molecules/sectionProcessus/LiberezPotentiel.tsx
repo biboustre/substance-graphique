@@ -5,7 +5,7 @@ import TitleMain from "../../atoms/TitleMain";
 
 function LiberezPotentiel() {
   return (
-    <section className="relative h-[500px] bg-black">
+    <section className="relative h-[700px] bg-black">
       <Image
         src={dataTextes.processus.liberezPotentiel.bgSrc}
         alt="Liberez votre potentiel"

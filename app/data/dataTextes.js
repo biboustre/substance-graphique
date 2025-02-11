@@ -1,3 +1,4 @@
+
 const dataTextes = {
   home: {
     banner: {
@@ -380,6 +381,18 @@ const dataTextes = {
       text: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ...",
       bgSrc: "/images/native/background echantillons portfolio.webp",
     },
+  },
+  qrCode: {
+    banner: {
+      title: "QR CODE",
+      bgSrc: "/images/QR/banniere qr.webp",
+    },
+    connectiviteInstantanee: {
+      title: "découvrez la puissance de la connectivité instantanée",
+      subtitle: "Bienvenue dans le monde des QR Codes Dynamiques Personnalisables !",
+      text:"Vous cherchez à dynamiser votre marketing, à rendre vos interactions clients plus engageantes, ou à simplifier vos processus opérationnels ? Ne cherchez plus ! Avec nos solutions QR Codes personnalisables, vous pouvez créer des expériences interactives uniques en un clin d'œil.",
+      videoSrc: "/videos/Imaginary Neon Cube_1080p.mp4",
+    }
   },
 };
 

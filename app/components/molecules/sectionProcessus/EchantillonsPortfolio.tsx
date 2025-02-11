@@ -6,7 +6,7 @@ import Btn from "../../atoms/buttons/Btn";
 
 function EchantillonsPortfolio() {
   return (
-    <section className="h-auto relative">
+    <section className="h-[650px] relative">
       <Image
         src={dataTextes.processus.echantillonPortfolio.bgSrc}
         alt="Liberez votre potentiel"
@@ -16,9 +16,9 @@ function EchantillonsPortfolio() {
         loading="lazy"
         className="-z-10 absolute"
       />
-      <section className="py-20 flex flex-col items-center justify-center gap-10 text-white md:px-32">
+      <section className="flex flex-col items-center justify-center gap-10 h-full text-white md:px-32">
         <section className="flex flex-col items-center">
-          <TitleMain title={dataTextes.processus.echantillonPortfolio.title} />
+          <TitleMain title={dataTextes.processus.echantillonPortfolio.title} className="md:text-9xl"/>
           <h2 className="font-bigNoodle text-5xl">PORTFOLIO</h2>
         </section>
         <p className="text-xl md:text-3xl font-bold text-center">
