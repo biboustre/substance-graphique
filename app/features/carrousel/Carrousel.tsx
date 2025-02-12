@@ -16,7 +16,7 @@ interface CarouselProps {
   texts?: string[];
   settings?: Settings;
   className?: string;
-  chilren?: React.ReactNode;
+  children?: React.ReactNode;
 }
 
 const Carousel: React.FC<CarouselProps> = ({
@@ -24,7 +24,7 @@ const Carousel: React.FC<CarouselProps> = ({
   settings,
   texts,
   className,
-  chilren,
+  children,
 }) => {
   // paramtres par default du comportement du carousel
   const defaultSettings = {
@@ -33,7 +33,7 @@ const Carousel: React.FC<CarouselProps> = ({
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
-    autoplay: true,
+    // autoplay: true,
     autoplaySpeed: 2000,
     arrows: false,
     centerMode: true,
@@ -94,7 +94,7 @@ const Carousel: React.FC<CarouselProps> = ({
               <p className="text-white text-2xl lg:text-4xl">{text}</p>
             </section>
           ))}
-          {chilren}
+          {children}
       </Slider>
 
       {/* Pour styliser les classe de la librairie react-slick */}

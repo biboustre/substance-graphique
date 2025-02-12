@@ -6,6 +6,7 @@ import ConnectiviteInstantanee from "../components/molecules/sectionQrCode/Conne
 // import SectionCitation from "../components/molecules/sectionsNative/sectionCitation/SectionCitation";
 import Marketing from "../components/molecules/sectionQrCode/Marketing";
 import LiberezPotentielProjet from "../components/molecules/sectionQrCode/LiberezPotentielProjet";
+import SliderQrCode from "../components/molecules/sectionQrCode/sliderQrCode/SliderQrCode";
 
 function page() {
   return (
@@ -20,6 +21,7 @@ function page() {
       {/* <QuestionQrCode /> */}
       <Marketing />
       <LiberezPotentielProjet />
+      <SliderQrCode />
     </>
   );
 }
