@@ -27,8 +27,8 @@ function page() {
         title={dataTextes.impression.citation.title}
         text={dataTextes.impression.citation.textMain}
         src={dataTextes.impression.citation.src}
-        className="lg:text-3xl"
-        classNameMain="bg-black"
+        className="lg:text-3xl max-w-[1300px]"
+        classNameMain="bg-black xl:py-20"
       >
         <ExperiencesImpression />
       </SectionCitation>

@@ -14,7 +14,7 @@ function InfosImpression() {
 
   const icons = dataTextes.impression.infosImpression.icons;
   return (
-    <section ref={sectionRef} className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0">
+    <section ref={sectionRef} className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32">
       <Image
         src="/images/native/bg-comportement-substance.webp"
         alt="Background Image"
@@ -29,7 +29,7 @@ function InfosImpression() {
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="flex flex-col gap-20 md:flex-row md:gap-2"
+        className="flex flex-col gap-20 md:flex-row md:gap-2 xl:gap-10"
       >
         {icons.map((icon, index) => (
           <figure

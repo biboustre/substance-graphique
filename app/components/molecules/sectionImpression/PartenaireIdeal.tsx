@@ -12,7 +12,7 @@ function PartenaireIdeal() {
       src={dataTextes.impression.partenaireIdeal.src}
       text={text}
       classNameMain="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent"
-      className="md:w-[100vw] md:px-5 lg:w-[100vw] lg:text-3xl"
+      className=" md:px-5 lg:text-3xl max-w-[1500px]"
       classNameHr="hidden"
     >
       <Btn

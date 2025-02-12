@@ -89,7 +89,7 @@ const Carousel: React.FC<CarouselProps> = ({
               key={index}
               className={`px-10 w-full flex justify-center items-center text-center ${className}`}
             >
-              <p className="text-white text-2xl">{text}</p>
+              <p className="text-white text-2xl lg:text-4xl">{text}</p>
             </section>
           ))}
       </Slider>
