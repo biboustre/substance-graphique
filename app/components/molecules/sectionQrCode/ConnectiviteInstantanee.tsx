@@ -5,7 +5,7 @@ import SubtitleMain from "../../atoms/SubtitleMain";
 
 function ConnectiviteInstantanee() {
   return (
-    <section className="h-screen relative">
+    <section className="h-screen relative ">
       <video
         autoPlay
         loop
@@ -25,9 +25,9 @@ function ConnectiviteInstantanee() {
         />
         <SubtitleMain
           subtitle={dataTextes.qrCode.connectiviteInstantanee.subtitle}
-          className="md:text-3xl text-center mt-20"
+          className="md:text-3xl text-center mt-20 xl:text-4xl"
         />
-        <p className="text-center text-xl">
+        <p className="text-center text-xl xl:text-2xl max-w-[1000px] xl:font-semibold">
           {dataTextes.qrCode.connectiviteInstantanee.text}
         </p>
       </section>

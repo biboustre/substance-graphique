@@ -2,6 +2,10 @@ import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
 import dataTextes from "../data/dataTextes";
 import ConnectiviteInstantanee from "../components/molecules/sectionQrCode/ConnectiviteInstantanee";
+// import QuestionQrCode from "../components/molecules/sectionQrCode/QuestionQrCode";
+// import SectionCitation from "../components/molecules/sectionsNative/sectionCitation/SectionCitation";
+import Marketing from "../components/molecules/sectionQrCode/Marketing";
+import LiberezPotentielProjet from "../components/molecules/sectionQrCode/LiberezPotentielProjet";
 
 function page() {
   return (
@@ -13,6 +17,9 @@ function page() {
         classNameTitle="md:text-9xl"
       />
       <ConnectiviteInstantanee />
+      {/* <QuestionQrCode /> */}
+      <Marketing />
+      <LiberezPotentielProjet />
     </>
   );
 }

@@ -61,7 +61,7 @@ function SectionCitation({
         {title && (
           <TitleMain
             title={title}
-            className="text-white text-3xl font-bold md:text-[50px]"
+            className="text-white text-3xl font-bold md:text-[50px] xl:text-[70px]"
           />
         )}
         {Array.isArray(text) ? (

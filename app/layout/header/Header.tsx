@@ -44,7 +44,7 @@ const Header: React.FC = () => {
       </section>
 
       <section className="flex items-center gap-5">
-        <Btn className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center">
+        <Btn  href="/contact" className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center">
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"

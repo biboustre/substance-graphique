@@ -6,9 +6,10 @@ interface AccordionProps {
   title: string;
   content: string;
   className?: string;
+  text?: string;
 }
 
-const Accordéon: React.FC<AccordionProps> = ({ title, content, className }) => {
+const Accordéon: React.FC<AccordionProps> = ({ title, content, className, text }) => {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -33,6 +34,7 @@ const Accordéon: React.FC<AccordionProps> = ({ title, content, className }) => 
         <span>{title}</span>
         <span className="text-6xl font-normal">{isOpen ? "-" : "+"}</span>
       </button>
+      {text && <p className="p-4 text-white">{text}</p>}
       <div
         ref={contentRef}
         className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"

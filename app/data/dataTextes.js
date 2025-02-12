@@ -1,4 +1,3 @@
-
 const dataTextes = {
   home: {
     banner: {
@@ -389,9 +388,49 @@ const dataTextes = {
     },
     connectiviteInstantanee: {
       title: "découvrez la puissance de la connectivité instantanée",
-      subtitle: "Bienvenue dans le monde des QR Codes Dynamiques Personnalisables !",
-      text:"Vous cherchez à dynamiser votre marketing, à rendre vos interactions clients plus engageantes, ou à simplifier vos processus opérationnels ? Ne cherchez plus ! Avec nos solutions QR Codes personnalisables, vous pouvez créer des expériences interactives uniques en un clin d'œil.",
+      subtitle:
+        "Bienvenue dans le monde des QR Codes Dynamiques Personnalisables !",
+      text: "Vous cherchez à dynamiser votre marketing, à rendre vos interactions clients plus engageantes, ou à simplifier vos processus opérationnels ? Ne cherchez plus ! Avec nos solutions QR Codes personnalisables, vous pouvez créer des expériences interactives uniques en un clin d'œil.",
       videoSrc: "/videos/Imaginary Neon Cube_1080p.mp4",
+    },
+    questionQrCode: {
+      accordéons: [
+        {
+          title: "Qu'est-ce qu'un QR Code  ? ",
+          text: "Un outil digital super intuitif pour stocker des données .",
+          content:
+            "Les QR Codes sont bien plus que de simples images. Ils représentent une version bidimensionnelle évoluée du code-barre. Ils constituent des ponts numériques entre le monde physique et le monde en ligne, permettant un large éventail d'interactions. Il a la capacité de transmettre une vaste gamme d'informations presque instantanément grâce au scan d'un appareil mobile. Même si les QR Codes sont endommagés, ils conservent des clés de données structurales répétitives. Ces redondances permettent à près de 30 % de la structure du code de subir des dommages sans affecter sa lisibilité sur les scanners.Avec nos solutions, vous pouvez créer des QR Codes qui dirigent vos clients vers des sites web, des vidéos, des formulaires de contact, des cartes de visites ,des coupons promotionnels, des liens de paiement et bien plus encore.",
+        },
+        {
+          title: "Quels sont les avantages de l'utilisation des QR Codes ?",
+          text: "Les QR codes offrent une méthode rapide et efficace de transfert d'informations numériques via des appareils mobiles.",
+          content:
+            "Ils gagnent en popularité en raison de leur polyvalence. Esthétiques et très intuitifs , ils offrent une expérience à vos clients qui va permettre de leur faciliter leurs interactions avec votre activité et votre entreprise. Vous pouvez les utiliser pour recueillir des commentaires afin d'améliorer vos produits ou services, accroître l'engagement des clients avec des images ou des vidéos, ou même promouvoir votre entreprise via des événements , leur faciliter les paiements . Tout cela peut être fait avec un seul scan !",
+        },
+        {
+          title: "QR Code Statique VS QR Code Dynamique",
+          text: "Les QR codes statiques conservent les données de manière fixe tandis que les QR codes dynamiques permettent une mise à jour et une gestion flexibles des informations contenues.",
+          content:
+            "QR Code Statique : Les QR codes statiques contiennent des données codées directement dans le code lui-même. Une fois créés, les informations qu'ils contiennent ne peuvent pas être modifiées. Ils sont généralement utilisés pour des informations permanentes comme des liens vers une URL, les numéros de téléphone, les adresses e-mail, etc. Ils sont souvent utilisés lorsque les informations qu'ils représentent ne changent pas fréquemment. Pour cette raison, les QR Codes statiques ne sont pas idéaux pour les entreprises ou les campagnes marketing. Ils ne permettent pas de suivre les métriques et ne peuvent pas être modifiés une fois créés, ce qui limite leur utilité pour l'adaptation aux besoins changeants d'une entreprise ou d'une campagne marketing. QR Code Dynamique : Les QR codes dynamiques sont créés via une plateforme qui permet de modifier les données qu'ils contiennent, même après qu'ils aient étés crées et imprimés. Les informations qu'ils contiennent ne sont pas stockées directement dans le code, mais plutôt sur un serveur distant.Cela permet de modifier les informations contenues dans le QR code sans avoir besoin de créer un nouveau code. Ils sont utiles dans des situations où les informations peuvent changer fréquemment, comme dans le cas de campagnes publicitaires, de menus de restaurants, de billets d'événements, etc. Les QR Codes dynamiques offrent la possibilité de mettre à jour, modifier et changer le type de QR Code autant de fois que nécessaire, ce qui en fait la solution idéale pour les besoins commerciaux et marketing. En résumé, les QR codes statiques sont utilisés pour des informations permanentes et ne peuvent pas être modifiés une fois créés, tandis que les QR codes dynamiques offrent la flexibilité de modifier les données qu'ils contiennent à tout moment.",
+        },
+        {
+          title: "D'autres avantages des QR Codes Dynamiques ?",
+          text: " Ils permettent une flexibilité et une adaptation en temps réel des informations qu'ils contiennent, offrant ainsi une meilleure gestion.",
+          content:
+            "Aussi, plus vous incluez d'informations dans un QR Code statique, plus sa structure devient grande et complexe ce qui peut etre un probleme si l'on doit l'integrer en taille reduite. En revanche, pour un code dynamique, le contenu destiné aux scanners n'est pas directement intégré dans le code lui-même, mais il est associé à une courte URL de redirection. Ainsi, le code reste compact plus esthétique et plus facile à intégrer dans vos supports d'impression et vos designs d'emballage. Une des fonctionnalités les plus puissantes des codes dynamiques réside dans leur capacité à capturer et à mesurer les statistiques publicitaires à chaque fois qu'ils sont scannés. Vous pouvez obtenir des informations détaillées sur le moment, le lieu et l'appareil utilisé lors de chaque analyse. De plus, vous pouvez ajouter des données sur la campagne, telles que le support utilisé, la période de diffusion, le tirage, et même réinitialiser les analyses pour générer des rapports au format CSV. Cela vous permet d'optimiser efficacement vos campagnes marketing en comprenant mieux l'engagement de votre public.",
+        },
+      ],
+    },
+    marketing: {
+      title: "Prêt à révolutionner votre marketing ?",
+      text: "Enssemble, explorons comment nos QR Codes dynamique et design peuvent propulser votre entreprise vers de nouveaux sommets de succès !",
+      imgSrc: "/images/native/bg-comportement-substance.webp",
+    },
+    liberezPotentielProjet: {
+      title: "Libérez le potentiel de votre projet contactez-nous",
+      text: "Expérimentez notre savoir faire",
+      bgSrc: "/images/main-contact QR.webp",
+      imgSrc: "/images/contact S.webp",
     }
   },
 };

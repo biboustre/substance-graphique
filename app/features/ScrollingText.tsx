@@ -7,12 +7,14 @@ interface ScrollingTextProps {
   text: string;
   repeatCount?: number;
   className?: string;
+  classNameText?: string;
 }
 
 const ScrollingText: React.FC<ScrollingTextProps> = ({
   text,
   repeatCount = 40,
   className,
+  classNameText,
 }) => {
   const controls = useAnimation();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -31,10 +33,10 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   return (
     <section
       ref={containerRef}
-      className={`relative overflow-hidden w-full h-[250px] max-w-full text-white flex items-center ${className}`}
+      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[200px] max-w-full text-white flex items-center ${className}`}
     >
       <motion.section
-        className="absolute whitespace-nowrap text-[250px] uppercase flex"
+        className={`absolute whitespace-nowrap text-[90px] sm:text-[150px] lg:text-[200px] uppercase flex ${classNameText}`}
         animate={controls}
       >
         {Array.from({ length: repeatCount }).map((_, index) => (
