@@ -1,3 +1,4 @@
+
 const dataTextes = {
   home: {
     banner: {
@@ -431,7 +432,81 @@ const dataTextes = {
       text: "Expérimentez notre savoir faire",
       bgSrc: "/images/main-contact QR.webp",
       imgSrc: "/images/contact S.webp",
-    }
+    },
+    sliderQrCode: [
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 1.webp",
+        altIcon: "QR Code 1",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 2.webp",
+        altIcon: "QR Code 2",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 3.webp",
+        altIcon: "QR Code 3",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 4.webp",
+        altIcon: "QR Code 4",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 5.webp",
+        altIcon: "QR Code 5",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 5.webp",
+        altIcon: "QR Code 5",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 5.webp",
+        altIcon: "QR Code 5",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+      {
+        title: "QR Code 1",
+        imgSrc: "/images/QR/QR code 5.webp",
+        altIcon: "QR Code 5",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/QR/QR code 1.webp",
+      },
+    ]
   },
 };
 

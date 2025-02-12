@@ -10,8 +10,6 @@ function LiberezPotentielProjet() {
       <Image
         src={dataTextes.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
-        // objectFit="contain"
-        // layout="fill"
         width={1920}
         height={1080}
         loading="lazy"
