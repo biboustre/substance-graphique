@@ -4,7 +4,8 @@ import Link from "next/link";
 interface ButtonProps {
   children?: React.ReactNode;
   href?: string;
-  onClick?: () => void;
+  // onClick?: () => void;
+  onClick?: (event: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void;
   className?: string;
 }
 

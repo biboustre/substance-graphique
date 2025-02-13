@@ -1,7 +1,7 @@
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import Image from "next/image";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "@/app/components/atoms/buttons/Btn";
 import TitleMain from "@/app/components/atoms/TitleMain";
 
@@ -74,7 +74,12 @@ const ComportementSubstance: React.FC = () => {
             ))}
           </motion.figcaption>
         </figure>
-        <Btn href="/contact" className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold">Le processus</Btn>
+        <Btn
+          href="/contact"
+          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold"
+        >
+          Le processus
+        </Btn>
       </motion.section>
     </section>
   );

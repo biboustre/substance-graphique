@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
 

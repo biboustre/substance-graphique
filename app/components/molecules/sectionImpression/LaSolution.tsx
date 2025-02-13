@@ -6,7 +6,7 @@ import TitleMain from "../../atoms/TitleMain";
 import dataTextes from "@/app/data/dataTextes";
 import Accordéon from "@/app/features/accordéon/Accordéon";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import Btn from "../../atoms/buttons/Btn";
 
@@ -57,7 +57,7 @@ function TheSolution() {
               key={index}
               title={accordéon.title}
               content={accordéon.content}
-              className="w-[90%] md:w-full mx-auto"
+              className="w-[90%] md:w-full mx-auto py-4"
             />
           ))}
         </section>

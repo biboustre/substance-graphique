@@ -1,7 +1,7 @@
 import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import ImageSection from "../sectionBannerNative/ImageSection";
 
 function PotentielProjet() {
@@ -54,8 +54,8 @@ function PotentielProjet() {
         )}
       </motion.div>
       <motion.section
-        initial={{ y: 100 }} 
-        animate={controls} 
+        initial={{ y: 100 }}
+        animate={controls}
         className="absolute inset-0 flex flex-col justify-center items-center text-white w-full h-screen py-20"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
@@ -65,11 +65,11 @@ function PotentielProjet() {
         </h1>
       </motion.section>
       <motion.div
-        initial={{ y: 900 }} 
-        animate={controls} 
+        initial={{ y: 900 }}
+        animate={controls}
         transition={{ type: "spring", stiffness: 50, damping: 20, delay: 0.5 }}
         style={{ willChange: "transform" }}
-        className="absolute -bottom-10 w-full flex justify-center" 
+        className="absolute -bottom-10 w-full flex justify-center"
       >
         {imgSrc && (
           <ImageSection

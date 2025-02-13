@@ -5,9 +5,9 @@ import Image from "next/image";
 
 function QuestionQrCode() {
   return (
-    <section className=" h-screen relative text-white bg- ">
+    <section className=" h-auto relative text-white ">
       <Image
-        src="/images/vague-violette.webp"
+        src="/images/wave ok.webp"
         alt="Background Image"
         objectFit="cover"
         layout="fill"
@@ -15,14 +15,14 @@ function QuestionQrCode() {
         loading="lazy"
         className=""
       />
-      <section className=" ">
+      <section className="sm:w-[80%] md:w-3/5 mx-auto py-36">
         {dataTextes.qrCode.questionQrCode.accordéons.map((question, index) => (
           <Accordéon
             key={index}
             title={question.title}
             text={question.text}
             content={question.content}
-            className=" "
+            className=""
           />
         ))}
       </section>

@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "../../../hooks/use-Scroll-Animation";
 import Image from "next/image";
 import TitleMain from "../../atoms/TitleMain";
 

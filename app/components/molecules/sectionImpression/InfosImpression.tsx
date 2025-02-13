@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import dataTextes from "@/app/data/dataTextes";
 
@@ -14,7 +14,10 @@ function InfosImpression() {
 
   const icons = dataTextes.impression.infosImpression.icons;
   return (
-    <section ref={sectionRef} className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32">
+    <section
+      ref={sectionRef}
+      className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32"
+    >
       <Image
         src="/images/native/bg-comportement-substance.webp"
         alt="Background Image"

@@ -1,4 +1,3 @@
-
 const dataTextes = {
   home: {
     banner: {
@@ -234,7 +233,7 @@ const dataTextes = {
       title:
         "Votre solution unique pour l'impression de tous vos projets graphiques",
       textMain: `"Bienvenue dans l’univers de l’impression sur-mesure où chaque détail compte et chaque création prend vie avec une précision inégalée. Nous sommes ravis de vous présenter notre solution d’imprimerie premium, où la créativité et l’expertise se rencontrent pour transformer vos idées en réalisations concrètes et abouties."`,
-      src: "/images/vague-violette.webp",
+      src: "/images/wave ok.webp",
       ifnfos: [
         { number: "+20", text: "l'impression réinventée" },
         { number: "+900000", text: "l'impression réinventée" },
@@ -435,7 +434,8 @@ const dataTextes = {
     },
     sliderQrCode: [
       {
-        title: "QR Code 1",
+        id: 1,
+        title: "carte de visite",
         imgSrc: "/images/QR/qr multi.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
@@ -444,7 +444,8 @@ const dataTextes = {
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
-        title: "QR Code 1",
+        id: 2,
+        title: "qr réseaux",
         imgSrc: "/images/QR/qr menu.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
@@ -452,7 +453,67 @@ const dataTextes = {
         text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
-    ]
+      {
+        id: 3,
+        title: "qr paiement",
+        imgSrc: "/images/QR/qr multi.webp",
+        altIcon: "QR Code 1",
+        alt: "QR Code 1",
+        subtitle: "le chocolat chaud c'est pas mal non plus",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 4,  
+        title: "maps",
+        imgSrc: "/images/QR/qr menu.webp",
+        altIcon: "QR Code 2",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 5,
+        title: "menu",
+        imgSrc: "/images/QR/qr multi.webp",
+        altIcon: "QR Code 1",
+        alt: "QR Code 1",
+        subtitle: "le chocolat chaud c'est pas mal non plus",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 6,
+        title: "url",
+        imgSrc: "/images/QR/qr menu.webp",
+        altIcon: "QR Code 2",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 7,
+        title: "coupons",
+        imgSrc: "/images/QR/qr multi.webp",
+        altIcon: "QR Code 1",
+        alt: "QR Code 1",
+        subtitle: "le chocolat chaud c'est pas mal non plus",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 8,
+        title: "wifi",
+        imgSrc: "/images/QR/qr menu.webp",
+        altIcon: "QR Code 2",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+    ],
   },
 };
 

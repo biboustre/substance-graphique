@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import TitleMain from "@/app/components/atoms/TitleMain";
 
@@ -31,7 +31,10 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className={`relative h-auto px-2  ${classNameMain}`}>
+    <section
+      ref={sectionRef}
+      className={`relative h-auto px-2  ${classNameMain}`}
+    >
       <motion.section
         className="absolute inset-0 w-full h-full"
         style={{ willChange: "transform" }}
@@ -74,9 +77,7 @@ function SectionCitation({
             </p>
           ))
         ) : (
-          <p
-            className={`text-white text-xl font-semibold   ${className}`}
-          >
+          <p className={`text-white text-xl font-semibold   ${className}`}>
             {text}
           </p>
         )}

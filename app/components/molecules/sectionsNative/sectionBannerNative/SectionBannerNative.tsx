@@ -3,7 +3,7 @@ import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import TextSection from "./NativeSectionText";
 import ImageSection from "./ImageSection";
-import useScrollAnimation from "@/app/hooks/useScrollAnimation";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 
 interface SectionBannerNativeProps {
   bgSrc: string;
