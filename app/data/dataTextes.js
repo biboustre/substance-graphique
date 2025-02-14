@@ -436,7 +436,7 @@ const dataTextes = {
       {
         id: 1,
         title: "carte de visite",
-        imgSrc: "/images/QR/qr multi.webp",
+        imgSrc: "/images/QR/qr v card.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "le chocolat chaud c'est pas mal non plus",
@@ -446,7 +446,7 @@ const dataTextes = {
       {
         id: 2,
         title: "qr réseaux",
-        imgSrc: "/images/QR/qr menu.webp",
+        imgSrc: "/images/QR/qr reseux.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "QR Code 1",
@@ -456,7 +456,7 @@ const dataTextes = {
       {
         id: 3,
         title: "qr paiement",
-        imgSrc: "/images/QR/qr multi.webp",
+        imgSrc: "/images/QR/qr paiement.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "le chocolat chaud c'est pas mal non plus",
@@ -464,9 +464,9 @@ const dataTextes = {
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
-        id: 4,  
+        id: 4,
         title: "maps",
-        imgSrc: "/images/QR/qr menu.webp",
+        imgSrc: "/images/QR/qr map.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "QR Code 1",
@@ -476,7 +476,7 @@ const dataTextes = {
       {
         id: 5,
         title: "menu",
-        imgSrc: "/images/QR/qr multi.webp",
+        imgSrc: "/images/QR/qr menu.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "le chocolat chaud c'est pas mal non plus",
@@ -486,7 +486,7 @@ const dataTextes = {
       {
         id: 6,
         title: "url",
-        imgSrc: "/images/QR/qr menu.webp",
+        imgSrc: "/images/QR/qr url.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "QR Code 1",
@@ -496,7 +496,7 @@ const dataTextes = {
       {
         id: 7,
         title: "coupons",
-        imgSrc: "/images/QR/qr multi.webp",
+        imgSrc: "/images/QR/qr coupon.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "le chocolat chaud c'est pas mal non plus",
@@ -506,7 +506,17 @@ const dataTextes = {
       {
         id: 8,
         title: "wifi",
-        imgSrc: "/images/QR/qr menu.webp",
+        imgSrc: "/images/QR/qr wifi.webp",
+        altIcon: "QR Code 2",
+        alt: "QR Code 1",
+        subtitle: "QR Code 1",
+        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        iconSrc: "/images/imprimerie/icone/vcard.png",
+      },
+      {
+        id: 9,
+        title: "multi URL",
+        imgSrc: "/images/QR/qr multi.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "QR Code 1",
@@ -514,6 +524,46 @@ const dataTextes = {
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
     ],
+    qrCodesOptimiserFiable: {
+      title: "QR Codes hautement optimisés et fiables",
+      text: "Pourquoi nos QR Codes se démarquent-ils ?",
+    },
+    personnalisationComplete: {
+      title: "Personnalisation complète",
+      text: "Enssemble, explorons comment nos QRCodes dynamiques et design peuvent propulser votre entreprise vers de nouveaux sommets de succès!",
+      src: "/images/QR/bg personalisation.webp",
+    },
+    sectionCardInfoQR: {
+      bgSrc: "/images/wave ok.webp",
+      alt: "image de fond vague violette",
+      imgSrc: "/images/QR/zz.webp",
+      cards: [
+        {
+          title: "Créatiion illimitée:",
+          text: "Notre équipe de designers talentueux travaille en étroite collaboration avec vous pour créer des QR Codes qui incarnent l'essence même de votre marque. Chaque code est une œuvre d'art numérique, captivant instantanément l'attention de votre public cible.",
+          iconSrc: "/images/QR/blur 2 icon.webp",
+          altIcon:"icon Création illimité"
+        },
+        {
+          title: "Dynamisme en temps réel:",
+          text: "Nos QR Codes dynamiques sont modifiables à tout instant, vous offrant la possibilité de mettre à jour leur contenu sans nécessiter de nouveaux codes. Et cela de manière instantané en temps réel, le tout à travers une seule image.",
+          iconSrc: "/images/QR/blur 1 icon.webp",
+          altIcon:"icon Dynamisme en temps réel"
+        },
+        {
+          title: "Taux de numérisation élevé compatibilité Universelle:",
+          text: "Nos QR Codes sont optimisés sur tous les appareils, des smartphones aux tablettes, en passant par les scanners professionnels.Vous pouvez donc utiliser nos QR Codes en toute confiance, sachant que vos informations sont protégées.",
+          iconSrc: "/images/QR/blur 3 icon.webp",
+          altIcon:"icon taux de numérisation élevé"
+        },
+        {
+          title: "Suivi des analyses avancé:",
+          text: "A la demande vous pouvez suivre les performances de vos QR Codes. Mesurez l'engagement, le nombre de scans et l'emplacement du scan. Analysez les données pour affiner votre stratégie marketing et maximiser vos résultats.",
+          iconSrc: "/images/QR/blur 4 icon.webp",
+          altIcon:"icon suivi des analyses avancé"
+        },
+      ],
+    },
   },
 };
 

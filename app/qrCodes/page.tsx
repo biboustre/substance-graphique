@@ -8,6 +8,9 @@ import Marketing from "../components/molecules/sectionQrCode/Marketing";
 import LiberezPotentielProjet from "../components/molecules/sectionQrCode/LiberezPotentielProjet";
 import SliderQrCode from "../components/molecules/sectionQrCode/sliderQrCode/SliderQrCode";
 import UtilisationDeQrCode from "../components/molecules/sectionQrCode/UtilisationDeQrCode";
+import QrCodesOptimiserFiable from "../components/molecules/sectionQrCode/QrCodesOptimiserFiable";
+import PersonnalisationComplete from "../components/molecules/sectionQrCode/PersonnalisationComplete";
+import SectionCardInfoQR from "../components/molecules/sectionQrCode/sectionCardsInfosQR/SectionCardInfoQR";
 
 function page() {
   return (
@@ -24,6 +27,9 @@ function page() {
       <LiberezPotentielProjet />
       <SliderQrCode />
       <UtilisationDeQrCode />
+      <QrCodesOptimiserFiable />
+      <PersonnalisationComplete />
+      <SectionCardInfoQR />
     </>
   );
 }
