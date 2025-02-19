@@ -11,6 +11,10 @@ import UtilisationDeQrCode from "../components/molecules/sectionQrCode/Utilisati
 import QrCodesOptimiserFiable from "../components/molecules/sectionQrCode/QrCodesOptimiserFiable";
 import PersonnalisationComplete from "../components/molecules/sectionQrCode/PersonnalisationComplete";
 import SectionCardInfoQR from "../components/molecules/sectionQrCode/sectionCardsInfosQR/SectionCardInfoQR";
+import CreezQrCodeEtLogo from "../components/molecules/sectionQrCode/CreezQrCodeEtLogo";
+import ImageVersQrCodes from "../components/molecules/sectionQrCode/ImageVersQrCodes";
+import QrCodesFormeUnique from "../components/molecules/sectionQrCode/QrCodesFormeUnique";
+import BoostezVosScan from "../components/molecules/sectionQrCode/BoostezVosScan";
 
 function page() {
   return (
@@ -28,8 +32,12 @@ function page() {
       <SliderQrCode />
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
-      <PersonnalisationComplete />
       <SectionCardInfoQR />
+      <PersonnalisationComplete />
+      <CreezQrCodeEtLogo  />
+      <ImageVersQrCodes />
+      <QrCodesFormeUnique />
+      <BoostezVosScan />
     </>
   );
 }

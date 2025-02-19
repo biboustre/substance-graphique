@@ -17,12 +17,12 @@ function SectionCardInfoQR() {
       <Image
         src={dataTextes.qrCode.sectionCardInfoQR.imgSrc}
         alt={dataTextes.qrCode.sectionCardInfoQR.imgSrc}
-        width={500}
-        height={500}
+        width={450}
+        height={450}
         loading="lazy"
-        className="absolute -z-10 inset-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
-        />
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-y-10 justify-center items-center">
+        className="absolute -z-10 inset-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-60 xl:opacity-100"
+      />
+      <section className="flex flex-col justify-center items-center gap-y-14 sm:flex-row sm:gap-x-0 md:gap-x-[500px] flex-wrap w-full max-w-[1400px] mx-auto">
         {dataTextes.qrCode.sectionCardInfoQR.cards.map((card, index) => (
           <CardInfoQR
             key={index}
@@ -30,7 +30,7 @@ function SectionCardInfoQR() {
             altIconSrc={card.altIcon}
             title={card.title}
             text={card.text}
-            // className="m-0 p-0" 
+            className="m-0 p-0 w-full"
           />
         ))}
       </section>

@@ -79,3 +79,9 @@ background: -webkit-linear-gradient(234deg, rgba(36,0,12,1) 0%, rgba(135,2,144,1
 background: linear-gradient(234deg, rgba(36,0,12,1) 0%, rgba(135,2,144,1) 64%, rgba(72,0,90,1) 100%);
 filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#24000c",endColorstr="#48005a",GradientType=1);
 }
+
+
+/* BG section Image vers QR codes */
+.bg-img-qr {
+  background: rgb(11, 2, 25);
+}

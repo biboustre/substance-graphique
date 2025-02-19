@@ -21,15 +21,15 @@ const ItemsSliderQrCode: React.FC<ItemsSliderQrCodeProps> = ({
   imgSrc,
 }) => {
   return (
-    <section className="flex md:px-14 border-x-2">
-      <section className="w-1/2 flex flex-col gap-8">
-        <section className="flex items-center gap-5">
-          <h1 className="font-bigNoodle text-4xl">{title}</h1>
+    <section className="flex md:flex-col md:px-14 border-r-2">
+      <section className="w-1/2 flex flex-col gap-8 pt-28">
+        <section className="flex items-center gap-5 border-b-2 pb-5">
+          <h1 className="font-bigNoodle text-4xl xl:text-5xl">{title}</h1>
           <Image src={iconSrc} alt={altIcon} height={50} width={50}  />
         </section>
         <section className="flex flex-col gap-5">
-          <h2 className="text-xl">{subtitle}</h2>
-          <p>{text}</p>
+          <h2 className="text-xl xl:text-3xl">{subtitle}</h2>
+          <p className="xl:text-2xl">{text}</p>
         </section>
       </section>
 

@@ -1,3 +1,4 @@
+
 const dataTextes = {
   home: {
     banner: {
@@ -542,28 +543,109 @@ const dataTextes = {
           title: "Créatiion illimitée:",
           text: "Notre équipe de designers talentueux travaille en étroite collaboration avec vous pour créer des QR Codes qui incarnent l'essence même de votre marque. Chaque code est une œuvre d'art numérique, captivant instantanément l'attention de votre public cible.",
           iconSrc: "/images/QR/blur 2 icon.webp",
-          altIcon:"icon Création illimité"
+          altIcon: "icon Création illimité",
         },
         {
           title: "Dynamisme en temps réel:",
           text: "Nos QR Codes dynamiques sont modifiables à tout instant, vous offrant la possibilité de mettre à jour leur contenu sans nécessiter de nouveaux codes. Et cela de manière instantané en temps réel, le tout à travers une seule image.",
           iconSrc: "/images/QR/blur 1 icon.webp",
-          altIcon:"icon Dynamisme en temps réel"
+          altIcon: "icon Dynamisme en temps réel",
         },
         {
           title: "Taux de numérisation élevé compatibilité Universelle:",
           text: "Nos QR Codes sont optimisés sur tous les appareils, des smartphones aux tablettes, en passant par les scanners professionnels.Vous pouvez donc utiliser nos QR Codes en toute confiance, sachant que vos informations sont protégées.",
           iconSrc: "/images/QR/blur 3 icon.webp",
-          altIcon:"icon taux de numérisation élevé"
+          altIcon: "icon taux de numérisation élevé",
         },
         {
           title: "Suivi des analyses avancé:",
           text: "A la demande vous pouvez suivre les performances de vos QR Codes. Mesurez l'engagement, le nombre de scans et l'emplacement du scan. Analysez les données pour affiner votre stratégie marketing et maximiser vos résultats.",
           iconSrc: "/images/QR/blur 4 icon.webp",
-          altIcon:"icon suivi des analyses avancé"
+          altIcon: "icon suivi des analyses avancé",
         },
       ],
     },
+    creezQrCodeEtLogo: {
+      title: "Créez des QR codes avec votre logo de marque",
+      text: "Créez des codes QR personnalisés avec votre logo , nous allons générer des QR codes attrayants et entièrement personnalisables, parfaits pour renforcer la reconnaissance de votre marque. Que ce soit pour diriger vos clients vers votre site, vos réseaux sociaux ou vos offres, chaque code QR devient un outil marketing puissant, avec des analyses détaillées et une résolution optimale pour un scan facile. Engagez et convertissez efficacement vos prospects à chaque scan.",
+      imgSrc: "/images/QR/qr logo.webp",
+      bgSrc: "/images/wave ok.webp",
+      alt: "image de fond vague violette",
+    },
+    imageVersQrCodes: {
+      title : "Images vers QR Codes",
+      text : "Convertissez votre image ou votre logo en QR code qui attirera l'attention de vos clients.",
+      imgSrc : "/images/QR/qr image 1.webp",
+      alt : "logo qr ourson peluche",
+      images : [
+        {
+          src: "/images/QR/qr image coeur.webp",
+          alt: "logo qr coeur",
+        },
+        {
+          src: "/images/QR/eyes image.webp",
+          alt: "logo qr oeil",
+        },
+        {
+          src: "/images/QR/qr logo image.webp",
+          alt: "logo qr code Substance",
+        },
+        {
+          src: "/images/QR/qr blur zone.webp",
+          alt: "logo qr chat",
+        },
+      ],
+    },
+    qrCodesFormeUnique: {
+      title: "QR Codes aux formes uniques",
+      bgSrc: "/images/QR/section formes qr.webp",
+      alt: "fond avec logo qr code",
+      images: [
+        {
+          src: "/images/QR/path form.webp",
+          alt: "qr pate d'ours",
+        },
+        {
+          src: "/images/QR/glass form.webp",
+          alt: "QR tasse café",
+        },
+        {
+          src: "/images/QR/star form.webp",
+          alt: "QR étoile",
+        },
+        {
+          src: "/images/QR/book form.webp",
+          alt: "QR livre",
+        },
+      ],
+    },
+    boostezVosScan: {
+      title : "BOOSTEZ VOS SCANS",
+      bgSrc : "/images/QR/background boostez qr.webp",
+      alt : "fond vague rouge",
+      images : [
+        {
+          src: "/images/QR/qr boostez old.webp",
+          alt: "qr code",
+        },
+        {
+          src: "/images/QR/fleche boostez.webp",
+          alt: "images de flèche",
+        },
+        {
+          src: "/images/QR/logo boostez.webp",
+          alt: "logo subtance",
+        },
+        {
+          src: "/images/QR/fleche boostez.webp",
+          alt: "images de flèche",
+        },
+        {
+          src: "/images/QR/QR boostez.webp",
+          alt: "qr code personnalisé",
+        },
+      ],
+    }
   },
 };
 
