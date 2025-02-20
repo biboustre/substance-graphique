@@ -15,7 +15,7 @@ export const SectionBannerData = [
       title: "aptitudes",
       subtitle: "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
       text: "De la création d'identités visuelles percutantes à la conception de supports imprimés et numériques sophistiqués, en passant par la création de sites web et la mise en page élégante, l'expertise Substance graphique garantit une communication visuelle remarquable. Confiez-nous vos projets et découvrez comment nous transformeront vos visions en réalité graphique.",
-      href: "/about",
+      href: "/aptitudes",
     },
     {
       id: 3,
@@ -24,7 +24,7 @@ export const SectionBannerData = [
       title: "échantillons",
       subtitle: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
       text: "Explorez notre portfolio. Fort d'une spécialisation en communication globale, couvrant le web et le print , nous intervenons de manière ponctuelle ou sur le long terme dans la réalisation de projets graphiques diversifiés. Notre expérience nous permet de répondre efficacement aux besoins des entreprises, des start-ups et des agences de communication, avec pour objectif de proposer des solutions concrètes tout en respectant les délais et le budget impartis.",
-      href: "/about",
+      href: "/echantillions",
     },
     {
       id: 4,
@@ -33,7 +33,7 @@ export const SectionBannerData = [
       title: "QR codes ",
       subtitle: "Découvrez la nouvelle dimension connectée avec nos QR codes dynamiques personnalisés !",
       text: "Créez des expériences interactives uniques pour votre entreprise, reliant instantanément vos clients à du contenu exclusif, des promotions spéciales et bien plus encore. Simplifiez vos campagnes marketing et suivez les performances en temps réel. Transformez votre présence en ligne avec des QR codes sur mesure dès aujourd'hui !",
-      href: "/about",
+      href: "/qrCodes",
     },
     {
       id: 5,
@@ -42,7 +42,7 @@ export const SectionBannerData = [
       title: "impression",
       subtitle: "mprimez de qualité à des tarifs ultras compétitifs",
       text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ?Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
-      href: "/about",
+      href: "/impression",
     },
     {
       id: 6,
@@ -51,6 +51,6 @@ export const SectionBannerData = [
       title: "formation",
       subtitle: "Devenez un Designer Graphique accompli ",
       text: "Le Design Graphique n'a plus de secrets pour nous !Nous vous partageons notre expérience et toutes les connaissances indispensables pour devenir un professionnel du métier.",
-      href: "/about",
+      href: "/formations",
     },
   ];

@@ -1,6 +1,6 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
-import dataTextes from "../data/dataTextes";
+import datas from "../data/dataTextes";
 import {
   ConnectiviteInstantanee,
   QuestionQrCode,
@@ -22,8 +22,8 @@ function page() {
   return (
     <>
       <BannerMain
-        title={dataTextes.qrCode.banner.title}
-        bgSrc={dataTextes.qrCode.banner.bgSrc}
+        title={datas.qrCode.banner.title}
+        bgSrc={datas.qrCode.banner.bgSrc}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
       />
