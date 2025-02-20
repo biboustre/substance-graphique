@@ -573,11 +573,11 @@ const dataTextes = {
       alt: "image de fond vague violette",
     },
     imageVersQrCodes: {
-      title : "Images vers QR Codes",
-      text : "Convertissez votre image ou votre logo en QR code qui attirera l'attention de vos clients.",
-      imgSrc : "/images/QR/qr image 1.webp",
-      alt : "logo qr ourson peluche",
-      images : [
+      title: "Images vers QR Codes",
+      text: "Convertissez votre image ou votre logo en QR code qui attirera l'attention de vos clients.",
+      imgSrc: "/images/QR/qr image 1.webp",
+      alt: "logo qr ourson peluche",
+      images: [
         {
           src: "/images/QR/qr image coeur.webp",
           alt: "logo qr coeur",
@@ -619,14 +619,52 @@ const dataTextes = {
         },
       ],
     },
+    personnalisezQrCodes: {
+      title: "Personnalisez le corps interieur des QR Codes",
+      bgSrc: "/images/wave ok.webp",
+      alt: "fond vague violette",
+      images: [
+        {
+          src: "/images/QR/int5.webp",
+          alt: "qr code",
+          size: { width: 100, height: 100 },
+          desktopSize: { width: 150, height: 150 },
+        },
+        {
+          src: "/images/QR/int3.webp",
+          alt: "qr code",
+          size: { width: 130, height: 130 },
+          desktopSize: { width: 200, height: 200 },
+        },
+        {
+          src: "/images/QR/int1.webp",
+          alt: "qr code",
+          size: { width: 230, height: 230 },
+          desktopSize: { width: 300, height: 300 },
+        },
+        {
+          src: "/images/QR/int2.webp",
+          alt: "qr code",
+          size: { width: 130, height: 130 },
+          desktopSize: { width: 200, height: 200 },
+        },
+        {
+          src: "/images/QR/int4.webp",
+          alt: "qr code",
+          size: { width: 100, height: 100 },
+          desktopSize: { width: 150, height: 150 },
+        },
+      ],
+    },
     boostezVosScan: {
-      title : "BOOSTEZ VOS SCANS",
-      bgSrc : "/images/QR/background boostez qr.webp",
-      alt : "fond vague rouge",
-      images : [
+      title: "BOOSTEZ VOS SCANS",
+      bgSrc: "/images/QR/background boostez qr.webp",
+      alt: "fond vague rouge",
+      images: [
         {
           src: "/images/QR/qr boostez old.webp",
           alt: "qr code",
+          text: "dites au revoir aux anciens qr codes statiques",
         },
         {
           src: "/images/QR/fleche boostez.webp",
@@ -643,9 +681,10 @@ const dataTextes = {
         {
           src: "/images/QR/QR boostez.webp",
           alt: "qr code personnalisé",
+          text: "optez pour des qr codes esthétiques et dynamiques",
         },
       ],
-    }
+    },
   },
 };
 
