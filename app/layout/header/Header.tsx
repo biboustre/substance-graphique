@@ -3,7 +3,7 @@
 import { useState } from "react";
 import NavHeader from "@/app/components/molecules/navigations/NavHeader";
 import Btn from "@/app/components/atoms/buttons/Btn";
-import HamburgerBtn from "@/app/features/hamburgerMenu/HamburgerBtn";
+import HamburgerBtn from "@/app/features/HamburgerBtn";
 import Image from "next/image";
 import Link from "next/link";
 

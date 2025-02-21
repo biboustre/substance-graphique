@@ -4,7 +4,7 @@ import datas from "@/app/data/dataTextes";
 
 function CorpsInterieurQr() {
   return (
-    <section className="relative h-auto xl:h-[60vh]">
+    <section className="relative h-auto">
       <Image
         src={datas.qrCode.personnalisezQrCodes.bgSrc}
         alt="vague violette"
@@ -14,7 +14,7 @@ function CorpsInterieurQr() {
         loading="lazy"
         className="-z-10"
       />
-      <section className="py-32">
+      <section className="py-36">
         <h1 className="text-4xl pb-20 font-bold md:text-5xl text-white text-center ">
           {datas.qrCode.personnalisezQrCodes.title}
         </h1>

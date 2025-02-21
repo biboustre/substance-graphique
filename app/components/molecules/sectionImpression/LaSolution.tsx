@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import TitleMain from "../../atoms/TitleMain";
 import dataTextes from "@/app/data/dataTextes";
-import Accordéon from "@/app/features/accordéon/Accordéon";
+import Accordéon from "@/app/features/Accordéon";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";

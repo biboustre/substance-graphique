@@ -1,4 +1,4 @@
-import Carousel from "@/app/features/carrousel/Carrousel";
+import Carousel from "@/app/features/Carrousel";
 import React from "react";
 import dataTextes from "@/app/data/dataTextes";
 
@@ -14,7 +14,9 @@ function LaboratoireCreatif() {
     infinite: true, // Défilement infini
   };
 
-  const texts = dataTextes.home.laboratoireSubstanceGraphique.texts.map(item => item.text);
+  const texts = dataTextes.home.laboratoireSubstanceGraphique.texts.map(
+    (item) => item.text
+  );
   return (
     <section className="h- bg-black">
       <Carousel texts={texts} className="" settings={customSettings} />

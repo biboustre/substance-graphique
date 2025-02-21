@@ -1,4 +1,4 @@
-import Accordéon from "@/app/features/accordéon/Accordéon";
+import Accordéon from "@/app/features/Accordéon";
 import React from "react";
 import dataTextes from "@/app/data/dataTextes";
 import Image from "next/image";

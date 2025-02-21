@@ -12,3 +12,4 @@ export { default as ImageVersQrCodes } from './ImageVersQrCodes';
 export { default as QrCodesFormeUnique } from './QrCodesFormeUnique';
 export { default as BoostezVosScan } from './BoostezVosScan';
 export { default as CorpsInterieurQr } from './CorpsInterieurQr';
+export { default as SolutionQrCodes } from './SolutionQrCodes';

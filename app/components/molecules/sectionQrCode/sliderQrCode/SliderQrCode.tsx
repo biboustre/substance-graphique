@@ -1,12 +1,11 @@
-'use client';
+"use client";
 
 import React from "react";
 import dataTextes from "@/app/data/dataTextes";
-import Carousel from "@/app/features/carrousel/Carrousel";
+import Carousel from "@/app/features/Carrousel";
 import ItemsSliderQrCode from "./ItemsSliderQrCode";
 
 function SliderQrCode() {
-
   return (
     <section className={`overflow-hidden h-auto py-40 bg-black text-white`}>
       <Carousel className="">

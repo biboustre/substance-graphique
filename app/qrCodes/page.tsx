@@ -16,6 +16,7 @@ import {
   QrCodesFormeUnique,
   BoostezVosScan,
   CorpsInterieurQr,
+  SolutionQrCodes,
 } from "../components/molecules/sectionQrCode";
 
 function page() {
@@ -41,6 +42,8 @@ function page() {
       <QrCodesFormeUnique />
       <BoostezVosScan />
       <CorpsInterieurQr />
+      <SolutionQrCodes />
+      <LiberezPotentielProjet />
     </>
   );
 }

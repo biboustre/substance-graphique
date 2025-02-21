@@ -1,5 +1,5 @@
 import React from "react";
-import Carrousel from "@/app/features/carrousel/Carrousel";
+import Carrousel from "@/app/features/Carrousel";
 import dataTextes from "@/app/data/dataTextes";
 
 const ReferencesSection: React.FC = () => {
@@ -9,10 +9,10 @@ const ReferencesSection: React.FC = () => {
     dots: false,
     slidesToShow: 7,
     centerPadding: "10%",
-    autoplaySpeed: 0, 
-    speed: 2000, 
-    cssEase: "linear", 
-    infinite: true, 
+    autoplaySpeed: 0,
+    speed: 2000,
+    cssEase: "linear",
+    infinite: true,
     responsive: [
       {
         breakpoint: 2000,

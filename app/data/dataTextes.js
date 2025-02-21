@@ -1,4 +1,3 @@
-
 const dataTextes = {
   home: {
     banner: {
@@ -682,6 +681,33 @@ const dataTextes = {
           src: "/images/QR/QR boostez.webp",
           alt: "qr code personnalisé",
           text: "optez pour des qr codes esthétiques et dynamiques",
+        },
+      ],
+    },
+    solutionCompleteQrCode: {
+      title: "Solution complète de QR Codes",
+      text: "De l'aide quand vous en avez le plus besoin ! Nous sommes à vos côtés pour toutes questions",
+      subtitle: "Offres",
+      bgSrc: "/images/QR/back offres.webp",
+      alt: "fond vague rouge",
+      images: [
+        {
+          src: "/images/QR/one.webp",
+          alt: "carte abonnement",
+          size: { width: 400, height: 400 },
+          desktopSize: { width: 150, height: 150 },
+        },
+        {
+          src: "/images/QR/hype.webp",
+          alt: "carte abonnement",
+          size: { width: 400, height: 400 },
+          desktopSize: { width: 150, height: 150 },
+        },
+        {
+          src: "/images/QR/usual.webp",
+          alt: "carte abonnement",
+          size: { width: 400, height: 400 },
+          desktopSize: { width: 150, height: 150 },
         },
       ],
     },
