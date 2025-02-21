@@ -18,6 +18,9 @@ import {
   CorpsInterieurQr,
   SolutionQrCodes,
 } from "../components/molecules/sectionQrCode";
+import ScrollingText from "../features/ScrollingText";
+import Tableau from "../components/molecules/sectionQrCode/Tableau";
+import SecuriteScanQr from "../components/molecules/sectionQrCode/SecuriteScanQr";
 
 function page() {
   return (
@@ -31,18 +34,21 @@ function page() {
       <ConnectiviteInstantanee />
       <QuestionQrCode />
       <Marketing />
+      <ScrollingText text="text ici deroulant" className="bg-black" />
       <LiberezPotentielProjet />
       <SliderQrCode />
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />
       <PersonnalisationComplete />
-      <CreezQrCodeEtLogo  />
+      <CreezQrCodeEtLogo />
       <ImageVersQrCodes />
       <QrCodesFormeUnique />
       <BoostezVosScan />
+      <SecuriteScanQr />
       <CorpsInterieurQr />
       <SolutionQrCodes />
+      <Tableau />
       <LiberezPotentielProjet />
     </>
   );

@@ -1,0 +1,46 @@
+import React from "react";
+import datas from "../../../data/dataTextes";
+import Image from "next/image";
+
+function SecuriteScanQr() {
+  return (
+    <section className="bg-black ">
+      <section className="text-white py-20 sm:px-3">
+        <h1 className="text-3xl font-bold md:text-5xl text-center max-w-[1000px] mx-auto">
+          {datas.qrCode.securitéScanQr.title}
+        </h1>
+        <section className="flex flex-col items-center gap-20 pt-20 md:flex-row md:justify-center md:px-10 max-w-[1700px] mx-auto">
+          <p className="sm:text-xl md:w-1/2 text-center md:text-start lg:text-2xl">
+            {datas.qrCode.securitéScanQr.text}
+          </p>
+          <section className="md:w:1/2">
+            <figure>
+              <Image
+                src={datas.qrCode.securitéScanQr.srcCertified}
+                alt={datas.qrCode.securitéScanQr.altCertified}
+                width={850}
+                height={850}
+                quality={80}
+                loading="lazy"
+              />
+            </figure>
+          </section>
+        </section>
+        <section className="flex justify-center pt-20">
+          <figure>
+            <Image
+              src={datas.qrCode.securitéScanQr.imgLabelSrc}
+              alt={datas.qrCode.securitéScanQr.altLabel}
+              width={850}
+              height={850}
+              quality={80}
+              loading="lazy"
+            />
+          </figure>
+        </section>
+      </section>
+    </section>
+  );
+}
+
+export default SecuriteScanQr;

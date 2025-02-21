@@ -684,6 +684,15 @@ const dataTextes = {
         },
       ],
     },
+    securitéScanQr: {
+      title:
+        "Votre tranquilité d'esprit est notre priorité. Vos scans sont en sécurité avec nous.",
+      text: "Rassurez-vous, la sécurité de vos données est intégrée à chaque couche de notre système, nous veillons à ce que vos données de code QR soient protégées avec les plus hauts niveaux de sécurité de confidentialité.",
+      srcCertified: "/images/QR/labels 2.webp",
+      altCertified: "certification",
+      imgLabelSrc: "/images/QR/labels.webp",
+      altLabel: "label de sécurité",
+    },
     solutionCompleteQrCode: {
       title: "Solution complète de QR Codes",
       text: "De l'aide quand vous en avez le plus besoin ! Nous sommes à vos côtés pour toutes questions",
@@ -711,6 +720,24 @@ const dataTextes = {
         },
       ],
     },
+    tableau: [
+      "Gestion graphique",
+      "Activation du Qr code",
+      "3 QR codes différents au choix",
+      "Fichier PDF ou PNG HD du QR code",
+      "QR code dynamique",
+      "Pas de page publicitaires",
+      "10 000 scans par mois par QR",
+      "Analyse de rapports avancés mensuel à la demande",
+      "URL en marque blanche",
+      "QR code avec logo de marque",
+      "Design de personnalisation du QR",
+      "Design de personnalisation de la page QR",
+      "Gestion de formulaire",
+      "Assistance via Whatsapp",
+      "Résolution téléchargement 20MB",
+      "1 modification par QR et par mois",
+    ],
   },
 };
 

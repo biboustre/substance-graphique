@@ -1,7 +1,6 @@
 import Image from "next/image";
 import React from "react";
 import dataTextes from "@/app/data/dataTextes";
-import ScrollingText from "@/app/features/ScrollingText";
 import TitleMain from "../../atoms/TitleMain";
 
 function LiberezPotentielProjet() {
@@ -17,8 +16,7 @@ function LiberezPotentielProjet() {
         className="absolute object-contain w-full h-full"
       />
 
-      <section>
-        <ScrollingText text="text ici deroulant" className="" />
+      <section className="pt-24">
         <section className="flex flex-col items-center justify-center">
           <Image
             src={dataTextes.qrCode.liberezPotentielProjet.imgSrc}
