@@ -692,6 +692,40 @@ const dataTextes = {
       altCertified: "certification",
       imgLabelSrc: "/images/QR/labels.webp",
       altLabel: "label de sécurité",
+      jaugeSecurite: {
+        bgSrc: "/images/wave ok.webp",
+        imgSrc: "/images/QR/QR security.webp",
+        categorieSecurité: [
+          {
+            title: "Cryptage de données",
+            pourcentage: "100%",
+          },
+          {
+            title: "Conformité rgpd",
+            pourcentage: "100%",
+          },
+          {
+            title: "Safe",
+            pourcentage: "100%",
+          },
+          {
+            title: "Rapide",
+            pourcentage: "100%",
+          },
+          {
+            title: "Fiable",
+            pourcentage: "100%",
+          },
+          {
+            title: "Protection par mot de passe",
+            pourcentage: "100%",
+          },
+          {
+            title: "Certifié soc 2 type II",
+            pourcentage: "100%",
+          },
+        ],
+      }
     },
     solutionCompleteQrCode: {
       title: "Solution complète de QR Codes",

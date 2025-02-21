@@ -1,10 +1,11 @@
 import React from "react";
-import datas from "../../../data/dataTextes";
+import datas from "../../../../data/dataTextes";
 import Image from "next/image";
+import SectionJaugeSecurite from "./SectionJaugeSecurite";
 
 function SecuriteScanQr() {
   return (
-    <section className="bg-black ">
+    <section className="bg-black">
       <section className="text-white py-20 sm:px-3">
         <h1 className="text-3xl font-bold md:text-5xl text-center max-w-[1000px] mx-auto">
           {datas.qrCode.securitéScanQr.title}
@@ -38,6 +39,7 @@ function SecuriteScanQr() {
             />
           </figure>
         </section>
+        <SectionJaugeSecurite />
       </section>
     </section>
   );
