@@ -31,7 +31,7 @@ function page() {
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
       />
-      {/* <ConnectiviteInstantanee />
+      <ConnectiviteInstantanee />
       <QuestionQrCode />
       <Marketing />
       <ScrollingText text="text ici deroulant" className="bg-black" />
@@ -45,7 +45,7 @@ function page() {
       <ImageVersQrCodes />
       <QrCodesFormeUnique />
       <CorpsInterieurQr />
-      <BoostezVosScan /> */}
+      <BoostezVosScan />
       <SecuriteScanQr />
       <SolutionQrCodes />
       <Tableau />
