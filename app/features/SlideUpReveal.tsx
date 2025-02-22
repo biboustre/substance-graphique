@@ -1,0 +1,53 @@
+import React from "react";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+import { motion, useAnimation } from "framer-motion";
+import { useRef } from "react";
+import Image from "next/image";
+
+interface SlideUpRevealProps {
+  className?: string;
+  children: React.ReactNode;
+  src?: string;
+  classNameMain?: string;
+}
+
+const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
+  children,
+  className,
+  src,
+  classNameMain,
+}) => {
+  const controls = useAnimation();
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useScrollAnimation(sectionRef, controls);
+
+  return (
+    <section ref={sectionRef} className={`relative h-auto px-2 ${className}`}>
+      <figure>
+        {src && (
+          <Image
+            src={src}
+            alt="Background Image"
+            layout="fill"
+            objectFit="cover"
+            quality={80}
+            loading="lazy"
+            className=""
+          />
+        )}
+      </figure>
+      <motion.section
+        initial={{ y: 100 }}
+        animate={controls}
+        style={{ willChange: "transform" }}
+        transition={{ type: "spring", stiffness: 50, damping: 20 }}
+        className={`${classNameMain}`}
+      >
+        {children}
+      </motion.section>
+    </section>
+  );
+};
+
+export default SlideUpReveal;

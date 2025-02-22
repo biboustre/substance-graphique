@@ -17,7 +17,7 @@ const ComportementSubstance: React.FC = () => {
       className=" relative h-[1500px] md:h-[80vh] overflow-hidden"
       ref={sectionRef}
     >
-      <motion.div className="size-full" style={{ willChange: "transform" }}>
+      <figure className="size-full">
         <Image
           src="/images/native/bg-comportement-substance.webp"
           alt="Background Image Desktop"
@@ -27,7 +27,7 @@ const ComportementSubstance: React.FC = () => {
           loading="lazy"
           className=""
         />
-      </motion.div>
+      </figure>
       <motion.section
         initial={{ y: 100 }} // Initialiser la position en bas
         animate={controls}

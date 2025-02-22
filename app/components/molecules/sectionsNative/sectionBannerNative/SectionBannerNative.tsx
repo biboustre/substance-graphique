@@ -32,9 +32,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       ref={sectionRef}
       className="relative h-screen w-full xl:h-[80vh] overflow-hidden"
     >
-      <motion.div
-        className="absolute inset-0 w-full h-full"
-        style={{ willChange: "transform" }}
+      <figure
       >
         {bgSrc && (
           <Image
@@ -44,10 +42,10 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
             objectFit="cover"
             quality={80}
             loading="lazy"
-            className="z-0"
+            className=""
           />
         )}
-      </motion.div>
+      </figure>
       <motion.section
         initial={{ y: 100 }}
         animate={controls}

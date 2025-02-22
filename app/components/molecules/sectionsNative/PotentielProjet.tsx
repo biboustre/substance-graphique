@@ -2,7 +2,7 @@ import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
-import ImageSection from "../sectionBannerNative/ImageSection";
+import ImageSection from "./sectionBannerNative/ImageSection";
 
 function PotentielProjet() {
   const controls = useAnimation();

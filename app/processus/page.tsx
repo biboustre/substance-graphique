@@ -3,7 +3,7 @@ import BannerMain from "../components/molecules/banner/BannerMain";
 import dataTextes from "../data/dataTextes";
 import NosEchanges from "../components/molecules/sectionProcessus/NosEchanges";
 import ScrollingText from "../features/ScrollingText";
-import SectionCitation from "../components/molecules/sectionsNative/sectionCitation/SectionCitation";
+import SectionCitation from "../components/molecules/sectionsNative/SectionCitation";
 import PotentielProjet from "../components/molecules/sectionProcessus/LiberezPotentiel";
 import EchantillonsPortfolio from "../components/molecules/sectionProcessus/EchantillonsPortfolio";
 

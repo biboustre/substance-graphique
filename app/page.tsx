@@ -4,12 +4,12 @@ import React, { useEffect, useState } from "react";
 import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerMain from "./components/molecules/banner/BannerMain";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
-import SectionCitation from "./components/molecules/sectionsNative/sectionCitation/SectionCitation";
-import ComportementSubstance from "./components/molecules/sectionsNative/comportementSubtance/ComportementSubstance";
-import RetourExperiences from "./components/molecules/sectionsNative/retourExperiences/RetourExperiences";
-import ReferencesSection from "./components/molecules/sectionsNative/references/ReferencesSection";
+import SectionCitation from "./components/molecules/sectionsNative/SectionCitation";
+import ComportementSubstance from "./components/molecules/sectionsNative/ComportementSubstance";
+import RetourExperiences from "./components/molecules/sectionsNative/RetourExperiences";
+import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
 import dataTextes from "./data/dataTextes";
-import PotentielProjet from "./components/molecules/sectionsNative/potentielProjet/PotentielProjet";
+import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjet";
 import ScrollingText from "./features/ScrollingText";
 
 interface BannerSectionDataProps {

@@ -1,4 +1,4 @@
-import SectionCitation from "../sectionsNative/sectionCitation/SectionCitation";
+import SectionCitation from "../sectionsNative/SectionCitation";
 import dataTextes from "../../../data/dataTextes";
 import Btn from "../../atoms/buttons/Btn";
 

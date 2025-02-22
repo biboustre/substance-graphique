@@ -1,5 +1,5 @@
 import React from "react";
-import SectionCitation from "../sectionsNative/sectionCitation/SectionCitation";
+import SectionCitation from "../sectionsNative/SectionCitation";
 import dataTextes from "@/app/data/dataTextes";
 import Btn from "../../atoms/buttons/Btn";
 

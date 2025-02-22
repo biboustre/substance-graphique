@@ -9,9 +9,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  reactStrictMode: true, // Active le mode strict de React
+  reactStrictMode: true, 
   experimental: {
-    optimizeCss: true, // Optimise le CSS
+    optimizeCss: true, 
     // nextScriptWorkers: true, 
   },
 };

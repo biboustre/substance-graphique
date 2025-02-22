@@ -36,10 +36,10 @@ const Accordéon: React.FC<AccordionProps> = ({
         className="flex justify-between items-center w-full px-4 sm:px-0 pt-4 text-left text-xl font-bold text-white"
         onClick={toggleAccordion}
       >
-        <span className="md:text-[27px] xl:text-4xl">{title}</span>
+        <span className="md:text-[27px] xl:text-[30px]">{title}</span>
         <span className="text-6xl font-normal">{isOpen ? "-" : "+"}</span>
       </button>
-      {text && <p className="pb-8 px-4 text-white sm:px-0 md:text-[18px] xl:text-[24px]">{text}</p>}
+      {text && <p className="pb-8 px-4 text-white sm:px-0 md:text-[18px] w-[90%] xl:text-[20px]">{text}</p>}
       <div
         ref={contentRef}
         className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"

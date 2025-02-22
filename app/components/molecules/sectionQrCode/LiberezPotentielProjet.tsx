@@ -1,11 +1,20 @@
+"use client";
+
 import Image from "next/image";
-import React from "react";
+import React, { useRef } from "react";
 import dataTextes from "@/app/data/dataTextes";
 import TitleMain from "../../atoms/TitleMain";
+import { motion, useAnimation } from "framer-motion";
+import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 
 function LiberezPotentielProjet() {
+  const controls = useAnimation();
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useScrollAnimation(sectionRef, controls);
+
   return (
-    <section className="relative h-auto bg-black">
+    <section ref={sectionRef} className="relative h-auto bg-black">
       <Image
         src={dataTextes.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
@@ -16,21 +25,31 @@ function LiberezPotentielProjet() {
         className="absolute object-contain w-full h-full"
       />
 
-      <section className="pt-24">
-        <section className="flex flex-col items-center justify-center">
-          <Image
-            src={dataTextes.qrCode.liberezPotentielProjet.imgSrc}
-            alt="LiberezPotentielProjet"
-            width={700}
-            height={600}
-            loading="lazy"
-            quality={80}
-            className=""
-          />
-          <TitleMain title={dataTextes.qrCode.liberezPotentielProjet.title} className="text-white max-w-[1000px]" />
-          <p className="text-white text-xl xl:text-2xl">{dataTextes.qrCode.liberezPotentielProjet.text}</p>
-        </section>
-      </section>
+      <motion.section
+        ref={sectionRef}
+        initial={{ y: 100 }}
+        animate={controls}
+        style={{ willChange: "transform" }}
+        transition={{ type: "spring", stiffness: 50, damping: 20 }}
+        className="flex flex-col items-center justify-center pt-24"
+      >
+        <Image
+          src={dataTextes.qrCode.liberezPotentielProjet.imgSrc}
+          alt="LiberezPotentielProjet"
+          width={700}
+          height={600}
+          loading="lazy"
+          quality={80}
+          className=""
+        />
+        <TitleMain
+          title={dataTextes.qrCode.liberezPotentielProjet.title}
+          className="text-white max-w-[1000px]"
+        />
+        <p className="text-white text-xl xl:text-2xl">
+          {dataTextes.qrCode.liberezPotentielProjet.text}
+        </p>
+      </motion.section>
     </section>
   );
 }

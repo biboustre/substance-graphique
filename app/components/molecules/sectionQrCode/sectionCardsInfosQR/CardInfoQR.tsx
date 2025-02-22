@@ -11,7 +11,7 @@ interface CardInfoQRProps {
 
 const CardInfoQR: React.FC<CardInfoQRProps> = ({iconSrc, altIconSrc, title, text, className}) => {
   return (
-    <section className={` sm:w-[400px] h-[500px] sm:px-10 rounded-3xl text-white py-10 shadow-lg shadow-white flex flex-col justify-center items-center gap-10 bg-white/10 ${className}`}>
+    <section className={` w-[90%] h-auto py-10 sm:px-5 rounded-3xl text-white shadow-lg shadow-white flex flex-col justify-center items-center gap-6 bg-white/10 md:w-[300px] lg:w-[336px] ${className}`}>
       <Image
         src={iconSrc}
         alt={altIconSrc}
@@ -20,8 +20,8 @@ const CardInfoQR: React.FC<CardInfoQRProps> = ({iconSrc, altIconSrc, title, text
         height={80}
         className=""
       />
-      <h2 className="text-3xl text-center font-bold">{title}</h2>
-      <p className="text-center text-xl">{text}</p>
+      <h2 className="text-3xl text-center font-bold  lg:text-3xl">{title}</h2>
+      <p className="text-center text-xl lg:text-[18px]">{text}</p>
     </section>
   );
 };
