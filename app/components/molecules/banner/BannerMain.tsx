@@ -14,6 +14,7 @@ interface BannerMainProps {
   videoSrc?: string;
   classNameDescription?: string;
   classNameTitle?: string;
+  classNameBgSrc?: string;
   setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
@@ -25,6 +26,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameDescription = "",
   classNameTitle = "",
   videoSrc = "",
+  classNameBgSrc = "",
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -55,14 +57,16 @@ const BannerMain: React.FC<BannerMainProps> = ({
           <source src={videoSrc} type="video/mp4" />
         </video>
       ) : (
-        <Image
-          src={bgSrc}
-          alt="Background Image"
-          fill
-          quality={80}
-          className="z-0  w-full h-[100vh]  object-right object-cover"
-          priority
-        />
+        <figure>
+          <Image
+            src={bgSrc}
+            alt="Background Image"
+            fill
+            quality={80}
+            className={`z-0  w-full h-[100vh]  object-right object-cover ${classNameBgSrc}`}
+            priority
+          />
+        </figure>
       )}
       <figure className="absolute -bottom-72 -right-64 w-[900px] h-[900px] z-0 ">
         {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}

@@ -9,7 +9,7 @@ interface NavHeaderProps {
 const links = [
   { number: "01", href: "/", text: "Home" },
   { number: "02", href: "/about", text: "Aptitudes" },
-  { number: "03", href: "/services", text: "échantillons" },
+  { number: "03", href: "/echantillions", text: "échantillons" },
   { number: "04", href: "/processus", text: "processus" },
   { number: "05", href: "/qrCodes", text: "qr codes" },
   { number: "06", href: "/impression", text: "impression" },

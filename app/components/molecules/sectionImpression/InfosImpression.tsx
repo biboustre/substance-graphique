@@ -1,38 +1,17 @@
 "use client";
 
-import React, { useRef } from "react";
-import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+import React from "react";
 import Image from "next/image";
 import data from "@/app/data/datas";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function InfosImpression() {
-  const controls = useAnimation();
-  const sectionRef = useRef<HTMLDivElement>(null);
-
-  useScrollAnimation(sectionRef, controls);
-
   return (
-    <section
-      ref={sectionRef}
+    <SlideUpReveal
       className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32"
+      src="/images/native/bg-comportement-substance.webp"
     >
-      <Image
-        src="/images/native/bg-comportement-substance.webp"
-        alt="Background Image"
-        style={{ objectFit: "cover" }}
-        fill
-        quality={80}
-        loading="lazy"
-        className="-z-10 absolute"
-      />
-      <motion.section
-        initial={{ y: 100 }}
-        animate={controls}
-        style={{ willChange: "transform" }}
-        transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="flex flex-col gap-20 md:flex-row md:gap-2 xl:gap-10"
-      >
+      <section className="flex flex-col gap-20 md:flex-row md:gap-2 xl:gap-10">
         {data.impression.infosImpression.icons.map((icon, index) => (
           <figure
             key={index}
@@ -55,8 +34,8 @@ function InfosImpression() {
             </figcaption>
           </figure>
         ))}
-      </motion.section>
-    </section>
+      </section>
+    </SlideUpReveal>
   );
 }
 

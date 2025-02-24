@@ -1,11 +1,16 @@
-
-
 import TitleMain from "@/app/components/atoms/TitleMain";
 import Image from "next/image";
 import React from "react";
-import data from "@/app/data/datas";
 
-const CardsAperçuProposition = () => {
+interface CardsAperçuPropositionProps {
+    index: number;
+    src: string;
+    alt: string;
+    title: string;
+    text: string;
+}
+
+const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({index, src, alt, title, text}) => {
   const getFigureClass = (index: number) => {
     switch (index) {
       case 0:
@@ -25,14 +30,12 @@ const CardsAperçuProposition = () => {
 
   return (
     <>
-      {data.impression.aperçuProposition.contentCards.map((card, index) => (
-        <figure
-          key={index}
-          className={`relative group inline-block ${getFigureClass(index)} `}
+    <figure
+          className={`relative group inline-block cursor-default ${getFigureClass(index)} `}
         >
           <Image
-            src={card.src}
-            alt={card.alt}
+            src={src}
+            alt={alt}
             layout="fill"
             objectFit="cover"
             quality={80}
@@ -42,14 +45,13 @@ const CardsAperçuProposition = () => {
           <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
             <TitleMain
               className="text-2xl font-bold text-white"
-              title={card.title}
+              title={title}
             />
             <p className="text-lg text-white">
-              {card.text}
+              {text}
             </p>
           </figcaption>
         </figure>
-      ))}
     </>
   );
 };

@@ -1,20 +1,19 @@
 import React from "react";
 import Btn from "../../atoms/buttons/Btn";
 import Image from "next/image";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
 
 function NosEchanges() {
   return (
     <section className="h-[1650px] md:h-[1030px] relative bg-black">
       <Image
-        src={dataTextes.processus.nosEchanges.bgSrc}
+        src={data.processus.nosEchanges.bgSrc}
         alt="Background Image"
-        style={{ objectFit: "cover" }}
         fill
         quality={80}
         loading="lazy"
-        className="z-10 absolute"
+        className="z-10 absolute object-cover"
       />
       <section className="absolute inset-0 z-10 text-white flex flex-col items-center gap-32">
         <section className="md:px-20">
@@ -72,7 +71,7 @@ function NosEchanges() {
         </section>
       </section>
       <Image
-        src={dataTextes.processus.nosEchanges.imgSrc}
+        src={data.processus.nosEchanges.imgSrc}
         alt="Background Image"
         width={600}
         height={600}

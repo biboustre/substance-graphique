@@ -1,3 +1,4 @@
+
 const dataTextes = {
   home: {
     banner: {
@@ -819,6 +820,56 @@ const dataTextes = {
       "1 modification par QR et par mois",
     ],
   },
+  echantillions: {
+    banner:{
+      title: "ÉCHANTILLON",
+      bgSrc: "/images/native/baniere echantillons.webp",
+    },
+    contentCards: [
+      {
+        title: "Flyers 1",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/impress-flyer.webp",
+        alt: "Flyer",
+      },
+      {
+        title: "Flyers 2",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/impress-affiche.webp",
+        alt: "Affiche",
+      },
+      {
+        title: "Flyers 3",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/impress-stickers.webp",
+        alt: "Stickers",
+      },
+      {
+        title: "Flyers 4",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/brochure.webp",
+        alt: "Brochure",
+      },
+      {
+        title: "Flyers 5",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/adhesifs.webp",
+        alt: "Adhésifs",
+      },
+      {
+        title: "Flyers 6",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/impress-packaging.webp",
+        alt: "Packaging",
+      },
+      {
+        title: "Flyers 7",
+        text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+        src: "/images/imprimerie/impress-materiel.webp",
+        alt: "Matériel",
+      },
+    ],
+  }
 };
 
 export default dataTextes;
