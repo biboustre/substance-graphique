@@ -21,8 +21,8 @@ function InfosImpression() {
       <Image
         src="/images/native/bg-comportement-substance.webp"
         alt="Background Image"
-        objectFit="cover"
-        layout="fill"
+        style={{ objectFit: "cover" }}
+        fill
         quality={80}
         loading="lazy"
         className="-z-10 absolute"

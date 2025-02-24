@@ -32,8 +32,8 @@ function PotentielProjet() {
             <Image
               src={bgSrc}
               alt="Background Image"
-              layout="fill"
-              objectFit="cover"
+              fill
+              style={{ objectFit: "cover" }}
               quality={80}
               loading="lazy"
               className="z-10"
@@ -44,9 +44,8 @@ function PotentielProjet() {
           <Image
             src={bgSrc2}
             alt="Background Image"
-            layout="fill"
-            objectFit="cover"
-            objectPosition="left"
+            fill
+            style={{ objectFit: "cover", objectPosition: "left" }}
             quality={80}
             loading="lazy"
             className="z-0"

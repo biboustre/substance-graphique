@@ -58,13 +58,10 @@ const BannerMain: React.FC<BannerMainProps> = ({
         <Image
           src={bgSrc}
           alt="Background Image"
-          // layout="fill"
-          // objectFit="cover"
-          width={1080}
-          height={1080}
+          fill
           quality={80}
-          className="z-0  w-full h-[100vh] "
-          loading="lazy"
+          className="z-0  w-full h-[100vh]  object-right object-cover"
+          priority
         />
       )}
       <figure className="absolute -bottom-72 -right-64 w-[900px] h-[900px] z-0 ">

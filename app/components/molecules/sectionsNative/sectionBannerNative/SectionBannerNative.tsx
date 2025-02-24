@@ -38,11 +38,10 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
           <Image
             src={bgSrc}
             alt="Background Image"
-            layout="fill"
-            objectFit="cover"
+            fill
             quality={80}
             loading="lazy"
-            className=""
+            className="object-cover"
           />
         )}
       </figure>

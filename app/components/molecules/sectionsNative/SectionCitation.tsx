@@ -44,8 +44,8 @@ function SectionCitation({
     //       <Image
     //         src={src}
     //         alt="Background Image"
-    //         layout="fill"
-    //         objectFit="cover"
+    //         fill
+    //         style={{ objectFit: "cover" }}
     //         quality={80}
     //         loading="lazy"
     //         className="z-10"

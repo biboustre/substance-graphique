@@ -13,7 +13,7 @@ const JaugeSecurite: React.FC<JaugeSecuriteProps> = ({ text, pourcentage, classN
         <button>
           
         </button>
-        <span className="font-bold uppercase font-bigNoodle text-2xl text-center">
+        <span className="font-bold uppercase font-bigNoodle text-2xl text-center tracking-wider">
         {text}
       </span>
       </section>

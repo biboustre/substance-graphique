@@ -22,7 +22,7 @@ import ScrollingText from "../features/ScrollingText";
 import Tableau from "../components/molecules/sectionQrCode/Tableau";
 import SecuriteScanQr from "../components/molecules/sectionQrCode/sectionSecuriter/SecuriteScanQr";
 
-function page() {
+function QrCode() {
   return (
     <>
       <BannerMain
@@ -54,4 +54,4 @@ function page() {
   );
 }
 
-export default page;
+export default QrCode;

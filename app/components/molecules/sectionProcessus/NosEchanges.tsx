@@ -10,8 +10,8 @@ function NosEchanges() {
       <Image
         src={dataTextes.processus.nosEchanges.bgSrc}
         alt="Background Image"
-        objectFit="cover"
-        layout="fill"
+        style={{ objectFit: "cover" }}
+        fill
         quality={80}
         loading="lazy"
         className="z-10 absolute"
@@ -38,7 +38,9 @@ function NosEchanges() {
             </p>
           </section>
           <section className="py-10 border-t-2 w-[90%]">
-            <h2 className="text-2xl font-bold">3. Les propositions et les échanges s&apos;intensifient.</h2>
+            <h2 className="text-2xl font-bold">
+              3. Les propositions et les échanges s&apos;intensifient.
+            </h2>
             <p>
               C&apos;est une véritable collaboration humaine et professionnelle,
               où chaque aspect de votre projet est méticuleusement peaufiné pour
@@ -46,7 +48,9 @@ function NosEchanges() {
             </p>
           </section>
           <section className="py-10 border-t-2 w-[90%]">
-            <h2 className="text-2xl font-bold">4. La validation de notre travail, la livraison du projet.</h2>
+            <h2 className="text-2xl font-bold">
+              4. La validation de notre travail, la livraison du projet.
+            </h2>
             <p>
               Notre objectif ultime : votre satisfaction totale. Dans notre
               laboratoire créatif, votre succès est notre plus grande
@@ -72,8 +76,8 @@ function NosEchanges() {
         alt="Background Image"
         width={600}
         height={600}
-        // objectFit="cover"
-        // layout="fill"
+        // style={{ objectFit: "cover" }}
+        // fill
         quality={80}
         loading="lazy"
         className="z-0 absolute left-1/2 bottom-16 transform -translate-x-1/2"

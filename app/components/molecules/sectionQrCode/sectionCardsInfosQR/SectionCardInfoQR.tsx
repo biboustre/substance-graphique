@@ -11,8 +11,8 @@ function SectionCardInfoQR() {
       <Image
         src={dataTextes.qrCode.sectionCardInfoQR.bgSrc}
         alt={dataTextes.qrCode.sectionCardInfoQR.bgSrc}
-        objectFit="cover"
-        layout="fill"
+        style={{ objectFit: "cover" }}
+        fill
         loading="lazy"
         className="-z-10"
       />

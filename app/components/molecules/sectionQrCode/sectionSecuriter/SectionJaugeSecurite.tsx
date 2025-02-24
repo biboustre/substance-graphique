@@ -9,8 +9,8 @@ function SectionJaugeSecurite() {
         <Image
           src={datas.qrCode.securitéScanQr.jaugeSecurite.bgSrc}
           alt="jauge securite"
-          layout="fill"
-          objectFit="cover"
+          fill
+          style={{ objectFit: "cover" }}
           loading="lazy"
           quality={80}
           className="-z-10"

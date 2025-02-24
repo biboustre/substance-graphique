@@ -13,8 +13,8 @@
 //         <Image
 //           src={imgSrc}
 //           alt={altText}
-//           layout="fill"
-//           objectFit="contain"
+//           fill
+//           style={{ objectFit: "contain" }}
 //           quality={80}
 //           className="rounded-lg"
 //           loading="lazy"
@@ -53,8 +53,8 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
         <Image
           src={imgSrc}
           alt={altText}
-          layout="fill"
-          objectFit="contain"
+          fill
+          style={{ objectFit: "contain" }}
           quality={80}
           className="rounded-lg"
           loading="lazy"

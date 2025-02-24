@@ -15,7 +15,7 @@ const CardInfoQR: React.FC<CardInfoQRProps> = ({iconSrc, altIconSrc, title, text
       <Image
         src={iconSrc}
         alt={altIconSrc}
-        objectFit="contain"
+        style={{ objectFit: "contain" }}
         width={80}
         height={80}
         className=""

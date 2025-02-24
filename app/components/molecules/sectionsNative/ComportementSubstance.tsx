@@ -13,29 +13,25 @@ const ComportementSubstance: React.FC = () => {
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section
-      className=" relative h-[1500px] md:h-[80vh] overflow-hidden"
-      ref={sectionRef}
-    >
-      <figure className="size-full">
+    <section className="relative  h-auto overflow-hidden" ref={sectionRef}>
+      <figure className="size-full ">
         <Image
           src="/images/native/bg-comportement-substance.webp"
           alt="Background Image Desktop"
-          layout="fill"
-          objectFit="cover"
+          fill
           quality={80}
           loading="lazy"
-          className=""
+          className="object-cover"
         />
       </figure>
       <motion.section
-        initial={{ y: 100 }} // Initialiser la position en bas
+        initial={{ y: 100 }}
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="absolute inset-0 w-full h-full flex flex-col items-center z-10 gap-36 md:gap-0"
+        className=" flex flex-col items-center z-10 gap-36 md:gap-0 py-20"
       >
-        <section className="text-white flex flex-col gap-4 pt-20 md:pt-10">
+        <section className="text-white flex flex-col gap-4 ">
           <TitleMain title="comportement de la substance" />
           <h2 className="text-center text-xl font-bold">
             Du concept à la création, nous maîtrisons la formule
@@ -50,7 +46,7 @@ const ComportementSubstance: React.FC = () => {
             width={400}
             quality={80}
             loading="lazy"
-            className="block sm:hidden z-0"
+            className="block sm:hidden z-0 size-auto"
           />
           {/* Image desktop */}
           <Image
@@ -60,7 +56,7 @@ const ComportementSubstance: React.FC = () => {
             width={900}
             quality={80}
             loading="lazy"
-            className="hidden sm:block z-0"
+            className="hidden sm:block z-0 size-auto"
           />
           <motion.figcaption
             initial={{ y: 200 }}

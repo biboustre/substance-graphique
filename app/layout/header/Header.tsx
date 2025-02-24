@@ -30,14 +30,16 @@ const Header: React.FC = () => {
             alt="logo"
             width={100}
             height={100}
-            className="relative z-50"
+            className="relative z-50 size-auto"
+            priority
           />
           <Image
             src="/images/logo/img-substance.webp"
             alt="logo"
             width={250}
             height={100}
-            className="hidden md:block transition-opacity duration-300"
+            className="hidden md:block transition-opacity duration-300 size-auto"
+            priority
           />
         </figure>
         </Link>

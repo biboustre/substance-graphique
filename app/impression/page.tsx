@@ -15,7 +15,7 @@ import ServiceGraphique from "../components/molecules/sectionImpression/ServiceG
 import AperçuProposition from "../components/molecules/sectionImpression/AperçuProposition";
 import InfosImpression from "../components/molecules/sectionImpression/InfosImpression";
 
-function page() {
+function Impression() {
   return (
     <>
       <BannerMain
@@ -48,4 +48,4 @@ function page() {
   );
 }
 
-export default page;
+export default Impression;

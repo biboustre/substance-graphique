@@ -9,8 +9,8 @@ function QuestionQrCode() {
       <Image
         src="/images/wave ok.webp"
         alt="Background Image"
-        objectFit="cover"
-        layout="fill"
+        style={{ objectFit: "cover" }}
+        fill
         quality={80}
         loading="lazy"
         className=""

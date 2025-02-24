@@ -9,6 +9,7 @@ interface SlideUpRevealProps {
   children: React.ReactNode;
   src?: string;
   classNameMain?: string;
+  alt?: string;
 }
 
 const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
@@ -16,6 +17,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   className,
   src,
   classNameMain,
+  alt = "",
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -28,9 +30,9 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
         {src && (
           <Image
             src={src}
-            alt="Background Image"
-            layout="fill"
-            objectFit="cover"
+            alt={alt}
+            fill
+            style={{ objectFit: "cover" }}
             quality={80}
             loading="lazy"
             className=""
