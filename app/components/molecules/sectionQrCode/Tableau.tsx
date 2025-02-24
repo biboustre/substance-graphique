@@ -1,8 +1,7 @@
 import React from "react";
-import dataTableau from "../../../data/dataTextes";
+import dataTableau from "../../../data/datas";
 
 function Tableau() {
-
   return (
     <section className="bg-black py-10">
       <section className="w-[95%] mx-auto rounded-xl overflow-hidden">

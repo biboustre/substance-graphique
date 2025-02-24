@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
 import React from "react";
 import Image from "next/image";
-import dataTextes from "../../../../data/dataTextes";
+import dataTextes from "../../../../data/datas";
 import CardInfoQR from "./CardInfoQR";
 
 function SectionCardInfoQR() {
@@ -32,7 +32,9 @@ function SectionCardInfoQR() {
             altIconSrc={card.altIcon}
             title={card.title}
             text={card.text}
-            className={`${index === 1 ? "mb-60" : index === 2 ? "mt-60" : ""} md:mb-0 md:mt-0`}
+            className={`${
+              index === 1 ? "mb-60" : index === 2 ? "mt-60" : ""
+            } md:mb-0 md:mt-0`}
           />
         ))}
       </section>

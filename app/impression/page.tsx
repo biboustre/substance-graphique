@@ -3,7 +3,7 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
 import SectionCitation from "../components/molecules/sectionsNative/SectionCitation";
-import dataTextes from "../data/dataTextes";
+import data from "../data/datas";
 import ExperiencesImpression from "../components/molecules/sectionImpression/ExperiencesImpression";
 import TheSolution from "../components/molecules/sectionImpression/LaSolution";
 import ScrollingText from "../features/ScrollingText";
@@ -12,21 +12,21 @@ import DownloadPDF from "../components/molecules/sectionImpression/UploadPDF";
 import PartenaireIdeal from "../components/molecules/sectionImpression/PartenaireIdeal";
 import RetourExperiences from "../components/molecules/sectionsNative/RetourExperiences";
 import ServiceGraphique from "../components/molecules/sectionImpression/ServiceGraphique";
-import AperçuProposition from "../components/molecules/sectionImpression/AperçuProposition";
+import AperçuProposition from "../components/molecules/sectionImpression/aperçuProposition/AperçuProposition";
 import InfosImpression from "../components/molecules/sectionImpression/InfosImpression";
 
 function Impression() {
   return (
     <>
       <BannerMain
-        title={dataTextes.impression.banner.title}
-        bgSrc={dataTextes.impression.banner.bgSrc}
-        imgSrc={dataTextes.impression.banner.imgSrc}
+        title={data.impression.banner.title}
+        bgSrc={data.impression.banner.bgSrc}
+        imgSrc={data.impression.banner.imgSrc}
       />
       <SectionCitation
-        title={dataTextes.impression.citation.title}
-        text={dataTextes.impression.citation.textMain}
-        src={dataTextes.impression.citation.src}
+        title={data.impression.citation.title}
+        text={data.impression.citation.textMain}
+        src={data.impression.citation.src}
         className="lg:text-3xl max-w-[1300px]"
         classNameMain="xl:py-20"
       >

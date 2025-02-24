@@ -1,6 +1,6 @@
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
-import dataTextes from "../../../data/dataTextes";
+import dataTextes from "../../../data/datas";
 import Btn from "../../atoms/buttons/Btn";
 
 function PartenaireIdeal() {

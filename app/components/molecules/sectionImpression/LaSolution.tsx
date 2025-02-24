@@ -3,7 +3,7 @@
 import React, { useRef } from "react";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import TitleMain from "../../atoms/TitleMain";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import Accordéon from "@/app/features/Accordéon";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
@@ -39,20 +39,20 @@ function TheSolution() {
         />
         <section>
           <SubtitleMain
-            subtitle={dataTextes.impression.solution.subtitle}
+            subtitle={data.impression.solution.subtitle}
             className="text-center font-bigNoodle"
           />
           <TitleMain
-            title={dataTextes.impression.solution.title}
+            title={data.impression.solution.title}
             className="text-fuchsia-300"
           />
           <p className="text-center py-20 font-bold text-xl">
-            {dataTextes.impression.solution.text}
+            {data.impression.solution.text}
           </p>
         </section>
 
         <section className="sm:px-10">
-          {dataTextes.impression.solution.accordéons.map((accordéon, index) => (
+          {data.impression.solution.accordéons.map((accordéon, index) => (
             <Accordéon
               key={index}
               title={accordéon.title}

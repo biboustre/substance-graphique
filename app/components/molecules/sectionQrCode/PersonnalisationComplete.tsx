@@ -1,14 +1,14 @@
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 function PersonnalisationComplete() {
   return (
     <>
       <SectionCitation
-        src={dataTextes.qrCode.personnalisationComplete.src}
-        title={dataTextes.qrCode.personnalisationComplete.title}
-        text={dataTextes.qrCode.personnalisationComplete.text}
+        src={data.qrCode.personnalisationComplete.src}
+        title={data.qrCode.personnalisationComplete.title}
+        text={data.qrCode.personnalisationComplete.text}
         className="md:text-4xl max-w-[1000px]"
         classNameMain="py-20"
       />

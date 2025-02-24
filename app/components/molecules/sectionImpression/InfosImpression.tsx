@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 function InfosImpression() {
   const controls = useAnimation();
@@ -12,7 +12,6 @@ function InfosImpression() {
 
   useScrollAnimation(sectionRef, controls);
 
-  const icons = dataTextes.impression.infosImpression.icons;
   return (
     <section
       ref={sectionRef}
@@ -34,7 +33,7 @@ function InfosImpression() {
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
         className="flex flex-col gap-20 md:flex-row md:gap-2 xl:gap-10"
       >
-        {icons.map((icon, index) => (
+        {data.impression.infosImpression.icons.map((icon, index) => (
           <figure
             key={index}
             className="flex flex-col items-center gap-3 text-center text-white"

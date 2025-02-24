@@ -6,100 +6,7 @@ import Image from "next/image";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import dataTextes from "@/app/data/dataTextes";
-
-// const sliderQrCode = [
-//   {
-//     id: 1,
-//     title: "carte de visite",
-//     imgSrc: "/images/QR/qr v card.webp",
-//     altIcon: "QR Code 1",
-//     alt: "QR Code 1",
-//     subtitle: "le chocolat chaud c'est pas mal non plus",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 2,
-//     title: "qr réseaux",
-//     imgSrc: "/images/QR/qr reseux.webp",
-//     altIcon: "QR Code 2",
-//     alt: "QR Code 1",
-//     subtitle: "QR Code 1",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 3,
-//     title: "qr paiement",
-//     imgSrc: "/images/QR/qr paiement.webp",
-//     altIcon: "QR Code 1",
-//     alt: "QR Code 1",
-//     subtitle: "le chocolat chaud c'est pas mal non plus",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 4,
-//     title: "maps",
-//     imgSrc: "/images/QR/qr map.webp",
-//     altIcon: "QR Code 2",
-//     alt: "QR Code 1",
-//     subtitle: "QR Code 1",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 5,
-//     title: "menu",
-//     imgSrc: "/images/QR/qr menu.webp",
-//     altIcon: "QR Code 1",
-//     alt: "QR Code 1",
-//     subtitle: "le chocolat chaud c'est pas mal non plus",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 6,
-//     title: "url",
-//     imgSrc: "/images/QR/qr url.webp",
-//     altIcon: "QR Code 2",
-//     alt: "QR Code 1",
-//     subtitle: "QR Code 1",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 7,
-//     title: "coupons",
-//     imgSrc: "/images/QR/qr coupon.webp",
-//     altIcon: "QR Code 1",
-//     alt: "QR Code 1",
-//     subtitle: "le chocolat chaud c'est pas mal non plus",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 8,
-//     title: "wifi",
-//     imgSrc: "/images/QR/qr wifi.webp",
-//     altIcon: "QR Code 2",
-//     alt: "QR Code 1",
-//     subtitle: "QR Code 1",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-//   {
-//     id: 9,
-//     title: "multi URL",
-//     imgSrc: "/images/QR/qr multi.webp",
-//     altIcon: "QR Code 2",
-//     alt: "QR Code 1",
-//     subtitle: "QR Code 1",
-//     text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-//     iconSrc: "/images/imprimerie/icone/vcard.png",
-//   },
-// ];
+import data from "@/app/data/datas";
 
 function UtilisationDeQrCode() {
   const sliderRef = useRef<Slider | null>(null);
@@ -130,7 +37,7 @@ function UtilisationDeQrCode() {
         </p>
 
         <section className="flex flex-wrap justify-center lg:justify-start gap-5 mb-10">
-          {dataTextes.qrCode.sliderQrCode.map((btn, index) => (
+          {data.qrCode.sliderQrCode.map((btn, index) => (
             <Btn
               key={btn.id}
               className="rounded-full w-44 border py-3 px-5 text-xl font-bigNoodle bg-black text-white flex items-center justify-center gap-3 md:w-auto"
@@ -143,7 +50,7 @@ function UtilisationDeQrCode() {
         </section>
 
         <Slider ref={sliderRef} {...settings} className="">
-          {dataTextes.qrCode.sliderQrCode.map((item) => (
+          {data.qrCode.sliderQrCode.map((item) => (
             <section key={item.id} className="sm:p-4 md:pt-0 h-auto lg:px-28">
               <Image
                 src={item.imgSrc}

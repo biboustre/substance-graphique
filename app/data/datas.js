@@ -301,6 +301,52 @@ const dataTextes = {
         },
       ],
     },
+    aperçuProposition: {
+      contentCards: [
+        {
+          title: "Flyers 1",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/impress-flyer.webp",
+          alt: "Flyer",
+        },
+        {
+          title: "Flyers 2",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/impress-affiche.webp",
+          alt: "Affiche",
+        },
+        {
+          title: "Flyers 3",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/impress-stickers.webp",
+          alt: "Stickers",
+        },
+        {
+          title: "Flyers 4",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/brochure.webp",
+          alt: "Brochure",
+        },
+        {
+          title: "Flyers 5",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/adhesifs.webp",
+          alt: "Adhésifs",
+        },
+        {
+          title: "Flyers 6",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/impress-packaging.webp",
+          alt: "Packaging",
+        },
+        {
+          title: "Flyers 7",
+          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          src: "/images/imprimerie/impress-materiel.webp",
+          alt: "Matériel",
+        },
+      ],
+    },
     uploadPDF: {
       text: `"Télécharger notre PDF "Conseil de graphiste" pour vos projets d'impression"`,
       src: "/images/imprimerie/banniere-pdf.webp",
@@ -725,7 +771,7 @@ const dataTextes = {
             pourcentage: "100%",
           },
         ],
-      }
+      },
     },
     solutionCompleteQrCode: {
       title: "Solution complète de QR Codes",

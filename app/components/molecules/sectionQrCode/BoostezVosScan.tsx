@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React, { useState } from "react";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function BoostezVosScan() {
@@ -10,15 +10,15 @@ function BoostezVosScan() {
   return (
 
     <SlideUpReveal
-      src={dataTextes.qrCode.boostezVosScan.bgSrc}
+      src={data.qrCode.boostezVosScan.bgSrc}
       alt="image de fond vague rouge"
       className="pb-28 pt-16 text-center flex flex-col gap-10 text-white"
     >
       <h1 className="text-4xl font-bold md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
-        {dataTextes.qrCode.boostezVosScan.title}
+        {data.qrCode.boostezVosScan.title}
       </h1>
       <section className="flex flex-col gap-14 items-center justify-center lg:flex-row">
-        {dataTextes.qrCode.boostezVosScan.images.map((img, index) => (
+        {data.qrCode.boostezVosScan.images.map((img, index) => (
           <figure key={index} className="flex flex-col items-center gap-5">
             <Image
               src={img.src}

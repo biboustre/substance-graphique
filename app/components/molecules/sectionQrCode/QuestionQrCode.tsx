@@ -1,6 +1,6 @@
 import Accordéon from "@/app/features/Accordéon";
 import React from "react";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import Image from "next/image";
 
 function QuestionQrCode() {
@@ -16,7 +16,7 @@ function QuestionQrCode() {
         className=""
       />
       <section className="sm:w-[80%] md:w-3/5 mx-auto py-36 xl:py-72">
-        {dataTextes.qrCode.questionQrCode.accordéons.map((question, index) => (
+        {data.qrCode.questionQrCode.accordéons.map((question, index) => (
           <Accordéon
             key={index}
             title={question.title}

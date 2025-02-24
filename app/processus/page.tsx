@@ -1,6 +1,6 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
-import dataTextes from "../data/dataTextes";
+import dataTextes from "../data/datas";
 import NosEchanges from "../components/molecules/sectionProcessus/NosEchanges";
 import ScrollingText from "../features/ScrollingText";
 import SectionCitation from "../components/molecules/sectionsNative/SectionCitation";

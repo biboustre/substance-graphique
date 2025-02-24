@@ -1,8 +1,8 @@
 import React from "react";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 function ExperiencesImpression() {
-  const infos = dataTextes.impression.citation.ifnfos;
+  const infos = data.impression.citation.ifnfos;
   return (
     <section className="w-full uppercase flex flex-col items-center justify-center gap-20 text-white font-bigNoodle tracking-wider md:flex-row">
       {infos.map((info, index) => (

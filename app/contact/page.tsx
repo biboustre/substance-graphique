@@ -1,6 +1,6 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
-import dataTextes from "../data/dataTextes";
+import dataTextes from "../data/datas";
 import FormContact from "../components/organisms/FormContact";
 
 function page() {

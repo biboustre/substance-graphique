@@ -1,14 +1,14 @@
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import Btn from "../../atoms/buttons/Btn";
 
 function ServiceGraphique() {
   return (
     <SectionCitation
-      title={dataTextes.impression.serviceGraphique.title}
-      text={dataTextes.impression.serviceGraphique.text}
-      src={dataTextes.impression.serviceGraphique.src}
+      title={data.impression.serviceGraphique.title}
+      text={data.impression.serviceGraphique.text}
+      src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
       className="xl:w-[1100px] xl:text-2xl"
     >

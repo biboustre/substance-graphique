@@ -1,13 +1,13 @@
 import React from "react";
 import Carousel from "@/app/features/Carrousel";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 interface RetourExperiencesProps {
   className?: string;
 }
 
 const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className }) => {
-  const texts = dataTextes.home.retourExperiences.textes.map(
+  const texts = data.home.retourExperiences.textes.map(
     (item) => item.text
   );
 

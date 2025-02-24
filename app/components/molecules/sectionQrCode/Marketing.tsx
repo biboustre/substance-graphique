@@ -1,14 +1,14 @@
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 function Marketing() {
   return (
     <section className="">
       <SectionCitation
-        title={dataTextes.qrCode.marketing.title}
-        text={dataTextes.qrCode.marketing.text}
-        src={dataTextes.qrCode.marketing.imgSrc}
+        title={data.qrCode.marketing.title}
+        text={data.qrCode.marketing.text}
+        src={data.qrCode.marketing.imgSrc}
         classNameHr="bg-white"
         className="lg:text-3xl max-w-[1000px] xl:py-10"
         classNameMain="xl:py-28 md:px-28"

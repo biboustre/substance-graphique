@@ -1,9 +1,9 @@
 import React from "react";
 import Carrousel from "@/app/features/Carrousel";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 
 const ReferencesSection: React.FC = () => {
-  const { title, images } = dataTextes.home.references;
+  const { title, images } = data.home.references;
 
   const customSettings = {
     dots: false,

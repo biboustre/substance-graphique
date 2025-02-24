@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React, { useRef } from "react";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import TitleMain from "../../atoms/TitleMain";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
@@ -16,7 +16,7 @@ function LiberezPotentielProjet() {
   return (
     <section ref={sectionRef} className="relative h-auto bg-black">
       <Image
-        src={dataTextes.qrCode.liberezPotentielProjet.bgSrc}
+        src={data.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
         width={1920}
         height={1080}
@@ -34,7 +34,7 @@ function LiberezPotentielProjet() {
         className="flex flex-col items-center justify-center pt-24"
       >
         <Image
-          src={dataTextes.qrCode.liberezPotentielProjet.imgSrc}
+          src={data.qrCode.liberezPotentielProjet.imgSrc}
           alt="LiberezPotentielProjet"
           width={700}
           height={600}
@@ -43,11 +43,11 @@ function LiberezPotentielProjet() {
           className=""
         />
         <TitleMain
-          title={dataTextes.qrCode.liberezPotentielProjet.title}
+          title={data.qrCode.liberezPotentielProjet.title}
           className="text-white max-w-[1000px]"
         />
         <p className="text-white text-xl xl:text-2xl">
-          {dataTextes.qrCode.liberezPotentielProjet.text}
+          {data.qrCode.liberezPotentielProjet.text}
         </p>
       </motion.section>
     </section>

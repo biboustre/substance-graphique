@@ -1,6 +1,6 @@
 import React from "react";
 import TitleMain from "../../atoms/TitleMain";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
 
 function ConnectiviteInstantanee() {
@@ -14,21 +14,21 @@ function ConnectiviteInstantanee() {
         className="absolute inset-0 w-full h-full object-cover -z-10"
       >
         <source
-          src={dataTextes.qrCode.connectiviteInstantanee.videoSrc}
+          src={data.qrCode.connectiviteInstantanee.videoSrc}
           type="video/mp4"
         />
       </video>
       <section className="md:w-3/5 h-full pt-32 md:mx-auto text-white flex flex-col items-center justify-center gap-10 ">
         <TitleMain
-          title={dataTextes.qrCode.connectiviteInstantanee.title}
+          title={data.qrCode.connectiviteInstantanee.title}
           className=""
         />
         <SubtitleMain
-          subtitle={dataTextes.qrCode.connectiviteInstantanee.subtitle}
+          subtitle={data.qrCode.connectiviteInstantanee.subtitle}
           className="md:text-3xl text-center mt-20 xl:text-4xl"
         />
         <p className="text-center text-xl xl:text-2xl max-w-[1000px] xl:font-semibold">
-          {dataTextes.qrCode.connectiviteInstantanee.text}
+          {data.qrCode.connectiviteInstantanee.text}
         </p>
       </section>
     </section>

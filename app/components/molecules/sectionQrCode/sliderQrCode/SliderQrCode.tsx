@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import dataTextes from "@/app/data/dataTextes";
+import data from "@/app/data/datas";
 import Carousel from "@/app/features/Carrousel";
 import ItemsSliderQrCode from "./ItemsSliderQrCode";
 
@@ -9,7 +9,7 @@ function SliderQrCode() {
   return (
     <section className={`overflow-hidden h-auto py-40 bg-black text-white`}>
       <Carousel className="">
-        {dataTextes.qrCode.sliderQrCode.map((img, index) => (
+        {data.qrCode.sliderQrCode.map((img, index) => (
           <ItemsSliderQrCode
             key={index}
             title={img.title}

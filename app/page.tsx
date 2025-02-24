@@ -8,7 +8,7 @@ import SectionCitation from "./components/molecules/sectionsNative/SectionCitati
 import ComportementSubstance from "./components/molecules/sectionsNative/ComportementSubstance";
 import RetourExperiences from "./components/molecules/sectionsNative/RetourExperiences";
 import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
-import dataTextes from "./data/dataTextes";
+import dataTextes from "./data/datas";
 import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjet";
 import ScrollingText from "./features/ScrollingText";
 

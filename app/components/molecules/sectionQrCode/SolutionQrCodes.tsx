@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React from "react";
-import datas from "../../../data/dataTextes";
+import datas from "../../../data/datas";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function SolutionQrCodes() {

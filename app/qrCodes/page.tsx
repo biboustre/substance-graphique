@@ -1,6 +1,6 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
-import datas from "../data/dataTextes";
+import datas from "../data/datas";
 import {
   ConnectiviteInstantanee,
   QuestionQrCode,

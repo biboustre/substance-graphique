@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "autoprefixer": "^10.4.20",
+    "critters": "^0.0.25",
     "framer-motion": "^12.0.0",
     "next": "15.1.5",
     "react": "^19.0.0",

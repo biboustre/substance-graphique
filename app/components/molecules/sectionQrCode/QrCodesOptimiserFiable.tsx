@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
 import Image from "next/image";
 import React from "react";
-import dataTextes from "../../../data/dataTextes";
+import dataTextes from "../../../data/datas";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function QrCodesOptimiserFiable() {
