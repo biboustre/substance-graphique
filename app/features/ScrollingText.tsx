@@ -47,7 +47,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
               WebkitTextStroke: "2px white",
             }}
           >
-            {text}.
+            {text}
           </span>
         ))}
       </motion.section>
