@@ -13,6 +13,7 @@ interface CardsAperçuPropositionProps {
   href?: string;
 }
 
+// modifier le nom en suprimant "proposition"
 const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
   index,
   src,
@@ -50,7 +51,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       transition={{
         opacity: { duration: 2, delay: 0.5 },
         // y: { duration: 2, delay: 0.5 },
-        scale: { duration: 0.3 },
+        scale: { duration: 0.4 },
       }}
     >
       <Link href={href} className="size-full inline-block">

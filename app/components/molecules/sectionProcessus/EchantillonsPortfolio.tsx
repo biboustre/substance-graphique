@@ -27,7 +27,7 @@ function EchantillonsPortfolio() {
         <p className="text-xl md:text-3xl font-bold text-center">
           {data.processus.echantillonPortfolio.text}
         </p>
-        <Btn className="text-white border px-4 py-2 rounded-full text-4xl">
+        <Btn href="/echantillions" className="text-white border px-4 py-2 rounded-full text-4xl">
           Analyser
         </Btn>
       </section>
