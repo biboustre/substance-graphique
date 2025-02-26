@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "./layout/header/Header";
 import Footer from "./layout/footer/Footer";
+import CursorCircle from "./features/CursorCircle";
 
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <CursorCircle />
         <Header />
         <main className="overflow-hidden">{children}</main>
         <Footer />

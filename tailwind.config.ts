@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import tailwindcssAnimate from "tailwindcss-animate";
 
 export default {
   content: [
@@ -13,11 +14,13 @@ export default {
         foreground: "var(--foreground)",
       },
       fontFamily: {
-        bigNoodle: ['Big Noodle Titling', 'sans-serif'],
-        montserrat: ['Montserrat', 'sans-serif'],
-        ubuntu: ['Ubuntu', 'sans-serif'],
+        bigNoodle: ["Big Noodle Titling", "sans-serif"],
+        montserrat: ["Montserrat", "sans-serif"],
+        ubuntu: ["Ubuntu", "sans-serif"],
       },
     },
   },
-  plugins: [],
+  plugins: [
+    tailwindcssAnimate,
+    ],
 } satisfies Config;

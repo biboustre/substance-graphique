@@ -1,4 +1,3 @@
-
 const dataTextes = {
   home: {
     banner: {
@@ -823,8 +822,9 @@ const dataTextes = {
   echantillions: {
     banner:{
       title: "ÉCHANTILLON",
-      bgSrc: "/images/native/baniere echantillons.webp",
+      bgSrc: "/images/native/banniere echantillons.webp",
     },
+    title: "Découvrez notre portfolio",
     contentCards: [
       {
         title: "Flyers 1",

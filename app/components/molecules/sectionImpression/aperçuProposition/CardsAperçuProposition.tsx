@@ -1,16 +1,26 @@
 import TitleMain from "@/app/components/atoms/TitleMain";
 import Image from "next/image";
 import React from "react";
+import { motion } from "framer-motion";
+import Link from "next/link";
 
 interface CardsAperçuPropositionProps {
-    index: number;
-    src: string;
-    alt: string;
-    title: string;
-    text: string;
+  index: number;
+  src: string;
+  alt: string;
+  title: string;
+  text: string;
+  href?: string;
 }
 
-const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({index, src, alt, title, text}) => {
+const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
+  index,
+  src,
+  alt,
+  title,
+  text,
+  href = "",
+}) => {
   const getFigureClass = (index: number) => {
     switch (index) {
       case 0:
@@ -29,30 +39,35 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({index,
   };
 
   return (
-    <>
-    <figure
-          className={`relative group inline-block cursor-default ${getFigureClass(index)} `}
-        >
-          <Image
-            src={src}
-            alt={alt}
-            layout="fill"
-            objectFit="cover"
-            quality={80}
-            loading="lazy"
-            className="rounded-xl"
-          />
-          <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
-            <TitleMain
-              className="text-2xl font-bold text-white"
-              title={title}
-            />
-            <p className="text-lg text-white">
-              {text}
-            </p>
-          </figcaption>
-        </figure>
-    </>
+    <motion.figure
+      className={`relative group inline-block cursor-pointer ${getFigureClass(
+        index
+      )}`}
+      initial={{ opacity: 0, y: 0 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      whileHover={{ scale: 0.95 }}
+      viewport={{ once: true }}
+      transition={{
+        opacity: { duration: 2, delay: 0.5 },
+        // y: { duration: 2, delay: 0.5 },
+        scale: { duration: 0.3 },
+      }}
+    >
+      <Link href={href} className="size-full inline-block">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          quality={80}
+          loading="lazy"
+          className="rounded-xl object-cover"
+        />
+        <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+          <TitleMain className="text-2xl font-bold text-white" title={title} />
+          <p className="text-lg text-white">{text}</p>
+        </figcaption>
+      </Link>
+    </motion.figure>
   );
 };
 
