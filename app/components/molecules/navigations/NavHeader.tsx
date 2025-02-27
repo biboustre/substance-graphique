@@ -1,22 +1,11 @@
 import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
-
+import { motion, AnimatePresence } from "framer-motion";
+import datas from "@/app/data/datas";
 interface NavHeaderProps {
   isOpen: boolean;
   closeMenu: () => void;
 }
-
-const links = [
-  { number: "01", href: "/", text: "Home" },
-  { number: "02", href: "/about", text: "Aptitudes" },
-  { number: "03", href: "/echantillions", text: "échantillons" },
-  { number: "04", href: "/processus", text: "processus" },
-  { number: "05", href: "/qrCodes", text: "qr codes" },
-  { number: "06", href: "/impression", text: "impression" },
-  { number: "07", href: "/training", text: "formations" },
-  { number: "08", href: "/contact", text: "Contact" },
-  { number: "09", href: "/faq", text: "faq" },
-];
 
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   return (
@@ -46,14 +35,24 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
       </Btn>
 
       <ul className="text-white text-6xl uppercase flex flex-col gap-4">
-        {links.map((link) => (
-          <li key={link.number} className="relative flex items-center justify-center font-bigNoodle">
-            <Link href={link.href} onClick={closeMenu} className="flex items-center">
-                <span className="text-2xl transform -translate-y-1/2">{link.number}</span>
-                <span className="ml-6">{link.text}</span>
-            </Link>
-          </li>
-        ))}
+        <AnimatePresence>
+          {isOpen &&
+            datas.linksHearder.map((link) => (
+              <motion.li
+                key={link.number}
+                className="relative flex items-center justify-center font-bigNoodle hover:text-fuchsia-500"
+                initial={{ opacity: 0, y: 50 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -50 }}
+                transition={{ duration: 0.5, delay: parseInt(link.number) * 0.1 }}
+              >
+                <Link href={link.href} onClick={closeMenu} className="flex items-center">
+                  <span className="text-2xl transform -translate-y-1/2">{link.number}</span>
+                  <span className="ml-6">{link.text}</span>
+                </Link>
+              </motion.li>
+            ))}
+        </AnimatePresence>
       </ul>
     </nav>
   );

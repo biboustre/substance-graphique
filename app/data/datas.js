@@ -1,4 +1,15 @@
 const dataTextes = {
+  linksHearder: [
+    { number: "01", href: "/", text: "Home" },
+    { number: "02", href: "/about", text: "Aptitudes" },
+    { number: "03", href: "/echantillions", text: "échantillons" },
+    { number: "04", href: "/processus", text: "processus" },
+    { number: "05", href: "/qrCodes", text: "qr codes" },
+    { number: "06", href: "/impression", text: "impression" },
+    { number: "07", href: "/training", text: "formations" },
+    { number: "08", href: "/contact", text: "Contact" },
+    { number: "09", href: "/faq", text: "faq" },
+  ],
   home: {
     banner: {
       title: "le laboratoire qui détient votre identité visuelle",
@@ -820,7 +831,7 @@ const dataTextes = {
     ],
   },
   echantillions: {
-    banner:{
+    banner: {
       title: "ÉCHANTILLON",
       bgSrc: "/images/native/banniere echantillons.webp",
     },
@@ -869,7 +880,7 @@ const dataTextes = {
         alt: "Matériel",
       },
     ],
-  }
+  },
 };
 
 export default dataTextes;

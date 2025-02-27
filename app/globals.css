@@ -27,7 +27,7 @@
   src: url("/fonts/Ubuntu-RI.ttf") format("truetype");
 }
 
-/* ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
+/********** ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
   0% {
     background-position: 200% 0;
@@ -52,57 +52,73 @@
   animation: gradient-scroll 3s linear infinite;
 }
 
-/* ANIMATION OUVERTURE/FERMETURE MENU */
+/************ ANIMATION OUVERTURE/FERMETURE MENU */
 .navHeader {
-  transition: transform 0.5s ease-in-out;
-  transform: translateX(100%);
+  transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
 }
 
 .nav-open {
-  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
 }
 
 .nav-close {
-  transform: translateX(100%);
+  opacity: 0;
+  visibility: hidden;
 }
 
-/* BG-Référence */
+/********* BG-Référence */
 .bg-ref {
   background-color: rgb(25, 10, 40);
 }
 
-/* bg SECTION QR Code optimisé et fiable  */
+/******* bg SECTION QR Code optimisé et fiable  */
 .bg-Qr-optimiser-fiable {
-  background: rgb(36,0,12);
-background: -moz-linear-gradient(234deg, rgba(36,0,12,1) 0%, rgba(135,2,144,1) 64%, rgba(72,0,90,1) 100%);
-background: -webkit-linear-gradient(234deg, rgba(36,0,12,1) 0%, rgba(135,2,144,1) 64%, rgba(72,0,90,1) 100%);
-background: linear-gradient(234deg, rgba(36,0,12,1) 0%, rgba(135,2,144,1) 64%, rgba(72,0,90,1) 100%);
-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#24000c",endColorstr="#48005a",GradientType=1);
+  background: rgb(36, 0, 12);
+  background: -moz-linear-gradient(
+    234deg,
+    rgba(36, 0, 12, 1) 0%,
+    rgba(135, 2, 144, 1) 64%,
+    rgba(72, 0, 90, 1) 100%
+  );
+  background: -webkit-linear-gradient(
+    234deg,
+    rgba(36, 0, 12, 1) 0%,
+    rgba(135, 2, 144, 1) 64%,
+    rgba(72, 0, 90, 1) 100%
+  );
+  background: linear-gradient(
+    234deg,
+    rgba(36, 0, 12, 1) 0%,
+    rgba(135, 2, 144, 1) 64%,
+    rgba(72, 0, 90, 1) 100%
+  );
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#24000c",endColorstr="#48005a",GradientType=1);
 }
 
-
-/* BG section Image vers QR codes */
+/********** BG section Image vers QR codes */
 .bg-img-qr {
   background: rgb(13, 2, 31);
 }
-/*CURSEUR CIRCLE*/
+/**********CURSEUR CIRCLE*/
 .cursor-circle {
   position: fixed;
-  width: 40px; 
-  height: 40px; 
-  border: 2px solid white; 
+  width: 40px;
+  height: 40px;
+  border: 2px solid white;
   border-radius: 50%;
   pointer-events: none; /* Empêche le cercle d'interférer avec les clics */
   transform: translate(-50%, -50%);
-  z-index: 9999; 
+  z-index: 9999;
   transition: width 0.3s ease, height 0.3s ease, background 0.3s ease;
 }
 
 .hovering-link {
-  width: 60px; 
+  width: 60px;
   height: 60px;
-  background: url('/images/ssss.webp') no-repeat center center;
+  background: url("/images/ssss.webp") no-repeat center center;
   background-size: cover;
   background-color: white;
 }
-
