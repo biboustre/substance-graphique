@@ -54,7 +54,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         scale: { duration: 0.4 },
       }}
     >
-      <Link href={href} className="size-full inline-block">
+      <Link href={href} className="size-full inline-block ">
         <Image
           src={src}
           alt={alt}

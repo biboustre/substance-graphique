@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerMain from "./components/molecules/banner/BannerMain";
 import { SectionBannerData } from "./data/dataSectionBannerNative";
@@ -34,36 +34,6 @@ const Home: React.FC = () => {
     fetchData();
   }, []);
 
-  const scrollButtonRef = useRef<HTMLButtonElement>(null);
-  const [isButtonHidden, setIsButtonHidden] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 0) {
-        setIsButtonHidden(true);
-      } else {
-        setIsButtonHidden(false);
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
-
-  const handleScrollButtonClick = () => {
-    if (scrollButtonRef.current) {
-      window.scrollTo({
-        top:
-          scrollButtonRef.current.offsetTop +
-          scrollButtonRef.current.clientHeight,
-        behavior: "smooth",
-      });
-      setIsButtonHidden(true);
-    }
-  };
-
   return (
     <>
       <BannerMain
@@ -92,13 +62,6 @@ const Home: React.FC = () => {
       <RetourExperiences className="bg-black" />
       <ReferencesSection />
       <PotentielProjet />
-      <button
-        ref={scrollButtonRef}
-        className={`absolute left-0 bottom-5 w-40 h-40 bg-white rounded-full cursor-pointer transition-transform duration-1000 ease-in-out opacity-100 ${
-          isButtonHidden ? "transform -translate-x-full opacity-0" : ""
-        }`}
-        onClick={handleScrollButtonClick}
-      ></button>
     </>
   );
 };

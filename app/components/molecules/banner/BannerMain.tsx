@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
+import ButtonCircle from "@/app/features/ButtonCircle";
 
 interface BannerMainProps {
   bgSrc?: string;
@@ -30,8 +31,6 @@ const BannerMain: React.FC<BannerMainProps> = ({
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
-  const scrollButtonRef = useRef<HTMLButtonElement>(null);
-  const [isButtonHidden, setIsButtonHidden] = useState(false);
 
   useEffect(() => {
     controls.start({
@@ -46,32 +45,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
   useScrollAnimation(sectionRef, controls);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 0) {
-        setIsButtonHidden(true);
-      } else {
-        setIsButtonHidden(false);
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
-
-  const handleScrollButtonClick = () => {
-    if (scrollButtonRef.current) {
-      window.scrollTo({
-        top:
-          scrollButtonRef.current.offsetTop +
-          scrollButtonRef.current.clientHeight,
-        behavior: "smooth",
-      });
-      setIsButtonHidden(true);
-    }
-  };
+ 
 
   return (
       <section className="relative h-screen w-full bg-gradient-to-t from-black to-transparent">
@@ -118,13 +92,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
           )}
         </motion.section>
         <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>
-        <button
-          ref={scrollButtonRef}
-          className={`absolute left-0 bottom-5 w-40 h-40 bg-white rounded-full cursor-pointer transition-transform duration-1000 ease-in-out opacity-100 ${
-            isButtonHidden ? "transform -translate-x-full opacity-0" : ""
-          }`}
-          onClick={handleScrollButtonClick}
-        ></button>
+        <ButtonCircle />
       </section>
   );
 };
