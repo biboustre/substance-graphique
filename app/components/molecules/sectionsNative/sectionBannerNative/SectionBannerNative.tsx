@@ -1,4 +1,4 @@
-import Image from "next/image";
+// import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import TextSection from "./NativeSectionText";
@@ -30,9 +30,10 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   return (
     <section
       ref={sectionRef}
-      className="relative h-screen w-full xl:h-[80vh] overflow-hidden"
+      className="relative h-auto w-full xl:h-[80vh] overflow-hidden pt-5 md:py-10 lg:pt-20 parallaxNative"
+      style={{ backgroundImage: `url(${bgSrc})` }}
     >
-      <figure
+      {/* <figure
       >
         {bgSrc && (
           <Image
@@ -41,14 +42,14 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
             fill
             quality={80}
             loading="lazy"
-            className="object-cover"
+            className="object-cover "
           />
         )}
-      </figure>
+      </figure> */}
       <motion.section
         initial={{ y: 100 }}
         animate={controls}
-        className="absolute inset-0 flex flex-col-reverse justify-center max-w-[1900px] mx-auto md:flex-row z-10 text-white w-full sm:px-2 md:pl-10 xl:pl-0"
+        className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
@@ -65,3 +66,4 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
 };
 
 export default SectionBannerNative;
+
