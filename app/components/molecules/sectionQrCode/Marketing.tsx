@@ -11,7 +11,7 @@ function Marketing() {
         src={data.qrCode.marketing.imgSrc}
         classNameHr="bg-white"
         className="lg:text-3xl max-w-[1000px] xl:py-10"
-        classNameMain="xl:py-28 md:px-28"
+        classNameMain="xl:py-28 md:px-28 "
       />
     </section>
   );

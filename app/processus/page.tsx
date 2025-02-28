@@ -4,8 +4,9 @@ import dataTextes from "../data/datas";
 import NosEchanges from "../components/molecules/sectionProcessus/NosEchanges";
 import ScrollingText from "../features/ScrollingText";
 import SectionCitation from "../components/molecules/sectionsNative/SectionCitation";
-import PotentielProjet from "../components/molecules/sectionProcessus/LiberezPotentiel";
+// import PotentielProjet from "../components/molecules/sectionProcessus/LiberezPotentiel";
 import EchantillonsPortfolio from "../components/molecules/sectionProcessus/EchantillonsPortfolio";
+import { LiberezPotentielProjet } from "../components/molecules/sectionQrCode";
 
 function page() {
   return (
@@ -21,9 +22,10 @@ function page() {
       <SectionCitation
         text={dataTextes.processus.citation.text}
         src={dataTextes.processus.citation.src}
-        className="md:text-4xl lg:w-[75%] lg:text-5xl py-20"
+        className="md:text-4xl lg:w-[75%] lg:text-5xl py-20 max-w-[900px]"
       />
-      <PotentielProjet />
+      {/* <PotentielProjet /> */}
+      <LiberezPotentielProjet />
       <EchantillonsPortfolio />
     </>
   );

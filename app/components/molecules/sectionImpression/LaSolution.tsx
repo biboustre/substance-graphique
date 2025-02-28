@@ -19,7 +19,7 @@ function TheSolution() {
   return (
     <section
       ref={sectionRef}
-      className="relative h-auto min-h-screen bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-16 "
+      className="relative h-auto bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-28 "
     >
       <motion.section
         style={{ willChange: "transform" }}
@@ -63,7 +63,7 @@ function TheSolution() {
         </section>
         <Btn
           href="/contact"
-          className=" mt-14 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
+          className=" mt-24 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
         >
           DEVIS GRATUIT
         </Btn>

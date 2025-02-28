@@ -72,7 +72,7 @@ const Carousel: React.FC<CarouselProps> = ({
                     />
                   </Link>
                 ) : (
-                  <section className=" h-[400px] w-full flex justify-center items-center">
+                  <figure className=" h-[400px] w-full flex justify-center items-center">
                     <Image
                       src={image.src}
                       alt={image.alt}
@@ -80,21 +80,23 @@ const Carousel: React.FC<CarouselProps> = ({
                       height={300}
                       className="object-cover"
                     />
-                  </section>
+                  </figure>
                 )
               ) : null}
             </section>
           ))}
-        {texts &&
-          texts.map((text, index) => (
-            <section
-              key={index}
-              className={`px-10 w-full flex justify-center items-center text-center ${className}`}
-            >
-              <p className="text-white text-2xl lg:text-4xl">{text}</p>
-            </section>
-          ))}
-          {children}
+          {texts &&
+            texts.map((text, index) => (
+              <section
+                key={index}
+                className={` w-full text-center xl:py-10 ${className}`}
+              >
+                <p className="text-white text-2xl lg:text-3xl  px-10 w-full text-center ">
+                  {text}
+                </p>
+              </section>
+            ))}
+        {children}
       </Slider>
 
       {/* Pour styliser les classe de la librairie react-slick */}
@@ -117,7 +119,7 @@ const Carousel: React.FC<CarouselProps> = ({
         .slick-slider {
           padding-bottom: 120px;
         }
-        
+
         @media (max-width: 600px) {
           .slick-center figure {
             opacity: 1 !important;

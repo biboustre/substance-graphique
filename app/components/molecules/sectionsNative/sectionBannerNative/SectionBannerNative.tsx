@@ -1,5 +1,5 @@
 // import Image from "next/image";
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
 import TextSection from "./NativeSectionText";
 import ImageSection from "./ImageSection";
@@ -24,14 +24,30 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
+  const [scrollY, setScrollY] = useState(0);
 
   useScrollAnimation(sectionRef, controls);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollY(window.scrollY);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  const parallaxStyle = {
+    backgroundPositionY: `${scrollY * -0.3}px`, // Ajustez le facteur de défilement pour un effet plus ou moins prononcé
+  };
 
   return (
     <section
       ref={sectionRef}
-      className="relative h-auto w-full xl:h-[80vh] overflow-hidden pt-5 md:py-10 lg:pt-20 parallaxNative"
-      style={{ backgroundImage: `url(${bgSrc})` }}
+      className="relative h-auto w-full pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60"
+      style={{ backgroundImage: `url(${bgSrc}) `, backgroundSize: 'cover', ...parallaxStyle }}
     >
       {/* <figure
       >

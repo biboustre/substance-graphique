@@ -18,11 +18,12 @@ function LiberezPotentielProjet() {
       <Image
         src={data.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
-        width={1920}
-        height={1080}
+        // width={1920}
+        // height={1080}
+        fill
         loading="lazy"
         quality={80}
-        className="absolute object-contain w-full h-full"
+        className="absolute object-cover w-full h-full"
       />
 
       <motion.section
@@ -31,7 +32,7 @@ function LiberezPotentielProjet() {
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="flex flex-col items-center justify-center pt-24"
+        className="flex flex-col items-center justify-center pt-24 pb-20"
       >
         <Image
           src={data.qrCode.liberezPotentielProjet.imgSrc}

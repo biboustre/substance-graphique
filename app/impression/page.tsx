@@ -8,7 +8,7 @@ import ExperiencesImpression from "../components/molecules/sectionImpression/Exp
 import TheSolution from "../components/molecules/sectionImpression/LaSolution";
 import ScrollingText from "../features/ScrollingText";
 import ReferencesSection from "../components/molecules/sectionsNative/ReferencesSection";
-import DownloadPDF from "../components/molecules/sectionImpression/UploadPDF";
+import DownloadPDF from "../components/molecules/sectionImpression/Download";
 import PartenaireIdeal from "../components/molecules/sectionImpression/PartenaireIdeal";
 import RetourExperiences from "../components/molecules/sectionsNative/RetourExperiences";
 import ServiceGraphique from "../components/molecules/sectionImpression/ServiceGraphique";

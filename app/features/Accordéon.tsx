@@ -44,7 +44,7 @@ const Accordéon: React.FC<AccordionProps> = ({
         ref={contentRef}
         className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"
       >
-        <aside className="px-4 py-5 text-white sm:w-[80%] md:text-[18px] xl:text-[22px] border-t-2">
+        <aside className="px-4 py-5 text-white sm:w-[80%] md:text-[18px] xl:text-[22px] ">
           <p>{content}</p>
         </aside>
       </div>

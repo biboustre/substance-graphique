@@ -46,6 +46,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   useScrollAnimation(sectionRef, controls);
 
  
+ 
 
   return (
       <section className="relative h-screen w-full bg-gradient-to-t from-black to-transparent">

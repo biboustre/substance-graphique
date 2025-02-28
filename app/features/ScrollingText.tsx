@@ -8,6 +8,7 @@ interface ScrollingTextProps {
   repeatCount?: number;
   className?: string;
   classNameText?: string;
+  direction?: "left" | "right";
 }
 
 const ScrollingText: React.FC<ScrollingTextProps> = ({
@@ -15,20 +16,33 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   repeatCount = 40,
   className,
   classNameText,
+  direction = "left",
 }) => {
   const controls = useAnimation();
   const containerRef = useRef<HTMLDivElement>(null);
 
+  // useEffect(() => {
+  //   controls.start({
+  //     x: ["0%", "-100%"],
+  //     transition: {
+  //       repeat: Infinity,
+  //       duration: 590,
+  //       ease: "linear",
+  //     },
+  //   });
+  // }, [controls]);
+
   useEffect(() => {
+    const animation = direction === "left" ? ["0%", "-100%"] : ["-100%", "0%"];
     controls.start({
-      x: ["0%", "-100%"],
+      x: animation,
       transition: {
         repeat: Infinity,
         duration: 590,
         ease: "linear",
       },
     });
-  }, [controls]);
+  }, [controls, direction]);
 
   return (
     <section

@@ -361,6 +361,7 @@ const dataTextes = {
     uploadPDF: {
       text: `"Télécharger notre PDF "Conseil de graphiste" pour vos projets d'impression"`,
       src: "/images/imprimerie/banniere-pdf.webp",
+      pdf: "/PDF/Conseils graphiste pour impression.pdf",
     },
     partenaireIdeal: {
       title: "Nous Sommes Votre Partenaire Idéal",

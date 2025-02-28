@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React, { useEffect, useRef, useState } from "react";
 
@@ -35,11 +35,13 @@ function ButtonCircle() {
   return (
     <button
       ref={scrollButtonRef}
-      className={`absolute z-20 left-0 bottom-5 w-40 h-40 bg-white rounded-full cursor-pointer transition-transform duration-1000 ease-in-out opacity-100 ${
-        isButtonHidden ? "transform -translate-x-full opacity-0" : ""
-      }`}
+      className={`absolute z-20 left-0 bottom-5 w-40 h-40 bg-white rounded-full 
+        cursor-pointer transition-transform duration-1000 ease-in-out opacity-100
+         ${isButtonHidden ? "transform -translate-x-full" : ""}`}
       onClick={handleScrollButtonClick}
-    ></button>
+    >
+      Cliquer ici pour défiler <br /> v
+    </button>
   );
 }
 

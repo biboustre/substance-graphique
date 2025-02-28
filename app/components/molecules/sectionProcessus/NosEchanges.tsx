@@ -1,8 +1,8 @@
 import React from "react";
-import Btn from "../../atoms/buttons/Btn";
 import Image from "next/image";
 import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
+import Link from "next/link";
 
 function NosEchanges() {
   return (
@@ -65,9 +65,9 @@ function NosEchanges() {
             className="text-center w-[65%]"
           />
 
-          <Btn className="text-white border px-4 py-2 rounded-full text-4xl">
+          <Link href="/PDF/Processus.pdf" download className="text-white border px-4 py-2 rounded-full text-4xl">
             Download
-          </Btn>
+          </Link>
         </section>
       </section>
       <Image

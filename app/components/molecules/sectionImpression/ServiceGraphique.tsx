@@ -1,7 +1,7 @@
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
 import data from "@/app/data/datas";
-import Btn from "../../atoms/buttons/Btn";
+import Link from "next/link";
 
 function ServiceGraphique() {
   return (
@@ -12,9 +12,9 @@ function ServiceGraphique() {
       classNameHr="hidden"
       className="xl:w-[1100px] xl:text-2xl"
     >
-      <Btn className="text-white border px-4 py-2 rounded-full text-4xl font-bold">
+      <Link href="/contact" className="text-white border px-4 py-2 rounded-full text-4xl font-bold">
         Contactez-nous
-      </Btn>
+      </Link>
     </SectionCitation>
   );
 }

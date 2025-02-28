@@ -52,11 +52,12 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
-      <ScrollingText text="Votre texte défilant ici" className="bg-black" />
+      <ScrollingText text="Votre texte défilant ici -" className="bg-black" />
+      <ScrollingText text="- Votre texte défilant ici" className="bg-black" direction="right"/>
       <SectionCitation
         text={dataTextes.home.citation.text}
         classNameMain="bg-black"
-        className="lg:text-5xl md:w-[50vw] sm:text-3xl lg:w-[60vw]"
+        className="lg:text-5xl md:w-[50vw] sm:text-3xl lg:w-[60vw] max-w-[900px] 2xl:py-10"
       />
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />

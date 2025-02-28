@@ -29,7 +29,7 @@ const ComportementSubstance: React.FC = () => {
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className=" flex flex-col items-center z-10 gap-36 md:gap-0 py-20"
+        className=" flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32"
       >
         <section className="text-white flex flex-col gap-4 ">
           <TitleMain title="comportement de la substance" />

@@ -1,0 +1,26 @@
+import SectionCitation from "../sectionsNative/SectionCitation";
+import datas from "../../../data/datas";
+import Btn from "../../atoms/buttons/Btn";
+import Link from "next/link";
+
+function DownloadPDF() {
+  return (
+    <>
+      <SectionCitation
+        classNameHr="hidden"
+        src={datas.impression.uploadPDF.src}
+        text={datas.impression.uploadPDF.text}
+        className="lg:w-[90vw] lg:text-3xl"
+        classNameMain="py-14"
+      >
+        <Link href={datas.impression.uploadPDF.pdf} download>
+          <Btn className="text-white border-2 px-4 py-2 rounded-full text-4xl">
+            Download
+          </Btn>
+        </Link>
+      </SectionCitation>
+    </>
+  );
+}
+
+export default DownloadPDF;

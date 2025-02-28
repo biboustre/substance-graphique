@@ -1,9 +1,9 @@
 import React from "react";
 import Carrousel from "@/app/features/Carrousel";
 import data from "@/app/data/datas";
+import TitleMain from "../../atoms/TitleMain";
 
 const ReferencesSection: React.FC = () => {
-  const { title, images } = data.home.references;
 
   const customSettings = {
     dots: false,
@@ -40,10 +40,8 @@ const ReferencesSection: React.FC = () => {
 
   return (
     <section className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10">
-      <h1 className="text-5xl text-center md:text-7xl uppercase font-bigNoodle text-white">
-        {title}
-      </h1>
-      <Carrousel images={images} settings={customSettings} />
+      <TitleMain title={data.home.references.title} className="2xl:py-10 text-white" />
+      <Carrousel images={data.home.references.images} settings={customSettings} />
     </section>
   );
 };
