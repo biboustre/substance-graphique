@@ -1,14 +1,14 @@
 const dataTextes = {
   linksHearder: [
     { number: "01", href: "/", text: "Home" },
-    { number: "02", href: "/about", text: "Aptitudes" },
+    { number: "02", href: "/aptitudes", text: "Aptitudes" },
     { number: "03", href: "/echantillions", text: "échantillons" },
     { number: "04", href: "/processus", text: "processus" },
     { number: "05", href: "/qrCodes", text: "qr codes" },
     { number: "06", href: "/impression", text: "impression" },
-    { number: "07", href: "/training", text: "formations" },
+    { number: "07", href: "/formation", text: "formations" },
     { number: "08", href: "/contact", text: "Contact" },
-    { number: "09", href: "/faq", text: "faq" },
+    // { number: "09", href: "/faq", text: "faq" },
   ],
   home: {
     banner: {
@@ -16,6 +16,68 @@ const dataTextes = {
       text: "l'alchimie de l'image",
       videoSrc: "/videos/banner-home.mp4",
     },
+    bannerSectionNative: [
+      {
+        id: 1,
+        bgSrcDesktop: "/images/native/backgroundIdentite.webp",
+        bgSrcMobile: "/images/native/identité mobile.webp",
+        imgSrc: "/images/native/identité.webp",
+        title: "identité",
+        subtitle: "Bienvenue dans le laboratoire créatif de Substance Graphique ",
+        text: "Où chaque projet est méticuleusement élaboré sous la direction de Kevin Bordignon, un artiste émérite du design graphique avec plus de 25 ans d'expérience dans le dessin.Que vous cherchiez à créer un logo saisissant, ou une refonte complète de votre image de marque, notre équipe de spécialistes est là pour transformer vos idées en réalité, sous la direction magistrale de notre dessinateur et graphiste renommée. Plongez dans notre univers créatif et découvrez comment Substance Graphique peut donner vie à votre vision graphique.",
+        // href: "/about",
+      },
+      {
+        id: 2,
+        bgSrcDesktop: "/images/native/aptitudes-background.webp",
+        bgSrcMobile: "/images/native/aptitudes mobile-mobile.webp",
+        imgSrc: "/images/native/cerveau-aptitudes.webp",
+        title: "aptitudes",
+        subtitle: "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
+        text: "De la création d'identités visuelles percutantes à la conception de supports imprimés et numériques sophistiqués, en passant par la création de sites web et la mise en page élégante, l'expertise Substance graphique garantit une communication visuelle remarquable. Confiez-nous vos projets et découvrez comment nous transformeront vos visions en réalité graphique.",
+        href: "/aptitudes",
+      },
+      {
+        id: 3,
+        bgSrcDesktop: "/images/native/echantillons-background.webp",
+        bgSrcMobile: "/images/native/echantillons mobile.webp",
+        imgSrc: "/images/native/goutte-echantillon.webp",
+        title: "échantillons",
+        subtitle: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
+        text: "Explorez notre portfolio. Fort d'une spécialisation en communication globale, couvrant le web et le print , nous intervenons de manière ponctuelle ou sur le long terme dans la réalisation de projets graphiques diversifiés. Notre expérience nous permet de répondre efficacement aux besoins des entreprises, des start-ups et des agences de communication, avec pour objectif de proposer des solutions concrètes tout en respectant les délais et le budget impartis.",
+        href: "/echantillions",
+      },
+      {
+        id: 4,
+        bgSrcDesktop: "/images/native/QR-background.webp",
+        bgSrcMobile: "/images/native/QR mobile.webp",
+        imgSrc: "/images/native/portable-QR.webp",
+        title: "QR codes ",
+        subtitle: "Découvrez la nouvelle dimension connectée avec nos QR codes dynamiques personnalisés !",
+        text: "Créez des expériences interactives uniques pour votre entreprise, reliant instantanément vos clients à du contenu exclusif, des promotions spéciales et bien plus encore. Simplifiez vos campagnes marketing et suivez les performances en temps réel. Transformez votre présence en ligne avec des QR codes sur mesure dès aujourd'hui !",
+        href: "/qrCodes",
+      },
+      {
+        id: 5,
+        bgSrcDesktop: "/images/native/impression-background.webp",
+        bgSrcMobile: "/images/native/impression mobile.webp",
+        imgSrc: "/images/native/eclaboussure-impression.webp",
+        title: "impression",
+        subtitle: "mprimez de qualité à des tarifs ultras compétitifs",
+        text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ?Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
+        href: "/impression",
+      },
+      {
+        id: 6,
+        bgSrcDesktop: "/images/native/formation-background.webp",
+        bgSrcMobile: "/images/native/formation mobile.webp",
+        imgSrc: "/images/native/oeil-formation.webp",
+        title: "formation",
+        subtitle: "Devenez un Designer Graphique accompli ",
+        text: "Le Design Graphique n'a plus de secrets pour nous !Nous vous partageons notre expérience et toutes les connaissances indispensables pour devenir un professionnel du métier.",
+        href: "/formation",
+      },
+    ],
     laboratoireSubstanceGraphique: {
       texts: [{ text: "le laboratoire créatif substance graphique" }],
     },
@@ -882,6 +944,12 @@ const dataTextes = {
       },
     ],
   },
+  aptitudes: {
+    banner: {
+      title: "APTITUDES",
+      bgSrc: "/images/native/aptitudes-background.webp",
+    },
+  }
 };
 
 export default dataTextes;

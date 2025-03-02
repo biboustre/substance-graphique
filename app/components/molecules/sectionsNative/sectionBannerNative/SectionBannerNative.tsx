@@ -6,7 +6,8 @@ import ImageSection from "./ImageSection";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 
 interface SectionBannerNativeProps {
-  bgSrc: string;
+  bgSrcDesktop: string;
+  bgSrcMobile: string;
   imgSrc: string;
   title: string;
   subtitle: string;
@@ -15,7 +16,8 @@ interface SectionBannerNativeProps {
 }
 
 const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
-  bgSrc,
+  bgSrcDesktop,
+  bgSrcMobile,
   imgSrc,
   title,
   subtitle,
@@ -25,6 +27,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const [scrollY, setScrollY] = useState(0);
+  const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
 
   useScrollAnimation(sectionRef, controls);
 
@@ -33,35 +36,40 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       setScrollY(window.scrollY);
     };
 
+    const handleResize = () => {
+      if (window.innerWidth <= 768) {
+        setBgSrc(bgSrcMobile);
+      } else {
+        setBgSrc(bgSrcDesktop);
+      }
+    };
+
     window.addEventListener("scroll", handleScroll);
+    window.addEventListener("resize", handleResize);
+
+    // handleResize();
+
     return () => {
       window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleResize);
     };
-  }, []);
+  }, [bgSrcDesktop, bgSrcMobile]);
 
   const parallaxStyle = {
-    backgroundPositionY: `${scrollY * -0.3}px`, // Ajustez le facteur de défilement pour un effet plus ou moins prononcé
+    backgroundPositionY: `${scrollY * -0.3}px`,
+    backgroundAttachment: "fixed",
+    backgroundRepeat: "no-repeat",
   };
 
   return (
     <section
       ref={sectionRef}
-      className="relative h-auto w-full pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60"
-      style={{ backgroundImage: `url(${bgSrc}) `, backgroundSize: 'cover', ...parallaxStyle }}
+      className="relative h-full w-full pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60 bg-size-custom"
+      style={{
+        backgroundImage: `url(${bgSrc})`,
+        ...parallaxStyle,
+      }}
     >
-      {/* <figure
-      >
-        {bgSrc && (
-          <Image
-            src={bgSrc}
-            alt="Background Image"
-            fill
-            quality={80}
-            loading="lazy"
-            className="object-cover "
-          />
-        )}
-      </figure> */}
       <motion.section
         initial={{ y: 100 }}
         animate={controls}
@@ -82,4 +90,3 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
 };
 
 export default SectionBannerNative;
-

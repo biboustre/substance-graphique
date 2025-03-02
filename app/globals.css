@@ -124,10 +124,29 @@
 }
 
 
-/* PARALLAXE SECTION */
-.parallaxNative {
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+
+.bg-size-custom {
+  background-size: 150% 230%; 
+}
+@media (max-width: 1767px) {
+  .bg-size-custom {
+    background-size: 200% 240%;
+  }
+}
+
+@media (max-width: 767px) {
+  .bg-size-custom {
+    background-size: 200% 290%;
+  }
+}
+@media (max-width: 690px) {
+  .bg-size-custom {
+    background-size: 200% 300%;
+  }
+}
+
+/* BUTTON CIRCLE */
+.buttonCircleHidden {
+  transform: translateX(-290px);
 }
 
