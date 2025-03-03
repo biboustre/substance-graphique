@@ -23,7 +23,8 @@ const dataTextes = {
         bgSrcMobile: "/images/native/identité mobile.webp",
         imgSrc: "/images/native/identité.webp",
         title: "identité",
-        subtitle: "Bienvenue dans le laboratoire créatif de Substance Graphique ",
+        subtitle:
+          "Bienvenue dans le laboratoire créatif de Substance Graphique ",
         text: "Où chaque projet est méticuleusement élaboré sous la direction de Kevin Bordignon, un artiste émérite du design graphique avec plus de 25 ans d'expérience dans le dessin.Que vous cherchiez à créer un logo saisissant, ou une refonte complète de votre image de marque, notre équipe de spécialistes est là pour transformer vos idées en réalité, sous la direction magistrale de notre dessinateur et graphiste renommée. Plongez dans notre univers créatif et découvrez comment Substance Graphique peut donner vie à votre vision graphique.",
         // href: "/about",
       },
@@ -33,7 +34,8 @@ const dataTextes = {
         bgSrcMobile: "/images/native/aptitudes mobile-mobile.webp",
         imgSrc: "/images/native/cerveau-aptitudes.webp",
         title: "aptitudes",
-        subtitle: "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
+        subtitle:
+          "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
         text: "De la création d'identités visuelles percutantes à la conception de supports imprimés et numériques sophistiqués, en passant par la création de sites web et la mise en page élégante, l'expertise Substance graphique garantit une communication visuelle remarquable. Confiez-nous vos projets et découvrez comment nous transformeront vos visions en réalité graphique.",
         href: "/aptitudes",
       },
@@ -43,7 +45,8 @@ const dataTextes = {
         bgSrcMobile: "/images/native/echantillons mobile.webp",
         imgSrc: "/images/native/goutte-echantillon.webp",
         title: "échantillons",
-        subtitle: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
+        subtitle:
+          "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
         text: "Explorez notre portfolio. Fort d'une spécialisation en communication globale, couvrant le web et le print , nous intervenons de manière ponctuelle ou sur le long terme dans la réalisation de projets graphiques diversifiés. Notre expérience nous permet de répondre efficacement aux besoins des entreprises, des start-ups et des agences de communication, avec pour objectif de proposer des solutions concrètes tout en respectant les délais et le budget impartis.",
         href: "/echantillions",
       },
@@ -53,7 +56,8 @@ const dataTextes = {
         bgSrcMobile: "/images/native/QR mobile.webp",
         imgSrc: "/images/native/portable-QR.webp",
         title: "QR codes ",
-        subtitle: "Découvrez la nouvelle dimension connectée avec nos QR codes dynamiques personnalisés !",
+        subtitle:
+          "Découvrez la nouvelle dimension connectée avec nos QR codes dynamiques personnalisés !",
         text: "Créez des expériences interactives uniques pour votre entreprise, reliant instantanément vos clients à du contenu exclusif, des promotions spéciales et bien plus encore. Simplifiez vos campagnes marketing et suivez les performances en temps réel. Transformez votre présence en ligne avec des QR codes sur mesure dès aujourd'hui !",
         href: "/qrCodes",
       },
@@ -948,8 +952,79 @@ const dataTextes = {
     banner: {
       title: "APTITUDES",
       bgSrc: "/images/native/aptitudes-background.webp",
+      alt: "image de fond avec pilules",
     },
-  }
+    skillz: {
+      title: "Skills",
+      subtitle: "Découvrez nos préstations",
+      grosText: "aptitudes",
+      bgSrc: "/images/wave ok.webp",
+      alt: "image de fond vague violette",
+    },
+    cardsSkills: [
+      {
+        title: "identité visuelle branding",
+        number: 1,
+        src: "/images/aptitudes/id visuelle.webp",
+        alt: "image identité visuelle",
+      },
+      {
+        title: "conception de logotype",
+        number: 2,
+        src: "/images/logotype.webp",
+        alt: "image logotype",
+      },
+      
+      {
+        title: "design print",
+        number: 3,
+        src: "/images/aptitudes/print.webp",
+        alt: "image design print",
+      },
+      {
+        title: "packaging",
+        number: 4,
+        src: "/images/aptitudes/packaging apt.webp",
+        alt: "image packaging",
+      },
+      {
+        title: "conception de sites web",
+        number: 5,
+        src: "/images/aptitudes/sites web.webp",
+        alt: "image site web",
+      },
+      {
+        title: "web design",
+        number: 6,
+        src: "/images/aptitudes/web design.webp",
+        alt: "image web design",
+      },
+      {
+        title: "développement web",
+        number: 7,
+        src: "/images/aptitudes/developpement web.webp",
+        alt: "image développement web",
+      },
+      {
+        title: "référencement S.E.O",
+        number: 8,
+        src: "/images/aptitudes/seo.webp",
+        alt: "image référencement",
+      },
+      {
+        title: "rédaction web",
+        number: 9,
+        src: "/images/aptitudes/redac apt.webp",
+        alt: "image rédaction web",
+      },
+      {
+        title: "réseaux sociaux",
+        number: 10,
+        src: "/images/aptitudes/reseaux sociaux apt.webp",
+        alt: "image réseaux sociaux",
+      },
+    ]
+  },
 };
 
 export default dataTextes;

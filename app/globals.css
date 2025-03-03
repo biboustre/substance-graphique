@@ -150,3 +150,17 @@
   transform: translateX(-290px);
 }
 
+/* interieur de lettre vide */
+.text-void {
+  font-size: clamp(50px, 25vw, 1550px);
+}
+
+/* Masquer la barre de défilement horizontale */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* Internet Explorer */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Safari and Chrome */
+}

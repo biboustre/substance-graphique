@@ -9,6 +9,7 @@ import ButtonCircle from "@/app/features/ButtonCircle";
 
 interface BannerMainProps {
   bgSrc?: string;
+  alt?: string
   imgSrc?: string;
   title: string;
   text?: string;
@@ -21,6 +22,7 @@ interface BannerMainProps {
 
 const BannerMain: React.FC<BannerMainProps> = ({
   bgSrc = "",
+  alt = "",
   imgSrc = "",
   title,
   text = "",
@@ -61,7 +63,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
           <figure>
             <Image
               src={bgSrc}
-              alt="Background Image"
+              alt={alt}
               fill
               quality={80}
               className={`z-0  w-full h-[100vh]  object-right object-cover ${classNameBgSrc}`}

@@ -1,20 +1,38 @@
-import React, { useRef } from "react";
+"use client";
+
+import React, { useEffect, useRef, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
 import Image from "next/image";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "@/app/components/atoms/buttons/Btn";
 import TitleMain from "@/app/components/atoms/TitleMain";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const texts = ["analyse", "think", "create", "result", "finish"];
+  const [isMobile, setIsMobile] = useState(false);
 
   useScrollAnimation(sectionRef, controls);
 
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth <= 768);
+    };
+
+    window.addEventListener("resize", handleResize);
+
+    handleResize();
+
+    return () => {
+      window.removeEventListener("resize", handleResize);
+    };
+  }, []);
+
   return (
-    <section className="relative  h-auto overflow-hidden" ref={sectionRef}>
-      <figure className="size-full ">
+    <section className="relative h-auto overflow-hidden" ref={sectionRef}>
+      <figure className="size-full">
         <Image
           src="/images/native/bg-comportement-substance.webp"
           alt="Background Image Desktop"
@@ -24,40 +42,37 @@ const ComportementSubstance: React.FC = () => {
           className="object-cover"
         />
       </figure>
-      <motion.section
-        initial={{ y: 100 }}
-        animate={controls}
-        style={{ willChange: "transform" }}
-        transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className=" flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32"
+      <SlideUpReveal
+        classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32"
       >
-        <section className="text-white flex flex-col gap-4 ">
+        <section className="text-white flex flex-col gap-4">
           <TitleMain title="comportement de la substance" />
           <h2 className="text-center text-xl font-bold">
             Du concept à la création, nous maîtrisons la formule
           </h2>
         </section>
         <figure className="flex flex-col items-center h-auto relative">
-          {/* Image pour mobile */}
-          <Image
-            src="/images/native/comportement-substance-mobile.webp"
-            alt="Background Image Mobile"
-            height={500}
-            width={400}
-            quality={80}
-            loading="lazy"
-            className="block sm:hidden z-0 size-auto"
-          />
-          {/* Image desktop */}
-          <Image
-            src="/images/native/img-comportement-substance.webp"
-            alt="image"
-            height={900}
-            width={900}
-            quality={80}
-            loading="lazy"
-            className="hidden sm:block z-0 size-auto"
-          />
+          {isMobile ? (
+            <Image
+              src="/images/native/comportement-substance-mobile.webp"
+              alt="Background Image Mobile"
+              height={500}
+              width={400}
+              quality={80}
+              loading="lazy"
+              className="z-0 size-auto"
+            />
+          ) : (
+            <Image
+              src="/images/native/img-comportement-substance.webp"
+              alt="image"
+              height={900}
+              width={900}
+              quality={80}
+              loading="lazy"
+              className="z-0 size-auto"
+            />
+          )}
           <motion.figcaption
             initial={{ y: 200 }}
             animate={controls}
@@ -76,7 +91,7 @@ const ComportementSubstance: React.FC = () => {
         >
           Le processus
         </Btn>
-      </motion.section>
+      </SlideUpReveal>
     </section>
   );
 };
