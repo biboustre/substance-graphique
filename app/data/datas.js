@@ -1025,6 +1025,20 @@ const dataTextes = {
       },
     ]
   },
+  formation: {
+    banner:{
+      bgSrc: "/images/formation/baniere formation.webp",
+      title: "Formations",
+    },
+    comingSoon: {
+      bgSrc: "/images/formation/coming-soon.webp",
+      alt: "image coming soon",
+      srcSubstance: "/images/logo SGste.webp",
+      elementsEparpillés: {
+        src: "/images/formation/forma elements.webp",
+      }
+    },
+  }
 };
 
 export default dataTextes;

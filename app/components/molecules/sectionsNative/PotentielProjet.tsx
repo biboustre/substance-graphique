@@ -34,7 +34,7 @@ function PotentielProjet() {
               alt="Background Image"
               fill
               style={{ objectFit: "cover" }}
-              quality={80}
+              quality={100}
               loading="lazy"
               className="z-10"
             />
@@ -74,8 +74,6 @@ function PotentielProjet() {
           <ImageSection
             imgSrc={imgSrc}
             altText="Image"
-            width="600px"
-            height="600px"
           />
         )}
       </motion.div>

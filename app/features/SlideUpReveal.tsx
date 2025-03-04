@@ -10,10 +10,12 @@ interface SlideUpRevealProps {
   src?: string;
   classNameMain?: string;
   alt?: string;
+  classNameImg?: string;
 }
 
 const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   children,
+  classNameImg,
   className,
   src,
   classNameMain,
@@ -35,7 +37,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
             style={{ objectFit: "cover" }}
             quality={80}
             loading="lazy"
-            className=""
+            className={classNameImg}
           />
         )}
       </figure>
