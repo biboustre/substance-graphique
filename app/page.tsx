@@ -41,7 +41,7 @@ const Home: React.FC = () => {
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />
       <ReferencesSection />
-      <PotentielProjet />
+      <PotentielProjet text="&quot;libérez le potentiel de votre projet&quot;" />
     </>
   );
 };

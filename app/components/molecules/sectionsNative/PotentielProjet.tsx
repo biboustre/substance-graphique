@@ -4,7 +4,11 @@ import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import ImageSection from "./sectionBannerNative/ImageSection";
 
-function PotentielProjet() {
+interface PotentielProjetProps {
+  text: string;
+}
+
+function PotentielProjet({text}: PotentielProjetProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const bgSrc = "/images/illustration paralax 2.webp";
@@ -59,8 +63,8 @@ function PotentielProjet() {
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
-        <h1 className="uppercase text-white text-5xl text-center font-bold font-bigNoodle">
-          &quot;libérez le potentiel de votre projet&quot;
+        <h1 className="uppercase text-white text-5xl xl:text-[70px] tracking-wider max-w-[800px] text-center font-bold font-bigNoodle">
+          {text}
         </h1>
       </motion.section>
       <motion.div
