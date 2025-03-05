@@ -2,7 +2,7 @@ export interface submitContactFormData {
     firstName: string;
     lastName: string;
     email: string;
-    phone: string;
+    option: string;
     message: string;
     objet:string;
   }

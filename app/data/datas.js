@@ -461,22 +461,21 @@ const dataTextes = {
         message: "Message",
         submit: "Envoyer",
       },
+      options: [
+        "Une demande de devis",
+        "Une nouveau projet",
+        "Une demande d'information",
+        "Un conseil créatif",
+        "Autre",
+      ],
     },
     contactInfos: {
-      title: "Informations de contact",
+      substance: "Substance graphique",
+      title: "Contactez-nous",
       infos: [
-        {
-          title: "Adresse",
-          text: "Rue de la Science 14, 1000 Bruxelles",
-        },
-        {
-          title: "Téléphone",
-          text: "+32 2 555 55 55",
-        },
-        {
-          title: "Email",
-          text: "",
-        },
+        "Laboratoire créatif",
+        "+212 7 70 09 10 84",
+        "contact@substancegraphique.com",
       ],
     },
   },
@@ -974,7 +973,7 @@ const dataTextes = {
         src: "/images/logotype.webp",
         alt: "image logotype",
       },
-      
+
       {
         title: "design print",
         number: 3,
@@ -1023,10 +1022,10 @@ const dataTextes = {
         src: "/images/aptitudes/reseaux sociaux apt.webp",
         alt: "image réseaux sociaux",
       },
-    ]
+    ],
   },
   formation: {
-    banner:{
+    banner: {
       bgSrc: "/images/formation/baniere formation.webp",
       title: "Formations",
     },
@@ -1036,9 +1035,9 @@ const dataTextes = {
       srcSubstance: "/images/logo SGste.webp",
       elementsEparpillés: {
         src: "/images/formation/forma elements.webp",
-      }
+      },
     },
-  }
+  },
 };
 
 export default dataTextes;

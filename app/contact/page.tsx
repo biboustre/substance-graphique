@@ -2,8 +2,9 @@ import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
 import dataTextes from "../data/datas";
 import FormContact from "../components/organisms/FormContact";
+import ScrollingText from "../features/ScrollingText";
 
-function page() {
+function contact() {
   return (
     <>
       <BannerMain
@@ -13,8 +14,9 @@ function page() {
         classNameTitle="md:text-9xl"
       />
       <FormContact />
+      <ScrollingText text="le laboratoire créatif" className="bg-black" />
     </>
   );
 }
 
-export default page;
+export default contact;

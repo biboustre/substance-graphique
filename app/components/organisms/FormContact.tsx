@@ -8,13 +8,14 @@ import { useSubmitContactForm } from "@/app/hooks/use_Submit_Contact_Form";
 import { submitContactFormData } from "@/app/types/form/submitContactFormData";
 import Image from "next/image";
 import TitleMain from "../atoms/TitleMain";
+import datas from "@/app/data/datas";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<submitContactFormData>({
     firstName: "",
     lastName: "",
     email: "",
-    phone: "",
+    option: "",
     message: "",
     objet: "",
   });
@@ -34,16 +35,17 @@ export default function ContactForm() {
     e.preventDefault();
     handleSubmit(formData);
   };
+ 
 
   return (
-    <section className="flex flex-col md:flex-row md:h-screen pt-20 bg-black lg:px-10">
+    <section className="flex flex-col md:flex-row md:h-auto pt-20 bg-black lg:px-10">
       <section className={` text-white flex flex-col mx-auto lg:w-2/5`}>
-        <p>SUBSTANCE GRAPHIQUE</p>
-        <TitleMain title="CONTACTEZ-NOUS" className="text-start"/>
+        <p>{datas.contact.contactInfos.substance}</p>
+        <TitleMain title={datas.contact.contactInfos.title} className="text-start" />
         <section>
-          <p>Laboratoire créatif</p>
-          <p>+212 7 70 09 10 84</p>
-          <p>contact@substancegraphique.com</p>
+          {datas.contact.contactInfos.infos.map((info, index) => (
+            <p key={index}>{info}</p>
+          ))}
         </section>
         <Image
           src="/images/contact/pill contact.webp"
@@ -56,7 +58,7 @@ export default function ContactForm() {
       <section className="relative lg:w-3/5 lg:px-">
         <form
           onSubmit={onSubmit}
-          className="space-y-6 md:w-full 2xl:space-y-20 "
+          className="flex flex-col gap-10 md:w-full 2xl:gap-14"
         >
           <div className="flex gap-4">
             <div className="w-1/2">
@@ -89,17 +91,25 @@ export default function ContactForm() {
             className="bg-transparent"
           />
 
-          <select
-            defaultValue=""
-            className="bg-black border-b border-b-slate-50  text-white  p-2"
-          >
-            <option value="" disabled hidden>
-              Sélectionnez une option
-            </option>
-            <option value="option1">Option 1</option>
-            <option value="option2">Option 2</option>
-            <option value="option3">Option 3</option>
-          </select>
+          <section className="flex flex-col">
+            <label htmlFor="options" className="text-slate-400">
+              Sélectionnez une option <span className="text-red-500">*</span>
+            </label>
+            <select
+              name="options"
+              className="bg-black border-b border-b-slate-50 text-white p-2"
+              required
+            >
+              <option value="" disabled>
+                -- Sélectionnez une option --
+              </option>
+              {datas.contact.contactForm.options.map((option, index) => (
+                <option key={index} value={formData.option}>
+                  {option}
+                </option>
+              ))}
+            </select>
+          </section>
 
           <Textarea
             name="message"
@@ -107,7 +117,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="Message"
           />
-          <SubmitButton text="Envoyer un message" className="w-"/>
+          <SubmitButton text="Envoyer un message" />
         </form>
         {successMessage && (
           <div className="mt-4 text-green-500">{successMessage}</div>

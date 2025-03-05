@@ -3,12 +3,15 @@ import React, { useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import ImageSection from "./sectionBannerNative/ImageSection";
+import Link from "next/link";
 
 interface PotentielProjetProps {
   text: string;
+  href?: string;
+  textLien?: string;
 }
 
-function PotentielProjet({text}: PotentielProjetProps) {
+function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const bgSrc = "/images/illustration paralax 2.webp";
@@ -31,16 +34,15 @@ function PotentielProjet({text}: PotentielProjetProps) {
             animate={controls}
             style={{ willChange: "transform" }}
             transition={{ type: "spring", stiffness: 50, damping: 20 }}
-            className="absolute inset-0 z-10"
+            className="absolute inset-0 "
           >
             <Image
               src={bgSrc}
               alt="Background Image"
               fill
-              style={{ objectFit: "cover" }}
               quality={100}
               loading="lazy"
-              className="z-10"
+              className=" object-cover"
             />
           </motion.div>
         )}
@@ -49,23 +51,27 @@ function PotentielProjet({text}: PotentielProjetProps) {
             src={bgSrc2}
             alt="Background Image"
             fill
-            style={{ objectFit: "cover", objectPosition: "left" }}
             quality={80}
             loading="lazy"
-            className="z-0"
+            className="-z-10 object-left object-cover"
           />
         )}
       </motion.div>
       <motion.section
         initial={{ y: 100 }}
         animate={controls}
-        className="absolute inset-0 flex flex-col justify-center items-center text-white w-full h-screen py-20"
+        className="absolute inset-0 flex flex-col z-10 justify-center items-center gap-10 text-white w-full h-screen py-20 font-bold font-bigNoodle"
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
       >
-        <h1 className="uppercase text-white text-5xl xl:text-[70px] tracking-wider max-w-[800px] text-center font-bold font-bigNoodle">
+        <h1 className="uppercase text-white text-5xl xl:text-[70px] tracking-wider max-w-[800px] text-center ">
           {text}
         </h1>
+        {href && (
+          <Link href={href} className="text-3xl tracking-widest">
+            {textLien}
+          </Link>
+        )}
       </motion.section>
       <motion.div
         initial={{ y: 900 }}
@@ -74,12 +80,7 @@ function PotentielProjet({text}: PotentielProjetProps) {
         style={{ willChange: "transform" }}
         className="absolute -bottom-10 w-full flex justify-center"
       >
-        {imgSrc && (
-          <ImageSection
-            imgSrc={imgSrc}
-            altText="Image"
-          />
-        )}
+        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
       </motion.div>
     </section>
   );

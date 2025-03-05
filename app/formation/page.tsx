@@ -16,7 +16,7 @@ function Formation() {
         classNameTitle="md:text-9xl"
       />
       <ComingSoon />
-      <PotentielProjet text="contactez nous pour en savoir plus sur la formation"/>
+      <PotentielProjet text="contactez nous pour en savoir plus sur la formation" href="contact" textLien="Contact"/>
     </>
   );
 }
