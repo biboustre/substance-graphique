@@ -1023,6 +1023,11 @@ const dataTextes = {
         alt: "image réseaux sociaux",
       },
     ],
+    textEndSkills: [
+      "Tout ce dont",
+      "vous avez besoin",
+      "Pour votre image",
+    ]
   },
   formation: {
     banner: {

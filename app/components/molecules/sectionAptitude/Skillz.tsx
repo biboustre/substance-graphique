@@ -1,11 +1,82 @@
-import React from "react";
+'use client';
+
+import React, { useEffect, useRef } from "react";
 import datas from "../../../data/datas";
 import Image from "next/image";
 import CardsSkills from "./CardsSkills";
+import { motion, useAnimation } from "framer-motion";
+import Footer from "@/app/layout/footer/Footer";
 
 const Skillz = () => {
+  const controls = useAnimation();
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          controls.start((i) => ({
+            x: 0,
+            opacity: 1,
+            transition: {
+              delay: i * 0.3,
+              type: "spring",
+              stiffness: 50,
+              damping: 20,
+            },
+          }));
+          document.body.style.overflowY = 'hidden'; // Désactiver le défilement vertical
+        } else {
+          controls.start((i) => ({
+            x: 100,
+            opacity: 0,
+            transition: {
+              delay: i * 0.3,
+              type: "spring",
+              stiffness: 50,
+              damping: 20,
+            },
+          }));
+          document.body.style.overflowY = 'auto'; // Réactiver le défilement vertical
+        }
+      },
+      { threshold: 0.5 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => {
+      if (sectionRef.current) {
+        observer.unobserve(sectionRef.current);
+      }
+      document.body.style.overflowY = 'auto'; // Réactiver le défilement vertical lors du démontage
+    };
+  }, [controls]);
+
+  useEffect(() => {
+    const handleWheel = (event: WheelEvent) => {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollLeft += event.deltaY;
+      }
+    };
+
+    const scrollContainer = scrollContainerRef.current;
+    if (scrollContainer) {
+      scrollContainer.addEventListener("wheel", handleWheel);
+    }
+
+    return () => {
+      if (scrollContainer) {
+        scrollContainer.removeEventListener("wheel", handleWheel);
+      }
+    };
+  }, []);
+
   return (
-    <section className="relative h-auto">
+    <section className="relative h-screen">
       <Image
         src={datas.aptitudes.skillz.bgSrc}
         alt={datas.aptitudes.skillz.alt}
@@ -14,8 +85,11 @@ const Skillz = () => {
         loading="lazy"
         quality={80}
       />
-      <section className="pt-20 pb-32 flex overflow-x-auto gap-48 items-center hide-scrollbar">
-        <section className="text-white uppercase  pl-5 lg:pl-32">
+      <section
+        ref={scrollContainerRef}
+        className="h-screen pt-40 flex  overflow-y-hidden gap-20 items-center hide-scrollbar"
+      >
+        <section className="text-white uppercase pl-5 lg:pl-32 ">
           <h1 className="text-5xl md:text- lg:text-[130px] font-bold leading-none tracking-wider">
             {datas.aptitudes.skillz.title}
           </h1>
@@ -42,6 +116,20 @@ const Skillz = () => {
             />
           ))}
         </section>
+        <section ref={sectionRef} className="flex flex-col w-auto">
+          {datas.aptitudes.textEndSkills.map((text, index) => (
+            <motion.p
+              key={index}
+              custom={index}
+              initial={{ x: -100, opacity: 0 }}
+              animate={controls}
+              className="text-white md:text-[100px] leading-none uppercase text-center font-extrabold w-[1100px]"
+            >
+              {text}
+            </motion.p>
+          ))}
+        </section>
+        <Footer className="-rotate-90 w-[500px] h-[500px]" classNameContent="size-full fixed" />
       </section>
     </section>
   );

@@ -6,6 +6,7 @@ import Btn from "@/app/components/atoms/buttons/Btn";
 import HamburgerBtn from "@/app/features/HamburgerBtn";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,35 +19,41 @@ const Header: React.FC = () => {
     setIsOpen(false);
   };
 
-
+  const pathname = usePathname();
+  const isAptitudesPage = pathname === "/aptitudes";
 
   return (
     <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/">
-        <figure className="flex items-center">
-          <Image
-            src="/images/logo/logo.webp"
-            alt="logo"
-            width={100}
-            height={100}
-            className="relative z-50 size-auto"
-            priority
-          />
-          <Image
-            src="/images/logo/img-substance.webp"
-            alt="logo"
-            width={250}
-            height={100}
-            className="hidden md:block transition-opacity duration-300 size-auto"
-            priority
-          />
-        </figure>
+          <figure className="flex items-center">
+            <Image
+              src="/images/logo/logo.webp"
+              alt="logo"
+              width={100}
+              height={100}
+              className="relative z-50 size-auto"
+              priority
+            />
+            {!isAptitudesPage && (
+              <Image
+                src="/images/logo/img-substance.webp"
+                alt="logo"
+                width={250}
+                height={100}
+                className="hidden md:block transition-opacity duration-300 size-auto"
+                priority
+              />
+            )}
+          </figure>
         </Link>
       </section>
 
       <section className="flex items-center gap-5">
-        <Btn  href="/contact" className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center">
+        <Btn
+          href="/contact"
+          className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
+        >
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"
