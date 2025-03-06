@@ -1,4 +1,5 @@
-import React from "react";
+'use client';
+
 import BannerMain from "../components/molecules/banner/BannerMain";
 import datas from "../data/datas";
 import {
@@ -23,6 +24,7 @@ import Tableau from "../components/molecules/sectionQrCode/Tableau";
 import SecuriteScanQr from "../components/molecules/sectionQrCode/sectionSecuriter/SecuriteScanQr";
 
 function QrCode() {
+
   return (
     <>
       <BannerMain

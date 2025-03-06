@@ -11,7 +11,7 @@ interface BannerMainProps {
   bgSrc?: string;
   alt?: string
   imgSrc?: string;
-  title: string;
+  title?: string;
   text?: string;
   videoSrc?: string;
   classNameDescription?: string;
@@ -30,6 +30,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameTitle = "",
   videoSrc = "",
   classNameBgSrc = "",
+  setBannerRef,
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -46,6 +47,12 @@ const BannerMain: React.FC<BannerMainProps> = ({
   }, [controls]);
 
   useScrollAnimation(sectionRef, controls);
+
+  useEffect(() => {
+    if (setBannerRef) {
+      setBannerRef(sectionRef.current);
+    }
+  }, [setBannerRef]);
 
   return (
       <section className="relative h-screen w-full bg-gradient-to-t from-black to-transparent">

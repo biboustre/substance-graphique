@@ -1,7 +1,6 @@
 import React from 'react'
 // import BannerMain from '../components/molecules/banner/BannerMain'
 // import datas from '../data/datas'
-// import Skillz from '../components/molecules/sectionAptitude/Skillz'
 import Skills from '../components/molecules/sectionAptitude/Skillz'
 
 export default function Aptitude() {

@@ -18,6 +18,7 @@ export default function RootLayout({
   const pathname = usePathname();
   const isAptitudesPage = pathname === "/aptitudes";
 
+
   return (
     <html lang="en">
       <body>

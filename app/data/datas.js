@@ -68,7 +68,7 @@ const dataTextes = {
         imgSrc: "/images/native/eclaboussure-impression.webp",
         title: "impression",
         subtitle: "mprimez de qualité à des tarifs ultras compétitifs",
-        text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ?Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
+        text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ? Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
         href: "/impression",
       },
       {

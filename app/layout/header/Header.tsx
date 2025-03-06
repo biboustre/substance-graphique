@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import NavHeader from "@/app/components/molecules/navigations/NavHeader";
 import Btn from "@/app/components/atoms/buttons/Btn";
 import HamburgerBtn from "@/app/features/HamburgerBtn";
@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation";
 
 const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isImageVisible, setIsImageVisible] = useState(true);
 
   const handleMouseEnter = () => {
     setIsOpen(true);
@@ -21,6 +22,20 @@ const Header: React.FC = () => {
 
   const pathname = usePathname();
   const isAptitudesPage = pathname === "/aptitudes";
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const scrollPosition = window.scrollY;
+      const windowHeight = window.innerHeight;
+      setIsImageVisible(scrollPosition < windowHeight);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   return (
     <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
@@ -35,7 +50,7 @@ const Header: React.FC = () => {
               className="relative z-50 size-auto"
               priority
             />
-            {!isAptitudesPage && (
+            {!isAptitudesPage && isImageVisible && (
               <Image
                 src="/images/logo/img-substance.webp"
                 alt="logo"

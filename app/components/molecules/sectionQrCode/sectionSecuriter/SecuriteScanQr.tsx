@@ -19,8 +19,8 @@ function SecuriteScanQr() {
               <Image
                 src={datas.qrCode.securitéScanQr.srcCertified}
                 alt={datas.qrCode.securitéScanQr.altCertified}
-                width={850}
-                height={850}
+                width={450}
+                height={450}
                 quality={80}
                 loading="lazy"
               />
@@ -32,8 +32,8 @@ function SecuriteScanQr() {
             <Image
               src={datas.qrCode.securitéScanQr.imgLabelSrc}
               alt={datas.qrCode.securitéScanQr.altLabel}
-              width={850}
-              height={850}
+              width={650}
+              height={650}
               quality={80}
               loading="lazy"
             />
