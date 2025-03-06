@@ -1,6 +1,6 @@
-// import Image from "next/image";
 import React, { useEffect, useRef, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
+import { useInView } from "react-intersection-observer";
 import TextSection from "./NativeSectionText";
 import ImageSection from "./ImageSection";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
@@ -28,6 +28,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   const sectionRef = useRef<HTMLDivElement>(null);
   const [scrollY, setScrollY] = useState(0);
   const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
+  const { ref, inView } = useInView({ triggerOnce: true });
 
   useScrollAnimation(sectionRef, controls);
 
@@ -47,13 +48,19 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
     window.addEventListener("scroll", handleScroll);
     window.addEventListener("resize", handleResize);
 
-    // handleResize();
+    handleResize();
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleResize);
     };
   }, [bgSrcDesktop, bgSrcMobile]);
+
+  useEffect(() => {
+    if (inView) {
+      controls.start({ y: 0, opacity: 1 });
+    }
+  }, [inView, controls]);
 
   const parallaxStyle = {
     backgroundPositionY: `${scrollY * -0.3}px`,
@@ -64,14 +71,15 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   return (
     <section
       ref={sectionRef}
-      className="relative h-full w-full pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60 bg-size-custom"
+      className="relative h-auto pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60 bg-size-custom"
       style={{
         backgroundImage: `url(${bgSrc})`,
         ...parallaxStyle,
       }}
     >
       <motion.section
-        initial={{ y: 100 }}
+        ref={ref}
+        initial={{ y: 100, opacity: 0 }}
         animate={controls}
         className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0"
         style={{ willChange: "transform" }}

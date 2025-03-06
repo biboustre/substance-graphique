@@ -50,7 +50,6 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       viewport={{ once: true }}
       transition={{
         opacity: { duration: 2, delay: 0.5 },
-        // y: { duration: 2, delay: 0.5 },
         scale: { duration: 0.4 },
       }}
     >

@@ -3,6 +3,7 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import { motion, useAnimation } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
+import TitleMain from "../components/atoms/TitleMain";
 
 interface SlideUpRevealProps {
   className?: string;
@@ -11,6 +12,7 @@ interface SlideUpRevealProps {
   classNameMain?: string;
   alt?: string;
   classNameImg?: string;
+  title?: string;
 }
 
 const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
@@ -20,6 +22,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   src,
   classNameMain,
   alt = "",
+  title,
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -34,13 +37,14 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
             src={src}
             alt={alt}
             fill
-            style={{ objectFit: "cover" }}
             quality={80}
             loading="lazy"
-            className={classNameImg}
+            className={`object-cover ${classNameImg}`}
           />
         )}
       </figure>
+
+      {title && <TitleMain title={title} />}
       <motion.section
         initial={{ y: 100 }}
         animate={controls}

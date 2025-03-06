@@ -7,12 +7,15 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "@/app/components/atoms/buttons/Btn";
 import TitleMain from "@/app/components/atoms/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
+import { useInView } from "react-intersection-observer";
 
 const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const texts = ["analyse", "think", "create", "result", "finish"];
   const [isMobile, setIsMobile] = useState(false);
+  const { ref, inView } = useInView({ triggerOnce: true });
+
 
   useScrollAnimation(sectionRef, controls);
 
@@ -29,6 +32,11 @@ const ComportementSubstance: React.FC = () => {
       window.removeEventListener("resize", handleResize);
     };
   }, []);
+   useEffect(() => {
+      if (inView) {
+        controls.start({ y: 0, opacity: 1 });
+      }
+    }, [inView, controls]);
 
   return (
     <section className="relative h-auto overflow-hidden" ref={sectionRef}>
@@ -74,7 +82,8 @@ const ComportementSubstance: React.FC = () => {
             />
           )}
           <motion.figcaption
-            initial={{ y: 200 }}
+            ref={ref}
+            initial={{ y: 200, opacity: 0 }}
             animate={controls}
             style={{ willChange: "transform" }}
             transition={{ type: "spring", stiffness: 50, damping: 20 }}

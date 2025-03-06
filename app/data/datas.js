@@ -379,6 +379,8 @@ const dataTextes = {
       ],
     },
     aperçuProposition: {
+      bgSrc: "/images/imprimerie/bg-aperçu-proposition.webp",
+      alt: "Aperçu de notre proposition",
       contentCards: [
         {
           title: "Flyers 1",
@@ -463,7 +465,7 @@ const dataTextes = {
       },
       options: [
         "Une demande de devis",
-        "Une nouveau projet",
+        "Un nouveau projet",
         "Une demande d'information",
         "Un conseil créatif",
         "Autre",

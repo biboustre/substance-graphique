@@ -11,12 +11,12 @@ import { submitContactFormData } from "@/app/types/form/submitContactFormData";
       });
   
       if (!response.ok) {
-        throw new Error("Failed to send your message. Please try again.");
+        throw new Error("Une erreur est survenue. Veuillez réessayer.");
       }
   
-      return "Your message has been sent successfully!";
+      return "Votre message a bien été envoyé !";
     } catch (error) {
       console.error("Error:", error);
-      throw new Error("An error occurred. Please try again.");
+      throw new Error("Une erreur est survenue. Veuillez réessayer.");
     }
   };

@@ -21,11 +21,11 @@ export default function ContactForm() {
   });
 
   const { successMessage, errorMessage, handleSubmit } = useSubmitContactForm(
-    "https://formspree.io/"
+    "https://formspree.io/f/xjkybywb"
   );
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });
@@ -96,15 +96,17 @@ export default function ContactForm() {
               Sélectionnez une option <span className="text-red-500">*</span>
             </label>
             <select
-              name="options"
+              name="option"
+              value={formData.option}
+              onChange={handleChange}
               className="bg-black border-b border-b-slate-50 text-white p-2"
               required
             >
-              <option value="" disabled>
+               <option value="" disabled>
                 -- Sélectionnez une option --
               </option>
               {datas.contact.contactForm.options.map((option, index) => (
-                <option key={index} value={formData.option}>
+                <option key={index} value={option}>
                   {option}
                 </option>
               ))}

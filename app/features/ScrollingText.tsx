@@ -21,17 +21,6 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   const controls = useAnimation();
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // useEffect(() => {
-  //   controls.start({
-  //     x: ["0%", "-100%"],
-  //     transition: {
-  //       repeat: Infinity,
-  //       duration: 590,
-  //       ease: "linear",
-  //     },
-  //   });
-  // }, [controls]);
-
   useEffect(() => {
     const animation = direction === "left" ? ["0%", "-100%"] : ["-100%", "0%"];
     controls.start({
@@ -47,10 +36,10 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   return (
     <section
       ref={containerRef}
-      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[200px] max-w-full text-white flex items-center ${className}`}
+      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[200px] max-w-full text-white flex items-center border-2 border-rose-100 ${className}`}
     >
       <motion.section
-        className={`absolute whitespace-nowrap text-[90px] sm:text-[150px] lg:text-[200px] uppercase flex ${classNameText}`}
+        className={`absolute whitespace-nowrap text-[90px] sm:text-[150px] lg:text-[200px] uppercase flex  ${classNameText}`}
         animate={controls}
       >
         {Array.from({ length: repeatCount }).map((_, index) => (
