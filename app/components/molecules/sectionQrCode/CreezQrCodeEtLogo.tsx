@@ -13,7 +13,7 @@ function CreezQrCodeEtLogo() {
           {data.qrCode.creezQrCodeEtLogo.title}
         </h1>
         <section className="flex flex-col items-center gap-20 px-1 md:gap-0 md:flex-row md:justify-center md:items-start mt-28 md:px-2 lg:px-6 xl:px-20 ">
-          <p className="text-xl font-semibold text-center md:text-start md:w-1/2 lg:text-2xl md:border-t-2 md:pt-10 lg:pt-16">
+          <p className="text-xl text-center md:text-start md:w-1/2 lg:text-2xl md:border-t-2 md:pt-10 lg:pt-16">
             {data.qrCode.creezQrCodeEtLogo.text}
           </p>
           <figure className="md:w-1/2 md:pl-20">

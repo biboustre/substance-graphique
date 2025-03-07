@@ -1,4 +1,3 @@
-
 const dataTextes = {
   linksHearder: [
     { number: "01", href: "/", text: "Home" },
@@ -564,8 +563,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr v card.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
-        subtitle: "le chocolat chaud c'est pas mal non plus",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "V Card ou carte de visite numérique",
+        text: "Une vCard + ou QR Code Business Card agit comme votre carte de visite numérique. Vous pouvez y associer vos informations de contact, telles que votre nom, votre adresse, votre adresse e-mail, votre numéro de téléphone portable, vos réseaux sociaux, etc. Les gens peuvent scanner votre code QR vCard Plus pour obtenir vos coordonnées, enregistrer votre contact et vous contacter.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -574,8 +573,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr reseux.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
-        subtitle: "QR Code 1",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Regroupez tous vos réseaux sociaux. ",
+        text: "Un code QR de lien dans la biographie redirige vers une page web regroupant tous vos canaux de médias sociaux et ressources numériques. Scanné avec un smartphone, il facilite l'accès pour vos abonnés et aide à augmenter votre nombre d'abonnés en ligne et hors ligne",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -584,8 +583,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr paiement.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
-        subtitle: "le chocolat chaud c'est pas mal non plus",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Redirection vers votre page de paiement. ",
+        text: "Simplifiez les transactions avec nos QR codes pour paiements : Recevez des paiements rapidement et en toute sécurité.Optimisez vos encaissements et offrez une expérience sans friction !",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -594,8 +593,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr map.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
-        subtitle: "QR Code 1",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Indiquez un emplacement rapidement en un scan. ",
+        text: "Facilitez la navigation avec nos QR codes : localisez votre adresse ou celle de votre choix sur Google Maps en un instant. Offrez à vos clients un accès direct et sans effort à  l'emplacement  que vous désirer.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -604,8 +603,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr menu.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
-        subtitle: "le chocolat chaud c'est pas mal non plus",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Simplifiez l'accès à vos menus. ",
+        text: "Offrez à vos clients une consultation rapide et sans contact directement depuis leur smartphone.Touche un plus large public, permet un partage entre clients et fous fait gagner du temps .",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -614,8 +613,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr url.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
-        subtitle: "QR Code 1",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Scanner pour immédiatement rediriger vers votre page.",
+        text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -624,8 +623,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr coupon.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
-        subtitle: "le chocolat chaud c'est pas mal non plus",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Redirigez vos prospects vers vos coupons de réduction .",
+        text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -634,8 +633,8 @@ const dataTextes = {
         imgSrc: "/images/QR/qr wifi.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
-        subtitle: "QR Code 1",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle: "Connexion rapide et intuitive. ",
+        text: "Connectez vos invités à votre réseau Wi-Fi en un scan avec nos QR codes ! Simplifiez l'accès à votre connexion sans entrer de mot de passe.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
       {
@@ -644,8 +643,9 @@ const dataTextes = {
         imgSrc: "/images/QR/qr multi.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
-        subtitle: "QR Code 1",
-        text: "lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        subtitle:
+          "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
+        text: "Centralisez toutes vos informations en un seul endroit avec nos QR codes : stockez et accédez facilement à plusieurs URLs, telles que celles de votre entreprise et de vos réseaux sociaux. Simplifiez le partage et l'accès en un scan !.",
         iconSrc: "/images/imprimerie/icone/vcard.png",
       },
     ],
@@ -1059,7 +1059,7 @@ const dataTextes = {
       {
         cat: "L'administrateur",
         title: "Résponsable de la publication",
-        name:"Kevin Bordignon",
+        name: "Kevin Bordignon",
         email: "Contact@substancegraphique.com",
         siret: "12345678901234",
       },
