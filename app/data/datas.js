@@ -1,3 +1,4 @@
+
 const dataTextes = {
   linksHearder: [
     { number: "01", href: "/", text: "Home" },
@@ -8,7 +9,7 @@ const dataTextes = {
     { number: "06", href: "/impression", text: "impression" },
     { number: "07", href: "/formation", text: "formations" },
     { number: "08", href: "/contact", text: "Contact" },
-    // { number: "09", href: "/faq", text: "faq" },
+    { number: "09", href: "/mentions-legales", text: "Mentions légales" },
   ],
   home: {
     banner: {
@@ -26,7 +27,6 @@ const dataTextes = {
         subtitle:
           "Bienvenue dans le laboratoire créatif de Substance Graphique ",
         text: "Où chaque projet est méticuleusement élaboré sous la direction de Kevin Bordignon, un artiste émérite du design graphique avec plus de 25 ans d'expérience dans le dessin.Que vous cherchiez à créer un logo saisissant, ou une refonte complète de votre image de marque, notre équipe de spécialistes est là pour transformer vos idées en réalité, sous la direction magistrale de notre dessinateur et graphiste renommée. Plongez dans notre univers créatif et découvrez comment Substance Graphique peut donner vie à votre vision graphique.",
-        // href: "/about",
       },
       {
         id: 2,
@@ -1025,11 +1025,7 @@ const dataTextes = {
         alt: "image réseaux sociaux",
       },
     ],
-    textEndSkills: [
-      "Tout ce dont",
-      "vous avez besoin",
-      "Pour votre image",
-    ]
+    textEndSkills: ["Tout ce dont", "vous avez besoin", "Pour votre image"],
   },
   formation: {
     banner: {
@@ -1044,6 +1040,30 @@ const dataTextes = {
         src: "/images/formation/forma elements.webp",
       },
     },
+  },
+  mentionsLegales: {
+    bgSrc: "/images/native/mentions-legales.webp",
+    alt: "image de fond mentions légales",
+    title: "Mentions Légales",
+    categories: [
+      {
+        cat: "Vos données",
+        title: "Traitement des données et respect de votre vie privée",
+        text: "Les informations recueillies via le formulaire de contact du site jonathanblanc.com sont destinées exclusivement à l'usage de l'administrateur du site, Jonathan Blanc, et ne seront en aucun cas dévoilées, ni transmises à une tierce partie, commerciale ou non.En application de la loi N°78-17 du 6 janvier 1978 relative à votre liberté informatique, vous disposez des droits d'accès, d'opposition et de correction de l'intégralité de vos données personnelles. Pour faire recours à une rectification ou à une suppression définitive, adressez-vous à l'administrateur du site.",
+      },
+      {
+        cat: "Droits et création",
+        title: "Propriété intellectuelle",
+        text: "L'ensemble de ce site internet et du contenu qui le compose (articles, infographies, photographies, logotypes, éléments graphiques, motions, vidéos et créations) constitue une œuvre protégée par le Code la Propriété Intellectuelle. L'article L.335-2 du Code de la Propriété Intellectuelle stipule que toute violation de l'un de ces droits d'auteur constitue un délit de contrefaçon et peut, de fait, être punie pénalement.",
+      },
+      {
+        cat: "L'administrateur",
+        title: "Résponsable de la publication",
+        name:"Kevin Bordignon",
+        email: "Contact@substancegraphique.com",
+        siret: "12345678901234",
+      },
+    ],
   },
 };
 
