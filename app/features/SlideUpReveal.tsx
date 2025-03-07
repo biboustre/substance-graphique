@@ -30,7 +30,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className={`relative h-auto px-2 ${className}`}>
+    <section ref={sectionRef} className={`relative h-auto px-2 -z-90 ${className}`}>
       <figure>
         {src && (
           <Image

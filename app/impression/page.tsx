@@ -35,7 +35,7 @@ function Impression() {
       <InfosImpression />
       <TheSolution />
       <ScrollingText
-        text="Votre texte défilant ici"
+        text="- laboratoire créatif substance graphique"
         className="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent "
       />
       <AperçuProposition />

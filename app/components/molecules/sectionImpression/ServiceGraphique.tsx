@@ -10,9 +10,10 @@ function ServiceGraphique() {
       text={data.impression.serviceGraphique.text}
       src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
-      className="xl:w-[1100px] xl:text-2xl"
+      className="max-w-[1100px] xl:text-2xl"
+      classNameMain="2xl:h-[50vh] flex justify-center items-center"
     >
-      <Link href="/contact" className="text-white border px-4 py-2 rounded-full text-4xl font-bold">
+      <Link href="/contact" className="text-white border-2 px-4 py-2 rounded-full text-4xl font-bold">
         Contactez-nous
       </Link>
     </SectionCitation>

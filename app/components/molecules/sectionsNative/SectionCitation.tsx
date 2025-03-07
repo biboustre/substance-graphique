@@ -15,6 +15,7 @@ interface SectionCitationProps {
   className?: string;
   classNameHr?: string;
   classNameMain?: string;
+  classNameSection?: string;
 }
 
 function SectionCitation({
@@ -25,6 +26,7 @@ function SectionCitation({
   className,
   classNameHr,
   classNameMain,
+  classNameSection,
 }: SectionCitationProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -32,15 +34,15 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <SlideUpReveal className={classNameMain} src={src}>
-      <section className="h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10">
+    <SlideUpReveal className={`${classNameMain} `} src={src}>
+      <section className={`${classNameSection} h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}>
         <hr
           className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
         />
         {title && (
           <TitleMain
             title={title}
-            className="text-white text-3xl font-bold md:text-[50px] xl:text-[70px]"
+            className="text-white text-3xl font-bold tracking-wide md:text-[50px] xl:text-[70px]"
           />
         )}
         {Array.isArray(text) ? (

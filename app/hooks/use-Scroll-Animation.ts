@@ -56,3 +56,39 @@ const useScrollAnimation = (ref: RefObject<HTMLDivElement | null>, controls: Ani
 };
 
 export default useScrollAnimation;
+
+// import { useEffect } from "react";
+// import { AnimationControls } from "framer-motion";
+
+// const useScrollAnimation = (
+//   ref: React.RefObject<HTMLDivElement>,
+//   controls: AnimationControls
+// ) => {
+//   useEffect(() => {
+//     const handleIntersection: IntersectionObserverCallback = (entries) => {
+//       entries.forEach((entry) => {
+//         if (entry.isIntersecting) {
+//           controls.start({ y: 0, opacity: 1 });
+//         } else {
+//           controls.start({ y: 250, opacity: 0 });
+//         }
+//       });
+//     };
+
+//     const observer = new IntersectionObserver(handleIntersection, {
+//       threshold: 0.5,
+//     });
+//     const currentRef = ref.current;
+//     if (currentRef) {
+//       observer.observe(currentRef);
+//     }
+
+//     return () => {
+//       if (currentRef) {
+//         observer.unobserve(currentRef);
+//       }
+//     };
+//   }, [ref, controls]);
+// };
+
+// export default useScrollAnimation;

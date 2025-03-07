@@ -8,7 +8,7 @@ import SectionCitation from "../components/molecules/sectionsNative/SectionCitat
 import EchantillonsPortfolio from "../components/molecules/sectionProcessus/EchantillonsPortfolio";
 import { LiberezPotentielProjet } from "../components/molecules/sectionQrCode";
 
-function page() {
+function processus() {
   return (
     <>
       <BannerMain
@@ -31,4 +31,4 @@ function page() {
   );
 }
 
-export default page;
+export default processus;

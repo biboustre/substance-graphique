@@ -6,16 +6,16 @@ import Link from "next/link";
 
 function NosEchanges() {
   return (
-    <section className="h-[1650px] md:h-[1030px] relative bg-black">
-      <Image
+    <section className="h-auto relative py-20 parallax2" style={{backgroundImage: `url(${data.processus.nosEchanges.bgSrc})`}} >
+      {/* <Image
         src={data.processus.nosEchanges.bgSrc}
         alt="Background Image"
         fill
         quality={80}
         loading="lazy"
-        className="z-10 absolute object-cover"
-      />
-      <section className="absolute inset-0 z-10 text-white flex flex-col items-center gap-32">
+        className="-z-10  object-cover"
+      /> */}
+      <section className=" text-white flex flex-col items-center gap-32">
         <section className="md:px-20">
           <section className="py-10 border-t-2 w-[90%]">
             <h2 className="text-2xl font-bold">
@@ -75,11 +75,9 @@ function NosEchanges() {
         alt="Background Image"
         width={600}
         height={600}
-        // style={{ objectFit: "cover" }}
-        // fill
         quality={80}
         loading="lazy"
-        className="z-0 absolute left-1/2 bottom-16 transform -translate-x-1/2"
+        className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
       />
     </section>
   );

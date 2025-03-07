@@ -164,3 +164,11 @@
 .hide-scrollbar::-webkit-scrollbar {
   display: none;  /* Safari and Chrome */
 }
+
+
+/* parralaxe 2 sans ralentissement ou effet */
+.parallaxe2 {
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}

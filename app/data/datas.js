@@ -486,7 +486,7 @@ const dataTextes = {
       bgSrc: "/images/processus/baniere processus.webp",
     },
     nosEchanges: {
-      bgSrc: "/images/vague-violette.webp",
+      bgSrc: "/images/wave ok.webp",
       imgSrc: "/images/eclipse.webp",
     },
     citation: {
