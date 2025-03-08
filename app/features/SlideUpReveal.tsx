@@ -13,6 +13,7 @@ interface SlideUpRevealProps {
   alt?: string;
   classNameImg?: string;
   title?: string;
+  style?: object;
 }
 
 const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
@@ -23,6 +24,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   classNameMain,
   alt = "",
   title,
+  style,
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -30,7 +32,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className={`relative h-auto px-2 -z-90 ${className}`}>
+    <section ref={sectionRef} className={`relative h-auto px-2 -z-90 ${className}`} style={style}>
       <figure>
         {src && (
           <Image

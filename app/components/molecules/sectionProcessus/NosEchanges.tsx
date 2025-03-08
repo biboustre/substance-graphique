@@ -6,7 +6,7 @@ import Link from "next/link";
 
 function NosEchanges() {
   return (
-    <section className="h-auto relative py-20 parallax2" style={{backgroundImage: `url(${data.processus.nosEchanges.bgSrc})`}} >
+    <section className="h-auto relative -z-20 py-32 parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
       {/* <Image
         src={data.processus.nosEchanges.bgSrc}
         alt="Background Image"

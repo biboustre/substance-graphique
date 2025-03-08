@@ -24,7 +24,7 @@ export default function RootLayout({
       <body>
         <CursorCircle />
         <Header />
-        <main className={`overflow-hidden`}>
+        <main className={`overflow-hidden `}>
           {children}
         </main>
         <Footer className={isAptitudesPage ? "hidden" : ""} />

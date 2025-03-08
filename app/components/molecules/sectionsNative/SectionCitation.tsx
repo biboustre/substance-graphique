@@ -16,6 +16,7 @@ interface SectionCitationProps {
   classNameHr?: string;
   classNameMain?: string;
   classNameSection?: string;
+  style?: object;
 }
 
 function SectionCitation({
@@ -27,6 +28,7 @@ function SectionCitation({
   classNameHr,
   classNameMain,
   classNameSection,
+  style,
 }: SectionCitationProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -34,7 +36,7 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <SlideUpReveal className={`${classNameMain} `} src={src}>
+    <SlideUpReveal className={`${classNameMain} parallaxe2`} src={src} style={style}>
       <section className={`${classNameSection} h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}>
         <hr
           className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
