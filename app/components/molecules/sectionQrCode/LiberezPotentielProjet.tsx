@@ -14,8 +14,8 @@ function LiberezPotentielProjet() {
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className="relative h-auto bg-black">
-      <Image
+    <section ref={sectionRef} className="relative h-auto bg-black parallaxe2" style={{ backgroundImage: "url('/images/main-contact QR.webp')" }}>
+      {/* <Image
         src={data.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
         // width={1920}
@@ -24,7 +24,7 @@ function LiberezPotentielProjet() {
         loading="lazy"
         quality={80}
         className="absolute object-cover w-full h-full"
-      />
+      /> */}
 
       <motion.section
         ref={sectionRef}

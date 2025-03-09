@@ -10,9 +10,9 @@ function BoostezVosScan() {
   return (
 
     <SlideUpReveal
-      src={data.qrCode.boostezVosScan.bgSrc}
+      style={{ backgroundImage: "url('/images/QR/background boostez qr.webp')" }}
       alt="image de fond vague rouge"
-      className="pb-28 pt-16 text-center flex flex-col gap-10 text-white"
+      className="pb-28 pt-16 text-center flex flex-col gap-10 text-white parallaxe2"
     >
       <h1 className="text-4xl font-bold md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
         {data.qrCode.boostezVosScan.title}

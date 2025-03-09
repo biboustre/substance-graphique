@@ -39,8 +39,8 @@ const ComportementSubstance: React.FC = () => {
     }, [inView, controls]);
 
   return (
-    <section className="relative h-auto overflow-hidden" ref={sectionRef}>
-      <figure className="size-full">
+    <section className="relative h-auto overflow-hidden parallaxe2" ref={sectionRef} style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")'}}>
+      {/* <figure className="size-full">
         <Image
           src="/images/native/bg-comportement-substance.webp"
           alt="Background Image Desktop"
@@ -49,7 +49,7 @@ const ComportementSubstance: React.FC = () => {
           loading="lazy"
           className="object-cover"
         />
-      </figure>
+      </figure> */}
       <SlideUpReveal
         classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32"
       >

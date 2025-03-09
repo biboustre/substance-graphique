@@ -1,12 +1,15 @@
+'use client';
+
 import React from "react";
 import datas from "../../../../data/datas";
 import Image from "next/image";
 import SectionJaugeSecurite from "./SectionJaugeSecurite";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function SecuriteScanQr() {
   return (
-    <section className="bg-black">
-      <section className="text-white py-20 sm:px-3">
+    <section className="bg-black text-white">
+      <SlideUpReveal className="pt-20 sm:px-3">
         <h1 className="text-3xl font-bold md:text-5xl text-center max-w-[1000px] mx-auto">
           {datas.qrCode.securitéScanQr.title}
         </h1>
@@ -39,8 +42,9 @@ function SecuriteScanQr() {
             />
           </figure>
         </section>
-        <SectionJaugeSecurite />
-      </section>
+      </SlideUpReveal>
+      
+      <SectionJaugeSecurite />
     </section>
   );
 }

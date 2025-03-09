@@ -6,7 +6,8 @@ function PersonnalisationComplete() {
   return (
     <>
       <SectionCitation
-        src={data.qrCode.personnalisationComplete.src}
+      style={{ backgroundImage: "url('/images/QR/bg personalisation.webp')" }}
+        // src={data.qrCode.personnalisationComplete.src}
         title={data.qrCode.personnalisationComplete.title}
         text={data.qrCode.personnalisationComplete.text}
         className="md:text-4xl max-w-[1000px]"

@@ -6,9 +6,10 @@ import Link from "next/link";
 function ServiceGraphique() {
   return (
     <SectionCitation
+    style={{backgroundImage: 'url("/images/imprimerie/banniere-services.webp")'}}
       title={data.impression.serviceGraphique.title}
       text={data.impression.serviceGraphique.text}
-      src={data.impression.serviceGraphique.src}
+      // src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
       className="max-w-[1100px] xl:text-2xl"
       classNameMain="2xl:h-[50vh] flex justify-center items-center"

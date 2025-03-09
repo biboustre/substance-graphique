@@ -1,12 +1,15 @@
+'use client';
+
 import React from "react";
 import Image from "next/image";
 import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import Link from "next/link";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function NosEchanges() {
   return (
-    <section className="h-auto relative -z-20 py-32 parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
+    <SlideUpReveal className="h-auto relative -z-20 py-32 parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
       {/* <Image
         src={data.processus.nosEchanges.bgSrc}
         alt="Background Image"
@@ -79,7 +82,7 @@ function NosEchanges() {
         loading="lazy"
         className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
       />
-    </section>
+    </SlideUpReveal>
   );
 }
 

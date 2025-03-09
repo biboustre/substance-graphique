@@ -1,46 +1,3 @@
-// "use client";
-
-// import React from "react";
-// import Image from "next/image";
-// import data from "@/app/data/datas";
-// import SlideUpReveal from "@/app/features/SlideUpReveal";
-
-// function InfosImpression() {
-//   return (
-//     <SlideUpReveal
-//       className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32"
-//       src="/images/native/bg-comportement-substance.webp"
-//     >
-//       <section className="flex flex-col gap-20 md:flex-row md:gap-2 xl:gap-10">
-//         {data.impression.infosImpression.icons.map((icon, index) => (
-//           <figure
-//             key={index}
-//             className="flex flex-col items-center gap-3 text-center text-white"
-//           >
-//             <Image
-//               src={icon.src}
-//               alt="icon"
-//               width={200}
-//               height={200}
-//               quality={80}
-//               loading="lazy"
-//               className="w-32 h-32 md:w-16 md:h-16"
-//             />
-//             <figcaption className="space-y-4">
-//               <h2 className="font-bold text-[20px] md:text-[14px] lg:text-[20px] 2xl:text-[24px]">
-//                 {icon.title}
-//               </h2>
-//               <p className="md:text-[14px] lg:text-[16px] 2xl:text-[20px]">{icon.text}</p>
-//             </figcaption>
-//           </figure>
-//         ))}
-//       </section>
-//     </SlideUpReveal>
-//   );
-// }
-
-// export default InfosImpression;
-
 "use client";
 
 import React from "react";
@@ -51,8 +8,8 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function InfosImpression() {
   return (
     <SlideUpReveal
-      className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32"
-      src="/images/native/bg-comportement-substance.webp"
+      className="relative h-auto flex flex-col items-center py-20 px-1 md:px-0 xl:py-32 parallaxe2"
+      style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")'}}
     >
       <section className="flex flex-col gap-20 md:gap-32 xl:flex-row  xl:gap-10">
         {data.impression.infosImpression.icons.map((icon, index) => (

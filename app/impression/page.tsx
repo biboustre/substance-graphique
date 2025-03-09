@@ -24,11 +24,12 @@ function Impression() {
         imgSrc={data.impression.banner.imgSrc}
       />
       <SectionCitation
+        style={{ backgroundImage: 'url("/images/wave ok.webp")' }}
         title={data.impression.citation.title}
         text={data.impression.citation.textMain}
-        src={data.impression.citation.src}
+        // src={data.impression.citation.src}
         className="lg:text-3xl max-w-[1300px]"
-        classNameMain="xl:py-20"
+        classNameMain="xl:py-20 "
       >
         <ExperiencesImpression />
       </SectionCitation>

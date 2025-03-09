@@ -8,9 +8,10 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function SolutionQrCodes() {
   return (
     <SlideUpReveal
-      src={datas.qrCode.solutionCompleteQrCode.bgSrc}
+      style={{ backgroundImage: "url('/images/QR/back offres.webp')" }}
+      // src={datas.qrCode.solutionCompleteQrCode.bgSrc}
       alt={datas.qrCode.solutionCompleteQrCode.alt}
-      className="py-20 text-white"
+      className="py-20 text-white parallaxe2"
     >
       <section className="flex flex-col items-center justify-center gap-2">
         <hr className="w-1/2 h-1" />

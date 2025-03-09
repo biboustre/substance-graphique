@@ -1,12 +1,18 @@
+"use client";
+
 import Accordéon from "@/app/features/Accordéon";
 import React from "react";
 import data from "@/app/data/datas";
-import Image from "next/image";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
+// import Image from "next/image";
 
 function QuestionQrCode() {
   return (
-    <section className=" h-auto relative text-white ">
-      <Image
+    <section
+      className=" h-auto relative text-white parallaxe2"
+      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+    >
+      {/* <Image
         src="/images/wave ok.webp"
         alt="Background Image"
         style={{ objectFit: "cover" }}
@@ -14,8 +20,8 @@ function QuestionQrCode() {
         quality={80}
         loading="lazy"
         className=""
-      />
-      <section className="sm:w-[80%] md:w-3/5 mx-auto py-36 xl:py-72">
+      /> */}
+      <SlideUpReveal className="sm:w-[80%] md:w-3/5 mx-auto py-36 xl:py-72">
         {data.qrCode.questionQrCode.accordéons.map((question, index) => (
           <Accordéon
             key={index}
@@ -25,7 +31,7 @@ function QuestionQrCode() {
             className=""
           />
         ))}
-      </section>
+      </SlideUpReveal>
     </section>
   );
 }

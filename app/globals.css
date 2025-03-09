@@ -127,6 +127,7 @@
 
 .bg-size-custom {
   background-size: 150% 230%; 
+  background-position: center;
 }
 @media (max-width: 1767px) {
   .bg-size-custom {

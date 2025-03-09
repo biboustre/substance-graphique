@@ -9,7 +9,7 @@ function QrCodesFormeUnique() {
   return (
 
     <>
-      <SlideUpReveal src={data.qrCode.qrCodesFormeUnique.bgSrc}>
+      <SlideUpReveal className="parallaxe2" style={{ backgroundImage: "url('/images/QR/section formes qr.webp')" }}>
         <section className="py-28 text-white text-center flex flex-col gap-20">
           <h1 className="text-4xl font-bold md:text-5xl">
             {data.qrCode.qrCodesFormeUnique.title}

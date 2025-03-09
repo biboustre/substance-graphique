@@ -7,7 +7,7 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function CreezQrCodeEtLogo() {
   return (
-    <SlideUpReveal src={data.qrCode.creezQrCodeEtLogo.bgSrc}>
+    <SlideUpReveal className="parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
       <section className="py-28 text-white max-w-[1540px] mx-auto">
         <h1 className="text-3xl text-center font-bold md:text-4xl lg:text-5xl xl:text-[60px]">
           {data.qrCode.creezQrCodeEtLogo.title}

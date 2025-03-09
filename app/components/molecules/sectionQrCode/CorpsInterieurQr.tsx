@@ -8,8 +8,8 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function CorpsInterieurQr() {
   return (
     <SlideUpReveal
-      className="py-36"
-      src={datas.qrCode.personnalisezQrCodes.bgSrc}
+      className="py-36 parallaxe2"
+      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
       <h1 className="text-4xl pb-20 font-bold md:text-5xl text-white text-center ">
         {datas.qrCode.personnalisezQrCodes.title}
