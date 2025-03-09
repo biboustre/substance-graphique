@@ -42,7 +42,7 @@ const ReferencesSection: React.FC = () => {
   };
 
   return (
-    <SlideUpReveal className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10 relative z-20">
+    <SlideUpReveal className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10 relative z-hear">
       <TitleMain title={data.home.references.title} className="2xl:py-10 text-white" />
       <Carrousel images={data.home.references.images} settings={customSettings} />
     </SlideUpReveal>

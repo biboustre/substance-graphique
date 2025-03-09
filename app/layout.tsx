@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "./layout/header/Header";
 import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
+import ScrollToTopButton from "./features/ScrollToTopBtn";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -16,11 +17,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body>
+      <body className="behavior-smooth">
         <CursorCircle />
         <Header />
         <main className={`overflow-hidden `}>{children}</main>
         <ClientFooter />
+        <ScrollToTopButton />
       </body>
     </html>
   );

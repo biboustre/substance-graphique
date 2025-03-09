@@ -10,7 +10,7 @@ interface NavHeaderProps {
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   return (
     <nav
-      className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-20 navHeader ${
+      className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-90 navHeader ${
         isOpen ? "nav-open" : "nav-close"
       }`}
     >

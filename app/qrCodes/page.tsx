@@ -7,7 +7,6 @@ import {
   QuestionQrCode,
   Marketing,
   LiberezPotentielProjet,
-  SliderQrCode,
   UtilisationDeQrCode,
   QrCodesOptimiserFiable,
   PersonnalisationComplete,
@@ -38,7 +37,6 @@ function QrCode() {
       <Marketing />
       <ScrollingText text="text ici deroulant" className="bg-black" />
       <LiberezPotentielProjet />
-      <SliderQrCode />
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />

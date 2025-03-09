@@ -27,6 +27,17 @@
   src: url("/fonts/Ubuntu-RI.ttf") format("truetype");
 }
 
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+
+
+
 /********** ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
   0% {
@@ -37,19 +48,12 @@
   }
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-.btn-gradient {
+.btn-gradient:hover {
   background: linear-gradient(270deg, #ff7e5f, #feb47b, #ff7e5f);
   background-size: 400% 400%;
-}
-
-.btn-gradient:hover {
   animation: gradient-scroll 3s linear infinite;
+  color: white;
+  border: none;
 }
 
 /************ ANIMATION OUVERTURE/FERMETURE MENU */
@@ -69,7 +73,7 @@
   visibility: hidden;
 }
 
-/********* BG-Référence */
+/********* BG-Référence-section */
 .bg-ref {
   background-color: rgb(25, 10, 40);
 }
@@ -116,17 +120,15 @@
 }
 
 .hovering-link {
-  width: 60px;
-  height: 60px;
+  width: 90px;
+  height: 90px;
   background: url("/images/ssss.webp") no-repeat center center;
   background-size: cover;
   background-color: white;
 }
 
-
-
 .bg-size-custom {
-  background-size: 150% 230%; 
+  background-size: 150% 230%;
   background-position: center;
 }
 @media (max-width: 1767px) {
@@ -158,14 +160,13 @@
 
 /* Masquer la barre de défilement horizontale */
 .hide-scrollbar {
-  -ms-overflow-style: none;  /* Internet Explorer */
-  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer */
+  scrollbar-width: none; /* Firefox */
 }
 
 .hide-scrollbar::-webkit-scrollbar {
-  display: none;  /* Safari and Chrome */
+  display: none; /* Safari and Chrome */
 }
-
 
 /* parralaxe 2 sans ralentissement ou effet */
 .parallaxe2 {

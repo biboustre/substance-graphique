@@ -41,12 +41,12 @@ const Header: React.FC = () => {
     <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/">
-          <figure className="flex items-center">
+          <figure className="flex items-center gap-2">
             <Image
               src="/images/logo/logo.webp"
               alt="logo"
-              width={100}
-              height={100}
+              width={60}
+              height={60}
               className="relative z-50 size-auto"
               priority
             />
@@ -54,7 +54,7 @@ const Header: React.FC = () => {
               <Image
                 src="/images/logo/img-substance.webp"
                 alt="logo"
-                width={250}
+                width={150}
                 height={100}
                 className="hidden md:block transition-opacity duration-300 size-auto"
                 priority
@@ -67,7 +67,7 @@ const Header: React.FC = () => {
       <section className="flex items-center gap-5">
         <Btn
           href="/contact"
-          className="btn-gradient text-white h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
+          className="btn-gradient bg-gradient-to-r from-pink-500 to-yellow-500 bg-clip-text text-transparent border-2 h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
         >
           <Image
             src="/images/logo/logo.webp"
@@ -77,11 +77,11 @@ const Header: React.FC = () => {
           />
           <p className="uppercase text-[25px]">contact !</p>
         </Btn>
-        <section className="rounded-full p-4 bg-fuchsia-950 bg-opacity-60">
+        <section className="rounded-full p-4 border-2">
           <HamburgerBtn
             isOpen={isOpen}
             onMouseEnter={handleMouseEnter}
-            className="text-white focus:outline-none h-full"
+            className="text-white h-full"
           />
           <NavHeader isOpen={isOpen} closeMenu={closeMenu} />
         </section>

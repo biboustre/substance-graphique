@@ -36,7 +36,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   return (
     <section
       ref={containerRef}
-      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[200px] max-w-full text-white flex items-center border-2 border-rose-100 ${className}`}
+      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[200px] max-w-full text-white flex items-center ${className}`}
     >
       <motion.section
         className={`absolute whitespace-nowrap text-[90px] sm:text-[150px] lg:text-[200px] uppercase flex  ${classNameText}`}
