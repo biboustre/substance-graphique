@@ -76,9 +76,9 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
       <motion.div
         initial={{ y: 900 }}
         animate={controls}
-        transition={{ type: "spring", stiffness: 50, damping: 20, delay: 0.5 }}
+        transition={{ type: "spring", stiffness: 50, damping: 20, delay: 1 }}
         style={{ willChange: "transform" }}
-        className="absolute -bottom-10 w-full flex justify-center"
+        className="absolute -bottom-5 w-full flex justify-center"
       >
         {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
       </motion.div>
