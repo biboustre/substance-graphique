@@ -17,9 +17,9 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
       <Image
         src={imgSrc}
         alt={altText}
-        width={500}
-        height={500}
-        quality={80}
+        width={800}
+        height={800}
+        quality={100}
         className="rounded-lg"
         loading="lazy"
       />

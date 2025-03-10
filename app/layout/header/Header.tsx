@@ -38,7 +38,7 @@ const Header: React.FC = () => {
   }, []);
 
   return (
-    <header className="fixed z-20 w-full p-1 md:p-2 xl:p-5 flex justify-between items-center bg-transparent">
+    <header className="fixed z-20 w-full px-1 pt-10 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/">
           <figure className="flex items-center gap-2">
@@ -67,15 +67,16 @@ const Header: React.FC = () => {
       <section className="flex items-center gap-5">
         <Btn
           href="/contact"
-          className="btn-gradient bg-gradient-to-r from-pink-500 to-yellow-500 bg-clip-text text-transparent border-2 h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
+          className="btn-gradient text-[25px] uppercase bg-white border-2 h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
         >
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"
             width={40}
             height={24}
+            className="invert"
           />
-          <p className="uppercase text-[25px]">contact !</p>
+          contact !
         </Btn>
         <section className="rounded-full p-4 border-2">
           <HamburgerBtn

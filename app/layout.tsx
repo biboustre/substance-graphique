@@ -18,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className="behavior-smooth">
+      <body className="behavior- bg-purple-900">
         <CursorCircle />
         <Header />
         <main className={`overflow-hidden `}>{children}</main>

@@ -119,7 +119,7 @@ export default function ContactForm() {
             onChange={handleChange}
             placeholder="Message"
           />
-          <SubmitButton text="Envoyer un message" />
+          <SubmitButton text="Envoyer" />
         </form>
         {successMessage && (
           <div className="mt-4 text-green-500">{successMessage}</div>

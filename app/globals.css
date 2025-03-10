@@ -33,11 +33,6 @@
   margin: 0;
 }
 
-
-
-
-
-
 /********** ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
   0% {
@@ -49,7 +44,7 @@
 }
 
 .btn-gradient:hover {
-  background: linear-gradient(270deg, #ff7e5f, #feb47b, #ff7e5f);
+  background: linear-gradient(270deg, #ff7e5f, #942fb9, #ff7e5f);
   background-size: 400% 400%;
   animation: gradient-scroll 3s linear infinite;
   color: white;
@@ -173,4 +168,10 @@
   background-attachment: fixed;
   background-position: center;
   background-size: cover;
+}
+
+
+/* changement de couleur du logo S*/
+.invert {
+  filter: invert(1);
 }

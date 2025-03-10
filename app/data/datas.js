@@ -494,7 +494,7 @@ const dataTextes = {
       src: "/images/native/bg-comportement-substance.webp",
     },
     liberezPotentiel: {
-      bgSrc: "/images/vague-violette.webp",
+      bgSrc: "/images/wave ok.webp",
       imgSrc: "/images/contact S.webp",
       title: "Libérez le potentiel de votre projet contactez-nous",
       text: "Expérimentez notre savoir faire",

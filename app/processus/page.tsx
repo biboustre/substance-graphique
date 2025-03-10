@@ -1,6 +1,6 @@
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
-import dataTextes from "../data/datas";
+import datas from "../data/datas";
 import NosEchanges from "../components/molecules/sectionProcessus/NosEchanges";
 import ScrollingText from "../features/ScrollingText";
 import SectionCitation from "../components/molecules/sectionsNative/SectionCitation";
@@ -11,20 +11,20 @@ function processus() {
   return (
     <>
       <BannerMain
-        title={dataTextes.processus.banner.title}
-        bgSrc={dataTextes.processus.banner.bgSrc}
+        title={datas.processus.banner.title}
+        bgSrc={datas.processus.banner.bgSrc}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
       />
       <NosEchanges />
       <ScrollingText text="Votre texte défilant ici" className="bg-black" />
       <SectionCitation
-        text={dataTextes.processus.citation.text}
-        // src={dataTextes.processus.citation.src}
+        text={datas.processus.citation.text}
+        // src={datas.processus.citation.src}
         className="md:text-4xl lg:w-[75%] lg:text-5xl py-20 max-w-[900px]"
-        style={{ backgroundImage: `url(${dataTextes.processus.citation.src})` }}
+        style={{ backgroundImage: `url(${datas.processus.citation.src})` }}
       />
-      <LiberezPotentielProjet />
+      <LiberezPotentielProjet bgSrc={datas.processus.liberezPotentiel.bgSrc} />
       <EchantillonsPortfolio />
     </>
   );

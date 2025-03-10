@@ -6,15 +6,24 @@ import data from "@/app/data/datas";
 import TitleMain from "../../atoms/TitleMain";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+import Link from "next/link";
 
-function LiberezPotentielProjet() {
+interface LiberezPotentielProjetProps {
+  bgSrc: string;
+}
+
+function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className="relative h-auto bg-black parallaxe2" style={{ backgroundImage: "url('/images/main-contact QR.webp')" }}>
+    <section
+      ref={sectionRef}
+      className="relative h-auto bg-black parallaxe2"
+      style={{ backgroundImage: `url('${bgSrc}')` }}
+    >
       {/* <Image
         src={data.qrCode.liberezPotentielProjet.bgSrc}
         alt="LiberezPotentielProjet"
@@ -25,7 +34,6 @@ function LiberezPotentielProjet() {
         quality={80}
         className="absolute object-cover w-full h-full"
       /> */}
-
       <motion.section
         ref={sectionRef}
         initial={{ y: 100 }}
@@ -34,15 +42,19 @@ function LiberezPotentielProjet() {
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
         className="flex flex-col items-center justify-center pt-24 pb-20"
       >
-        <Image
-          src={data.qrCode.liberezPotentielProjet.imgSrc}
-          alt="LiberezPotentielProjet"
-          width={700}
-          height={600}
-          loading="lazy"
-          quality={80}
-          className=""
-        />
+        <Link href="/contact">
+          <figure>
+            <Image
+              src={data.qrCode.liberezPotentielProjet.imgSrc}
+              alt="LiberezPotentielProjet"
+              width={700}
+              height={600}
+              loading="lazy"
+              quality={80}
+              className="hover:scale-105 transform transition-transform cursor-pointer"
+            />
+          </figure>
+        </Link>
         <TitleMain
           title={data.qrCode.liberezPotentielProjet.title}
           className="text-white max-w-[1000px]"

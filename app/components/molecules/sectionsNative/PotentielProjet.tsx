@@ -34,7 +34,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
             animate={controls}
             style={{ willChange: "transform" }}
             transition={{ type: "spring", stiffness: 50, damping: 20 }}
-            className="absolute inset-0 "
+            className="absolute inset-0"
           >
             <Image
               src={bgSrc}
@@ -42,7 +42,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
               fill
               quality={100}
               loading="lazy"
-              className=" object-cover"
+              className="object-cover"
             />
           </motion.div>
         )}

@@ -10,7 +10,7 @@ const SubmitButton: React.FC<SubmitButtonProps> = ({ text, className }) => (
     {/* Je dois utiliser le composant btnRounded !!!!  */}
     <button
       type="submit"
-      className={`rounded-full p-5 text-[13px] font-medium uppercase  tracking-widest bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 ${className}`}
+      className={`rounded-full px-14 py-2 text-[28px] font-medium uppercase text-white font-bigNoodle tracking-widest bg-gradient-to-t from-purple-700 via-purple-500 to-purple-700 ${className}`}
     >
       {text}
     </button>

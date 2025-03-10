@@ -58,20 +58,44 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
 
   useEffect(() => {
     if (inView) {
-      controls.start({ y: 0, opacity: 1 });
+      controls.start({ y: 1000, opacity: 1 });
     }
   }, [inView, controls]);
 
   const parallaxStyle = {
-    backgroundPositionY: `${scrollY * -0.3}px`,
+    // backgroundPositionY: `${scrollY * -0.1}px`,
     backgroundAttachment: "fixed",
-    backgroundRepeat: "no-repeat",
+    // backgroundRepeat: "no-repeat",
+    // backgroundSize: " 185% 170%",
+    backgroundSize: "cover",
+
+    // backgroundPosition: "bottom left",
+
   };
 
   return (
+    <section
+      ref={sectionRef}
+      className="relative h-auto pt-5 md:py-10 lg:pt-20 2xl:pb-60 "
+      style={{
+        backgroundImage: `url(${bgSrc})`,
+        ...parallaxStyle,
+      }}
+    >
+      <section className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
+        <TextSection
+          title={title}
+          subtitle={subtitle}
+          text={text}
+          href={href}
+        />
+        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
+      </section>
+    </section>
+
     // <section
     //   ref={sectionRef}
-    //   className="relative h-auto pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60 bg-size-custom"
+    //   className="relative h-auto pt-5 md:py-10 lg:pt-20  2xl:pb-60 bg-size-custom"
     //   style={{
     //     backgroundImage: `url(${bgSrc})`,
     //     ...parallaxStyle,
@@ -94,25 +118,6 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
     //     {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
     //   </motion.section>
     // </section>
-
-    <section
-      ref={sectionRef}
-      className="relative h-auto pt-5 md:py-10 lg:pt-20 parallaxNative 2xl:pb-60 bg-size-custom"
-      style={{
-        backgroundImage: `url(${bgSrc})`,
-        ...parallaxStyle,
-      }}
-    >
-      <section className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
-        <TextSection
-          title={title}
-          subtitle={subtitle}
-          text={text}
-          href={href}
-        />
-        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
-      </section>
-    </section>
   );
 };
 

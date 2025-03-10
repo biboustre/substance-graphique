@@ -36,7 +36,7 @@ function QrCode() {
       <QuestionQrCode />
       <Marketing />
       <ScrollingText text="text ici deroulant" className="bg-black" />
-      <LiberezPotentielProjet />
+      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc} />
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />
@@ -49,7 +49,7 @@ function QrCode() {
       <SecuriteScanQr />
       <SolutionQrCodes />
       <Tableau />
-      <LiberezPotentielProjet />
+      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc} />
     </>
   );
 }
