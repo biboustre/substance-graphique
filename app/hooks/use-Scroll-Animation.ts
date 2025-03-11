@@ -30,7 +30,7 @@ const useScrollAnimation = (ref: RefObject<HTMLDivElement | null>, controls: Ani
           controls.start({ y: 0, opacity: 1, transition: { type: "spring", stiffness: 50, damping: 20 } }); // Réinitialiser la position à 0 lorsqu'elle est visible
         } else {
           window.removeEventListener("scroll", handleScroll);
-          controls.start({ y: 200, opacity: 0, transition: { type: "spring", stiffness: 50, damping: 20,  } }); // Initialiser la position en bas lorsqu'elle n'est pas visible
+          controls.start({ y: 200, opacity: 0, transition: { type: "spring", stiffness: 50, damping: 20 } }); // Initialiser la position en bas lorsqu'elle n'est pas visible
         }
       },
       { threshold: 0.5 } // Déclenche l'animation lorsque 50% de la section est visible
@@ -56,39 +56,3 @@ const useScrollAnimation = (ref: RefObject<HTMLDivElement | null>, controls: Ani
 };
 
 export default useScrollAnimation;
-
-// import { useEffect } from "react";
-// import { AnimationControls } from "framer-motion";
-
-// const useScrollAnimation = (
-//   ref: React.RefObject<HTMLDivElement>,
-//   controls: AnimationControls
-// ) => {
-//   useEffect(() => {
-//     const handleIntersection: IntersectionObserverCallback = (entries) => {
-//       entries.forEach((entry) => {
-//         if (entry.isIntersecting) {
-//           controls.start({ y: 0, opacity: 1 });
-//         } else {
-//           controls.start({ y: 250, opacity: 0 });
-//         }
-//       });
-//     };
-
-//     const observer = new IntersectionObserver(handleIntersection, {
-//       threshold: 0.5,
-//     });
-//     const currentRef = ref.current;
-//     if (currentRef) {
-//       observer.observe(currentRef);
-//     }
-
-//     return () => {
-//       if (currentRef) {
-//         observer.unobserve(currentRef);
-//       }
-//     };
-//   }, [ref, controls]);
-// };
-
-// export default useScrollAnimation;

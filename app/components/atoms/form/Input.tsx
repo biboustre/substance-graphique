@@ -18,6 +18,7 @@ const Input: React.FC<InputProps> = ({
   onChange,
 }) => (
   <section className="flex items-center">
+    <span className="text-red-500">*</span>
     <input
       type={type}
       name={name}
@@ -28,8 +29,6 @@ const Input: React.FC<InputProps> = ({
       className={`h-12 w-full border-b border-b-slate-50  border-gray-400  p-2 text-white focus:outline-none focus:ring-2 focus:ring-gray-400 ${className}`}
       required
     />
-    <span className="text-red-500">*</span>
-
   </section>
 );
 

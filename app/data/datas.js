@@ -10,6 +10,25 @@ const dataTextes = {
     { number: "08", href: "/contact", text: "Contact" },
     { number: "09", href: "/mentions-legales", text: "Mentions légales" },
   ],
+  footer: {
+    réseaux: [
+      {
+        href: "https://www.facebook.com/substancegraphique",
+        icon: "facebook",
+        alt: "Facebook",
+      },
+      {
+        href: "https://www.instagram.com/substancegraphique/",
+        icon: "instagram",
+        alt: "Instagram",
+      },
+      {
+        href: "https://www.",
+        icon: "behance",
+        alt: "behance",
+      },
+    ],
+  },
   home: {
     banner: {
       title: "le laboratoire qui détient votre identité visuelle",

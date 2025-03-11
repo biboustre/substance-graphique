@@ -10,7 +10,7 @@ function ClientFooter() {
 
   return (
     <>
-      <Footer className={isAptitudesPage ? "hidden" : ""} />
+      <Footer className={isAptitudesPage ? "hidden" : ""} classNameTexts={isAptitudesPage ? "flex-row" : ""} />
     </>
   );
 }

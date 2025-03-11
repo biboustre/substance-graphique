@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-
+import datas from "../../data/datas";
+import SocialIcon from "../../components/molecules/SocialIcon";
 interface FooterProps {
   className?: string;
   classNameContent?: string;
+  classNameTexts?: string;
 }
 
-export default function Footer({ className, classNameContent }: FooterProps) {
+export default function Footer({ className, classNameContent, classNameTexts }: FooterProps) {
   return (
     <footer className={`${className} relative bg-black`}>
       <Image
@@ -16,15 +18,24 @@ export default function Footer({ className, classNameContent }: FooterProps) {
         width={100}
         height={100}
         className="size-full"
+        quality={100}
+        loading="lazy"
       />
       <section
-        className={`absolute inset-0 w-full h-full flex flex-col justify-center gap-5 items-center text-white ${classNameContent}`}
+        className={`absolute inset-0 w-full h-full flex flex-col justify-center gap-10 items-center text-white  ${classNameContent}`}
       >
-        <h2 className="2xl:text-2xl">Copyright 2024 Subtance Graphique </h2>
-        <Link href="" className="2xl:text-2xl">
-          Mention Légales
-        </Link>
-        <section className="2xl:text-2xl">QFQFQERGERG</section>
+        <section className={`flex flex-col gap-10 items-center justify-center ${classNameTexts} `}>
+          <h2 className="2xl:text-2xl">Copyright 2024 Subtance Graphique </h2>
+          <Link href="" className="2xl:text-2xl">
+            Mention Légales
+          </Link>
+        </section>
+
+        <section className="flex gap-10 2xl:text-2xl">
+          {datas.footer.réseaux.map((réseau, index) => (
+            <SocialIcon key={index} icon={réseau.icon} href={réseau.href} />
+          ))}
+        </section>
       </section>
     </footer>
   );
