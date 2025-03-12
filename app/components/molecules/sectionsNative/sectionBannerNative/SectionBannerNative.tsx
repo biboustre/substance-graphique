@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
-import { motion, useAnimation } from "framer-motion";
+import { useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import TextSection from "./NativeSectionText";
+import TextSectionNative from "./TextSectionsNative";
 import ImageSection from "./ImageSection";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 
@@ -83,7 +83,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       }}
     >
       <section className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
-        <TextSection
+        <TextSectionNative
           title={title}
           subtitle={subtitle}
           text={text}

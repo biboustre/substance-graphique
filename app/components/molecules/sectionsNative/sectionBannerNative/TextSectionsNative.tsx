@@ -2,6 +2,7 @@ import React from "react";
 import Btn from "../../../atoms/buttons/Btn";
 import SubtitleMain from "@/app/components/atoms/SubtitleMain";
 import TitleMain from "@/app/components/atoms/TitleMain";
+import TextWithLineBreaks from "@/app/features/TextWithLineBreak";
 
 interface NativeSectionTextProps {
   title: string;
@@ -10,7 +11,7 @@ interface NativeSectionTextProps {
   href?: string;
 }
 
-const NativeSectionText: React.FC<NativeSectionTextProps> = ({
+const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
   title,
   subtitle,
   text,
@@ -21,7 +22,7 @@ const NativeSectionText: React.FC<NativeSectionTextProps> = ({
       <TitleMain title={title} className="text-start 2xl:text-[90px]" />
       <hr className="w-full border-t-2 border-white" />
       <SubtitleMain subtitle={subtitle} className="2xl:text-[30px]"/>
-      <p className="mt-4 text-[14px] font-semibold lg:text-[18px] xl:pt-10 2xl:text-[22px]">{text}</p>
+      <TextWithLineBreaks className="mt-4 text-[14px] font-semibold lg:text-[18px] 2xl:text-[22px]" text={text} /> 
       {href && (
         <section className="mt-auto md:mt-0 flex justify-center md:justify-start">
           <Btn
@@ -36,4 +37,4 @@ const NativeSectionText: React.FC<NativeSectionTextProps> = ({
   );
 };
 
-export default NativeSectionText;
+export default TextSectionsNative;

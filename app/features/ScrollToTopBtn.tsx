@@ -1,31 +1,25 @@
-'use client';
+"use client";
 
-import React, { useEffect } from 'react';
+import Image from "next/image";
 
 const ScrollToTopButton: React.FC = () => {
-  useEffect(() => {
-    const handleScrollToTop = () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-
-    const button = document.getElementById('scrollToTopButton');
-    if (button) {
-      button.addEventListener('click', handleScrollToTop);
-    }
-
-    return () => {
-      if (button) {
-        button.removeEventListener('click', handleScrollToTop);
-      }
-    };
-  }, []);
+  const handleScrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   return (
     <button
       id="scrollToTopButton"
-      className="fixed bottom-4 z-20 right-4 font-bold text-xl bg-black text-white hover:border-2  px-4 py-6 rounded-full transition-transform duration-300 ease-in-out transform hover:scale-110 hover:bg-black/80"
+      onClick={handleScrollToTop}
+      className="fixed bottom-4 z-20 right-8 transition-transform duration-300 ease-in-out transform hover:scale-110"
     >
-      Retour <br /> en haut
+      <Image
+        src="/images/to the top.png"
+        alt="Retour en haut"
+        width={64}
+        height={64}
+        className="mr-2"
+      />
     </button>
   );
 };

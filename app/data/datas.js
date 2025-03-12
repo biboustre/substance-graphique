@@ -13,17 +13,17 @@ const dataTextes = {
   footer: {
     réseaux: [
       {
-        href: "https://www.facebook.com/substancegraphique",
+        href: "https://www.facebook.com/substancegraphique/",
         icon: "facebook",
         alt: "Facebook",
       },
       {
-        href: "https://www.instagram.com/substancegraphique/",
+        href: "https://www.instagram.com/substance_graphique/",
         icon: "instagram",
         alt: "Instagram",
       },
       {
-        href: "https://www.",
+        href: "https://www.behance.net/substancegraphique",
         icon: "behance",
         alt: "behance",
       },
@@ -44,7 +44,7 @@ const dataTextes = {
         title: "identité",
         subtitle:
           "Bienvenue dans le laboratoire créatif de Substance Graphique ",
-        text: "Où chaque projet est méticuleusement élaboré sous la direction de Kevin Bordignon, un artiste émérite du design graphique avec plus de 25 ans d'expérience dans le dessin.Que vous cherchiez à créer un logo saisissant, ou une refonte complète de votre image de marque, notre équipe de spécialistes est là pour transformer vos idées en réalité, sous la direction magistrale de notre dessinateur et graphiste renommée. Plongez dans notre univers créatif et découvrez comment Substance Graphique peut donner vie à votre vision graphique.",
+        text: "Où chaque projet est méticuleusement élaboré sous la direction de Kevin Bordignon, un artiste émérite du design graphique avec plus de 25 ans d'expérience dans le dessin. \nQue vous cherchiez à créer un logo saisissant, ou une refonte complète de votre image de marque, notre équipe de spécialistes est là pour transformer vos idées en réalité, sous la direction magistrale de notre dessinateur et graphiste renommée. \nPlongez dans notre univers créatif et découvrez comment Substance Graphique peut donner vie à votre vision graphique.",
       },
       {
         id: 2,
@@ -54,7 +54,7 @@ const dataTextes = {
         title: "aptitudes",
         subtitle:
           "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
-        text: "De la création d'identités visuelles percutantes à la conception de supports imprimés et numériques sophistiqués, en passant par la création de sites web et la mise en page élégante, l'expertise Substance graphique garantit une communication visuelle remarquable. Confiez-nous vos projets et découvrez comment nous transformeront vos visions en réalité graphique.",
+        text: "De la création d'identités visuelles percutantes à la conception de supports imprimés et numériques sophistiqués, en passant par la création de sites web et la mise en page élégante, l'expertise Substance graphique garantit une communication visuelle remarquable. \nConfiez-nous vos projets et découvrez comment nous transformeront vos visions en réalité graphique.",
         href: "/aptitudes",
       },
       {
@@ -65,7 +65,7 @@ const dataTextes = {
         title: "échantillons",
         subtitle:
           "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
-        text: "Explorez notre portfolio. Fort d'une spécialisation en communication globale, couvrant le web et le print , nous intervenons de manière ponctuelle ou sur le long terme dans la réalisation de projets graphiques diversifiés. Notre expérience nous permet de répondre efficacement aux besoins des entreprises, des start-ups et des agences de communication, avec pour objectif de proposer des solutions concrètes tout en respectant les délais et le budget impartis.",
+        text: "Explorez notre portfolio. Fort d'une spécialisation en communication globale, couvrant le web et le print , nous intervenons de manière ponctuelle ou sur le long terme dans la réalisation de projets graphiques diversifiés. \nNotre expérience nous permet de répondre efficacement aux besoins des entreprises, des start-ups et des agences de communication, avec pour objectif de proposer des solutions concrètes tout en respectant les délais et le budget impartis.",
         href: "/echantillions",
       },
       {
@@ -85,7 +85,7 @@ const dataTextes = {
         bgSrcMobile: "/images/native/impression mobile.webp",
         imgSrc: "/images/native/eclaboussure-impression.webp",
         title: "impression",
-        subtitle: "mprimez de qualité à des tarifs ultras compétitifs",
+        subtitle: "Imprimez de qualité à des tarifs ultras compétitifs",
         text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ? Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
         href: "/impression",
       },

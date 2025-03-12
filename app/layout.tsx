@@ -21,7 +21,7 @@ export default function RootLayout({
       <body className="behavior- bg-purple-900">
         <CursorCircle />
         <Header />
-        <main className={`overflow-hidden `}>{children}</main>
+        <main className={`overflow-hidden`}>{children}</main>
         <ClientFooter />
         <ScrollToTopButton />
       </body>
