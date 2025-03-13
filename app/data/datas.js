@@ -1064,7 +1064,7 @@ const dataTextes = {
   },
   mentionsLegales: {
     bgSrc: "/images/formation/baniere-formation.webp",
-    alt: "image de fond mentions légales",
+    alt: "image de fond mentions légales montagne",
     title: "Mentions Légales",
     categories: [
       {
