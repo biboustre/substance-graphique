@@ -32,7 +32,7 @@ const CursorCircle: React.FC = () => {
       window.removeEventListener("mouseover", handleMouseOver);
       window.removeEventListener("mouseout", handleMouseOut);
     };
-  }, [position, isHoveringLink]);
+  }, []);
 
   return (
     <div
