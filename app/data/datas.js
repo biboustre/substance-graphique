@@ -1050,7 +1050,7 @@ const dataTextes = {
   },
   formation: {
     banner: {
-      bgSrc: "/images/wave ok.webp",
+      bgSrc: "/images/formation/baniere-formation.webp",
       title: "Formations",
     },
     comingSoon: {
