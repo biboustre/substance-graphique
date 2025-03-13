@@ -73,7 +73,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
               alt={alt}
               fill
               quality={80}
-              className={`z-0  w-full h-[100vh]  object-right object-cover ${classNameBgSrc}`}
+              className={`z-0  w-full h-[100vh] lg:object-right object-cover ${classNameBgSrc}`}
               priority
             />
           </figure>
