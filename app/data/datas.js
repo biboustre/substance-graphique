@@ -1063,7 +1063,7 @@ const dataTextes = {
     },
   },
   mentionsLegales: {
-    bgSrc: "/images/formation/baniere-formation.webp",
+    bgSrc: "/images/illustration paralax3.webp",
     alt: "image de fond mentions légales montagne",
     title: "Mentions Légales",
     categories: [
