@@ -26,16 +26,12 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
 }) => {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
-  const [scrollY, setScrollY] = useState(0);
   const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
-  const { ref, inView } = useInView({ triggerOnce: true });
+  const { inView } = useInView({ triggerOnce: true });
 
   useScrollAnimation(sectionRef, controls);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrollY(window.scrollY);
-    };
 
     const handleResize = () => {
       if (window.innerWidth <= 768) {
@@ -45,13 +41,11 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       }
     };
 
-    window.addEventListener("scroll", handleScroll);
     window.addEventListener("resize", handleResize);
 
     handleResize();
 
     return () => {
-      window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleResize);
     };
   }, [bgSrcDesktop, bgSrcMobile]);

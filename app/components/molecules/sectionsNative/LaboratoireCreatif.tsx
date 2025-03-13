@@ -1,6 +1,6 @@
 import Carousel from "@/app/features/Carrousel";
 import React from "react";
-import dataTextes from "@/app/data/dataTextes";
+import datas from "@/app/data/datas";
 
 function LaboratoireCreatif() {
   const customSettings = {
@@ -14,7 +14,7 @@ function LaboratoireCreatif() {
     infinite: true, // Défilement infini
   };
 
-  const texts = dataTextes.home.laboratoireSubstanceGraphique.texts.map(
+  const texts = datas.home.laboratoireSubstanceGraphique.texts.map(
     (item) => item.text
   );
   return (
