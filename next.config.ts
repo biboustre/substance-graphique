@@ -14,6 +14,9 @@ const nextConfig: NextConfig = {
     optimizeCss: true, 
     // nextScriptWorkers: true, 
   },
+  images: {
+    domains: ['substance-graphique-mylxdpuoy-maamars-projects-30b1c161.vercel.app'],
+  },
 };
 
 export default nextConfig;
