@@ -671,6 +671,8 @@ const dataTextes = {
     qrCodesOptimiserFiable: {
       title: "QR Codes hautement optimisés et fiables",
       text: "Pourquoi nos QR Codes se démarquent-ils ?",
+      src: "/images/QR/QR-personaliser.webp",
+      alt: "image avec les services",
     },
     personnalisationComplete: {
       title: "Personnalisation complète",
@@ -1048,7 +1050,7 @@ const dataTextes = {
   },
   formation: {
     banner: {
-      bgSrc: "/images/formation/baniere formation.webp",
+      bgSrc: "/images/formation/baniere-formation.webp",
       title: "Formations",
     },
     comingSoon: {
@@ -1056,7 +1058,7 @@ const dataTextes = {
       alt: "image coming soon",
       srcSubstance: "/images/logo SGste.webp",
       elementsEparpillés: {
-        src: "/images/formation/forma elements.webp",
+        src: "/images/formation/forma-elements.webp",
       },
     },
   },
