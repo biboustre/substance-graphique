@@ -1063,7 +1063,7 @@ const dataTextes = {
     },
   },
   mentionsLegales: {
-    bgSrc: "/images/native/mentions-legales.webp",
+    bgSrc: "/images/formation/baniere-formation.webp",
     alt: "image de fond mentions légales",
     title: "Mentions Légales",
     categories: [
