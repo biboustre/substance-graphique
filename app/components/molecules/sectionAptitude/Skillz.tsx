@@ -87,7 +87,7 @@ const Skillz = () => {
       />
       <section
         ref={scrollContainerRef}
-        className="h-screen pt-40 flex  overflow-y-hidden gap-20 items-center hide-scrollbar"
+        className="h-screen pt-40 flex  overflow-y-hidden  items-center hide-scrollbar w-auto"
       >
         <section className="text-white uppercase pl-5 lg:pl-32 ">
           <h1 className="text-5xl md:text- lg:text-[130px] font-bold leading-none tracking-wider">
@@ -116,7 +116,7 @@ const Skillz = () => {
             />
           ))}
         </section>
-        <section ref={sectionRef} className="flex flex-col w-auto">
+        <section ref={sectionRef} className="flex flex-col mr-60">
           {datas.aptitudes.textEndSkills.map((text, index) => (
             <motion.p
               key={index}
@@ -129,7 +129,14 @@ const Skillz = () => {
             </motion.p>
           ))}
         </section>
-        <Footer className="-rotate-90 w-[500px] h-[500px]" classNameContent="size-full fixed" />
+        {/* <section className="flex">
+          <p className="text-white w-48">ksdhfo sdihf osdifhij s</p>
+          <p className="text-white w-48">ksdhfo sdihf osdifhij s</p>
+          <p className="text-white w-48">ksdhfo sdihf osdifhij s</p>
+          <p className="text-white w-48">ksdhfo sdihf osdifhij s</p>
+          <p className="text-white w-48">ksdhfo sdihf osdifhij s</p>
+        </section> */}
+        <Footer className="-rotate-90 fixed mr-32" classNameTexts="w-[400px]" />
       </section>
     </section>
   );

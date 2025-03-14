@@ -39,6 +39,4 @@ export default function Footer({ className, classNameContent, classNameTexts }: 
       </section>
     </footer>
   );
-}
-
-// soccuper du footer dans aptitude. je viens de creeer la classnamcontent en props pour m'en occuper dans le fichier aptitude
+};

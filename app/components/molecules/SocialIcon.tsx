@@ -1,6 +1,7 @@
 import React from "react";
 import { FaFacebookF, FaInstagram, FaBehance } from "react-icons/fa";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 interface SocialIconProps {
   icon: string;
@@ -8,6 +9,9 @@ interface SocialIconProps {
 }
 
 const SocialIcon: React.FC<SocialIconProps> = ({ icon, href }) => {
+  const pathname = usePathname();
+  const isAptitudesPage = pathname === "/aptitudes";
+
   const renderIcon = () => {
     switch (icon) {
       case "facebook":
@@ -22,7 +26,12 @@ const SocialIcon: React.FC<SocialIconProps> = ({ icon, href }) => {
   };
 
   return (
-    <Link href={href} target="_blank" rel="noopener noreferrer">
+    <Link
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={isAptitudesPage ? "rotate-90" : ""}
+    >
       <figure className="cursor-pointer text-white hover:text-gray-400 transition duration-300">
         {renderIcon()}
       </figure>
