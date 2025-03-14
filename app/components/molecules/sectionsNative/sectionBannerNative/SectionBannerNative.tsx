@@ -70,7 +70,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   return (
     <section
       ref={sectionRef}
-      className="relative h-auto pt-5 md:py-10 lg:pt-20 2xl:pb-60 "
+      className="relative h-auto pt-5 md:py-10 lg:pt-20 "
       style={{
         backgroundImage: `url(${bgSrc})`,
         ...parallaxStyle,
