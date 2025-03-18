@@ -24,7 +24,7 @@ function QrCodesFormeUnique() {
                 height={200}
                 loading="lazy"
                 quality={80}
-                className="md:w-[120px] md:h-[120px] lg:w-[160px] lg:h-[160px]"
+                className="md:w-[120px] md:h-[120px] lg:w-[160px] lg:h-[160px] hover:scale-125 duration-300 ease-in-out"
               />
             ))}
           </figure>

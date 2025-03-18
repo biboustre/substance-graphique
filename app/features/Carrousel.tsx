@@ -68,7 +68,7 @@ const Carousel: React.FC<CarouselProps> = ({
                       alt={image.alt}
                       width={300}
                       height={300}
-                      className="object-cover"
+                      className="object-cover hover:scale-150 duration-300 ease-in-out"
                     />
                   </Link>
                 ) : (
@@ -78,7 +78,7 @@ const Carousel: React.FC<CarouselProps> = ({
                       alt={image.alt}
                       width={300}
                       height={300}
-                      className="object-cover"
+                      className="object-cover hover:scale-150 duration-300 ease-in-out"
                     />
                   </figure>
                 )

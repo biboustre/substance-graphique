@@ -38,6 +38,7 @@ function SolutionQrCodes() {
                 height={img.size.height}
                 quality={80}
                 loading="lazy"
+                className="hover:scale-125 duration-300 ease-in-out"
               />
             </figure>
           ))}

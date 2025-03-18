@@ -51,7 +51,7 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
               height={600}
               loading="lazy"
               quality={80}
-              className="hover:scale-105 transform transition-transform cursor-pointer"
+              className="hover:scale-125 duration-300 ease-in-out cursor-pointer"
             />
           </figure>
         </Link>

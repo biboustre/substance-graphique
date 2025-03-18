@@ -23,7 +23,7 @@ function ImageVersQrCodes() {
               height={200}
               loading="lazy"
               quality={80}
-              className="md:w-[400px] md:h-[400px]"
+              className="md:w-[400px] md:h-[400px] hover:scale-125 duration-300 ease-in-out"
             />
           </figure>
           <figure className="grid gap-10 md:grid-cols-2">
@@ -36,6 +36,7 @@ function ImageVersQrCodes() {
                 height={200}
                 loading="lazy"
                 quality={80}
+                className="hover:scale-125 duration-300 ease-in-out cursor-pointer"
               />
             ))}
           </figure>

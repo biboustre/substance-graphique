@@ -35,12 +35,14 @@ function ButtonCircle() {
     }
   };
   return (
-    
-       <button
+    <motion.button
       ref={scrollButtonRef}
-      className={`absolute z-20 left-16 -bottom-16 bg-transparent
-        cursor-pointer transition-transform duration-1000 ease-in-out opacity-100
-         ${isButtonHidden ? "transform -translate-x-[290px]" : ""}`}
+      initial={{ opacity: 1, x: 0 }}
+      animate={isButtonHidden ? { opacity: 0, x: -200 } : { opacity: 1, x: 0 }}
+      transition={{ duration: 1, ease: "easeInOut" }}
+      className={`absolute z-20 left-16 -bottom-16 bg-transparent cursor-pointer 
+         ${isButtonHidden ? "transform -translate-x-[290px] opacity-0" : "opacity-100"}
+         `}
       onClick={handleScrollButtonClick}
     >
       <motion.figure
@@ -54,21 +56,21 @@ function ButtonCircle() {
           height={192}
         />
       </motion.figure>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          className="w-12 h-12 text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth="2"
-            d="M19 14l-7 7m0 0l-7-7m7 7V3"
-          />
-        </svg>
-    </button>   
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        className="w-12 h-12 text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth="2"
+          d="M19 14l-7 7m0 0l-7-7m7 7V3"
+        />
+      </svg>
+    </motion.button>
   );
 }
 

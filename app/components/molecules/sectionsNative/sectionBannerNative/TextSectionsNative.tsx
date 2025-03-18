@@ -18,11 +18,11 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
   href,
 }) => {
   return (
-    <section className=" w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10  xl:justify-start  xl:pl-20">
-      <TitleMain title={title} className="text-start 2xl:text-[90px]" />
+    <section className=" w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-1 md:px-0  xl:justify-start  xl:pl-20">
+      <TitleMain title={title} className="text-center md:text-start 2xl:text-[90px]" />
       <hr className="w-full border-t-2 border-white" />
-      <SubtitleMain subtitle={subtitle} className="2xl:text-[30px]"/>
-      <TextWithLineBreaks className="mt-4 text-[14px] font-semibold lg:text-[18px] 2xl:text-[22px]" text={text} /> 
+      <SubtitleMain subtitle={subtitle} className="text-center md:text-start 2xl:text-[30px]"/>
+      <TextWithLineBreaks className="text-center md:text-start mt-4 text-[14px] font-semibold lg:text-[18px] 2xl:text-[22px]" text={text} /> 
       {href && (
         <section className="mt-auto md:mt-0 flex justify-center md:justify-start">
           <Btn

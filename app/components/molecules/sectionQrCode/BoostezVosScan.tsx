@@ -8,9 +8,10 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function BoostezVosScan() {
   const text = useState<boolean>(false);
   return (
-
     <SlideUpReveal
-      style={{ backgroundImage: "url('/images/QR/background boostez qr.webp')" }}
+      style={{
+        backgroundImage: "url('/images/QR/background boostez qr.webp')",
+      }}
       alt="image de fond vague rouge"
       className="pb-28 pt-16 text-center flex flex-col gap-10 text-white parallaxe2"
     >
@@ -27,7 +28,9 @@ function BoostezVosScan() {
               height={150}
               loading="lazy"
               quality={80}
-              className="md:w-[150px] md:h-[150px] xl:w-[200px] xl:h-[200px]"
+              className={`md:w-[150px] md:h-[150px] xl:w-[200px] xl:h-[200px] ${
+                index === 2 ? "hover:scale-150  duration-300 ease-in-out" : ""
+              }`}
             />
             {text ? (
               <p className="uppercase font-bigNoodle text-3xl lg:text-2xl tracking-wider xl:w-[180px]">

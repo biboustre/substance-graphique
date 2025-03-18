@@ -16,7 +16,7 @@ function CorpsInterieurQr() {
       </h1>
       <section className="flex flex-col items-center gap-5 justify-center md:flex-row ">
         {datas.qrCode.personnalisezQrCodes.images.map((image, index) => (
-          <figure key={index} className="relative">
+          <figure key={index} className="relative hover:scale-125 duration-300 ease-in-out">
             <Image
               src={image.src}
               alt={image.alt}

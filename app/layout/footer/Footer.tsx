@@ -11,7 +11,7 @@ interface FooterProps {
 
 export default function Footer({ className, classNameContent, classNameTexts }: FooterProps) {
   return (
-    <footer className={`${className} relative bg-black`}>
+    <footer className={`${className} h-[450px] relative  bg-gradient-to-b from-black `}>
       <Image
         src="/images/background-footer.webp"
         alt="Logo"
