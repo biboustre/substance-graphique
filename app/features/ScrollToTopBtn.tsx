@@ -14,7 +14,7 @@ const ScrollToTopButton: React.FC = () => {
       className="fixed bottom-4 z-20 right-8 transition-transform duration-300 ease-in-out transform hover:scale-110"
     >
       <Image
-        src="/images/to-the-top.png"
+        src="/images/to-the-top.webp"
         alt="Retour en haut"
         width={64}
         height={64}
