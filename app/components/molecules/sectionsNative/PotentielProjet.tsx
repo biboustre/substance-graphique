@@ -1,8 +1,8 @@
 import Image from "next/image";
 import React, { useRef } from "react";
-import { motion, useAnimation } from "framer-motion";
+import { motion, useAnimation, useInView } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
-import ImageSection from "./sectionBannerNative/ImageSection";
+// import ImageSection from "./sectionBannerNative/ImageSection";
 import Link from "next/link";
 
 interface PotentielProjetProps {
@@ -14,17 +14,33 @@ interface PotentielProjetProps {
 function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
+  const imgRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(sectionRef, { once: false });
+  const isImgInView = useInView(imgRef, { once: false });
+
   const bgSrc = "/images/illustration paralax 2.webp";
   const bgSrc2 = "/images/illustration paralax3.webp";
   const imgSrc = "/images/illustration paralax 1.5.webp";
 
+  React.useEffect(() => {
+    if (isInView) {
+      controls.start("animate");
+    }
+  }, [isInView, controls]);
+
   useScrollAnimation(sectionRef, controls);
+
+  const variants = {
+    initial: { opacity: 0, y: 500 },
+    animate: { opacity: 1, y: 0 },
+  };
+
   return (
     <section
       ref={sectionRef}
       className="relative h-screen w-full xl:h-[100vh] overflow-hidden"
     >
-      <motion.div
+      <motion.figure
         style={{ willChange: "transform" }}
         className="absolute inset-0 w-full h-full"
       >
@@ -56,7 +72,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
             className="-z-10 object-left object-cover"
           />
         )}
-      </motion.div>
+      </motion.figure>
       <motion.section
         initial={{ y: 100 }}
         animate={controls}
@@ -73,15 +89,16 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
           </Link>
         )}
       </motion.section>
-      <motion.div
-        initial={{ y: 900 }}
-        animate={controls}
-        transition={{ type: "spring", stiffness: 50, damping: 20, delay: 1 }}
-        style={{ willChange: "transform" }}
+      <motion.figure
+        ref={imgRef}
+        initial="initial"
+        animate={isImgInView ? "animate" : "initial"}
+        variants={variants}
         className="absolute -bottom-5 w-full flex justify-center"
+        transition={{ type: "spring", stiffness: 50, damping: 20, delay: 1.0 }} // Délai pour la dernière image
       >
-        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
-      </motion.div>
+        <Image src={imgSrc} alt="Image" width={1000} height={1000} />
+      </motion.figure>
     </section>
   );
 }
