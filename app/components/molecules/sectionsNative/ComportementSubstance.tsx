@@ -5,7 +5,7 @@ import { motion, useAnimation } from "framer-motion";
 import Image from "next/image";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "@/app/components/atoms/buttons/Btn";
-import TitleMain from "@/app/components/atoms/TitleMain";
+import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 import { useInView } from "react-intersection-observer";
 
@@ -15,7 +15,6 @@ const ComportementSubstance: React.FC = () => {
   const texts = ["analyse", "think", "create", "result", "finish"];
   const [isMobile, setIsMobile] = useState(false);
   const { ref, inView } = useInView({ triggerOnce: true });
-
 
   useScrollAnimation(sectionRef, controls);
 
@@ -32,14 +31,20 @@ const ComportementSubstance: React.FC = () => {
       window.removeEventListener("resize", handleResize);
     };
   }, []);
-   useEffect(() => {
-      if (inView) {
-        controls.start({ y: 0, opacity: 1 });
-      }
-    }, [inView, controls]);
+  useEffect(() => {
+    if (inView) {
+      controls.start({ y: 0, opacity: 1 });
+    }
+  }, [inView, controls]);
 
   return (
-    <section className="relative h-auto overflow-hidden parallaxe2" ref={sectionRef} style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")'}}>
+    <section
+      className="relative h-auto overflow-hidden parallaxe2"
+      ref={sectionRef}
+      style={{
+        backgroundImage: 'url("/images/native/bg-comportement-substance.webp")',
+      }}
+    >
       {/* <figure className="size-full">
         <Image
           src="/images/native/bg-comportement-substance.webp"
@@ -50,9 +55,7 @@ const ComportementSubstance: React.FC = () => {
           className="object-cover"
         />
       </figure> */}
-      <SlideUpReveal
-        classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32"
-      >
+      <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32">
         <section className="text-white flex flex-col gap-4">
           <TitleMain title="comportement de la substance" />
           <h2 className="text-center text-xl font-bold">

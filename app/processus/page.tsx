@@ -14,7 +14,6 @@ function processus() {
         title={datas.processus.banner.title}
         bgSrc={datas.processus.banner.bgSrc}
         classNameDescription="md:items-start md:pl-20"
-        classNameTitle="md:text-9xl"
       />
       <NosEchanges />
       <ScrollingText text="Votre texte défilant ici" className="bg-black" />

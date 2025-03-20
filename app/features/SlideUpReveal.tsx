@@ -3,7 +3,7 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import { motion, useAnimation } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
-import TitleMain from "../components/atoms/TitleMain";
+import TitleMain from "../components/atoms/titles/TitleMain";
 
 interface SlideUpRevealProps {
   className?: string;
@@ -32,7 +32,11 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <section ref={sectionRef} className={`relative h-auto px-2 -z-90 ${className}`} style={style}>
+    <section
+      ref={sectionRef}
+      className={`relative h-auto px-2 -z-90 ${className}`}
+      style={style}
+    >
       <figure>
         {src && (
           <Image

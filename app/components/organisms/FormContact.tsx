@@ -7,7 +7,7 @@ import SubmitButton from "@/app/components/atoms/buttons/SubmitButton";
 import { useSubmitContactForm } from "@/app/hooks/use_Submit_Contact_Form";
 import { submitContactFormData } from "@/app/types/form/submitContactFormData";
 import Image from "next/image";
-import TitleMain from "../atoms/TitleMain";
+import TitleMain from "../atoms/titles/TitleMain";
 import datas from "@/app/data/datas";
 
 export default function ContactForm() {
@@ -25,7 +25,9 @@ export default function ContactForm() {
   );
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
   ) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });
@@ -35,13 +37,15 @@ export default function ContactForm() {
     e.preventDefault();
     handleSubmit(formData);
   };
- 
 
   return (
     <section className="flex flex-col md:flex-row md:h-auto pt-20 bg-black lg:px-10">
       <section className={` text-white flex flex-col mx-auto lg:w-2/5`}>
         <p>{datas.contact.contactInfos.substance}</p>
-        <TitleMain title={datas.contact.contactInfos.title} className="text-start" />
+        <TitleMain
+          title={datas.contact.contactInfos.title}
+          className="text-start"
+        />
         <section>
           {datas.contact.contactInfos.infos.map((info, index) => (
             <p key={index}>{info}</p>
@@ -102,7 +106,7 @@ export default function ContactForm() {
               className="bg-black border-b border-b-slate-50 text-white p-2"
               required
             >
-               <option value="" disabled>
+              <option value="" disabled>
                 -- Sélectionnez une option --
               </option>
               {datas.contact.contactForm.options.map((option, index) => (

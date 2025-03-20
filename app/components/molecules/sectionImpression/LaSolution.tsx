@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import SubtitleMain from "../../atoms/SubtitleMain";
-import TitleMain from "../../atoms/TitleMain";
+import TitleMain from "../../atoms/titles/TitleMain";
 import data from "@/app/data/datas";
 import Accordéon from "@/app/features/Accordéon";
 import { motion, useAnimation } from "framer-motion";

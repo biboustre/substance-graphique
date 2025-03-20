@@ -34,21 +34,30 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
         </svg>
       </Btn>
 
-      <ul className="text-white text-6xl uppercase flex flex-col gap-4">
+      <ul className="text-white text-6xl uppercase flex flex-col gap-4 animNav">
         <AnimatePresence>
           {isOpen &&
             datas.linksHearder.map((link) => (
               <motion.li
                 key={link.number}
-                className="relative flex items-center justify-center font-bigNoodle hover:text-fuchsia-500"
+                className="relative flex items-center justify-center font-bigNoodle "
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -50 }}
-                transition={{ duration: 0.5, delay: parseInt(link.number) * 0.1 }}
+                transition={{
+                  duration: 0.5,
+                  delay: parseInt(link.number) * 0.1,
+                }}
               >
-                <Link href={link.href} onClick={closeMenu} className="flex items-center">
-                  <span className="text-2xl transform -translate-y-1/2">{link.number}</span>
-                  <span className="ml-6">{link.text}</span>
+                <Link
+                  href={link.href}
+                  onClick={closeMenu}
+                  className="flex items-center"
+                >
+                  <span className="text-2xl transform -translate-y-1/2">
+                    {link.number}
+                  </span>
+                  <span className="ml-6 text-center">{link.text}</span>
                 </Link>
               </motion.li>
             ))}

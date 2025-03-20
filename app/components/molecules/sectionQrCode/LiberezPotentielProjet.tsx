@@ -3,7 +3,7 @@
 import Image from "next/image";
 import React, { useRef } from "react";
 import data from "@/app/data/datas";
-import TitleMain from "../../atoms/TitleMain";
+import TitleMain from "../../atoms/titles/TitleMain";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Link from "next/link";

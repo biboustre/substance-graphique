@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import { /*motion*/ useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 // import Image from "next/image";
-import TitleMain from "@/app/components/atoms/TitleMain";
+import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 interface SectionCitationProps {
@@ -36,8 +36,14 @@ function SectionCitation({
   useScrollAnimation(sectionRef, controls);
 
   return (
-    <SlideUpReveal className={`${classNameMain} parallaxe2`} src={src} style={style}>
-      <section className={`${classNameSection} h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}>
+    <SlideUpReveal
+      className={`${classNameMain} parallaxe2`}
+      src={src}
+      style={style}
+    >
+      <section
+        className={`${classNameSection} h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
+      >
         <hr
           className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
         />

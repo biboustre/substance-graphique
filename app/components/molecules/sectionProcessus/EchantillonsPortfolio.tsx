@@ -1,12 +1,18 @@
 import data from "@/app/data/datas";
 // import Image from "next/image";
 import React from "react";
-import TitleMain from "../../atoms/TitleMain";
+import TitleMain from "../../atoms/titles/TitleMain";
 import Btn from "../../atoms/buttons/Btn";
 
 function EchantillonsPortfolio() {
   return (
-    <section className="h-auto relative parallaxe2" style={{ backgroundImage: "url('/images/native/background echantillons portfolio.webp')" }}>
+    <section
+      className="h-auto relative parallaxe2"
+      style={{
+        backgroundImage:
+          "url('/images/native/background echantillons portfolio.webp')",
+      }}
+    >
       {/* <Image
         src={data.processus.echantillonPortfolio.bgSrc}
         alt="Liberez votre potentiel"
@@ -27,7 +33,10 @@ function EchantillonsPortfolio() {
         <p className="text-xl md:text-3xl 2xl:text-4xl font-semibold text-center">
           {data.processus.echantillonPortfolio.text}
         </p>
-        <Btn href="/echantillions" className="text-white border px-4 py-2 rounded-full text-4xl">
+        <Btn
+          href="/echantillions"
+          className="text-white border px-4 py-2 rounded-full text-4xl"
+        >
           Analyser
         </Btn>
       </section>

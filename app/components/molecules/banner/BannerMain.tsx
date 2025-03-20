@@ -6,6 +6,7 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
 import ButtonCircle from "@/app/features/ButtonCircle";
+import TitleBannerMain from "../../atoms/titles/TitleBannerMain";
 
 interface BannerMainProps {
   bgSrc?: string;
@@ -32,6 +33,8 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameBgSrc = "",
   setBannerRef,
 }) => {
+  
+
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -62,7 +65,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
             loop
             muted
             playsInline
-            className="absolute inset-0 w-full h-full object-cover z-0"
+            className="size-full sm:object-cover"
           >
             <source src={videoSrc} type="video/mp4" />
           </video>
@@ -73,7 +76,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
               alt={alt}
               fill
               quality={80}
-              className={`z-0  w-full h-[100vh] lg:object-right object-cover ${classNameBgSrc}`}
+              className={`z-0  w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
               priority
             />
           </figure>
@@ -87,13 +90,9 @@ const BannerMain: React.FC<BannerMainProps> = ({
           style={{ willChange: "transform" }}
           className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-white text-center`}
         >
-          <h1
-            className={`text-4xl md:text-7xl uppercase font-bigNoodle tracking-wider max-w-[700px] ${classNameTitle}`}
-          >
-            {title}
-          </h1>
+          <TitleBannerMain title={title} className={classNameTitle} />
           {text && (
-            <p className="text-xl md:text-5xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
+            <p className="text-5xl lg:text-7xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
               {text}
             </p>
           )}

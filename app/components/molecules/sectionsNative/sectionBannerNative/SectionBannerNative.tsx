@@ -62,7 +62,6 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
     // backgroundRepeat: "no-repeat",
     // backgroundSize: " 185% 170%",
     backgroundSize: "cover",
-
     // backgroundPosition: "bottom left",
 
   };
@@ -76,7 +75,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
         ...parallaxStyle,
       }}
     >
-      <section className="flex flex-col-reverse justify-center items-center max-w-[1900px] mx-auto md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
+      <section className="flex flex-col justify-center items-center max-w-[1900px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
         <TextSectionNative
           title={title}
           subtitle={subtitle}

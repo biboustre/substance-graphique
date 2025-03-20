@@ -1,13 +1,12 @@
-'use client';
+"use client";
 
 import React from "react";
 import Carrousel from "@/app/features/Carrousel";
 import data from "@/app/data/datas";
-import TitleMain from "../../atoms/TitleMain";
+import TitleMain from "../../atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 const ReferencesSection: React.FC = () => {
-
   const customSettings = {
     dots: false,
     slidesToShow: 7,
@@ -43,8 +42,14 @@ const ReferencesSection: React.FC = () => {
 
   return (
     <SlideUpReveal className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10 relative z-hear">
-      <TitleMain title={data.home.references.title} className="2xl:py-10 text-white" />
-      <Carrousel images={data.home.references.images} settings={customSettings} />
+      <TitleMain
+        title={data.home.references.title}
+        className="2xl:py-10 text-white"
+      />
+      <Carrousel
+        images={data.home.references.images}
+        settings={customSettings}
+      />
     </SlideUpReveal>
   );
 };

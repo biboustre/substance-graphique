@@ -1,4 +1,4 @@
-import TitleMain from "@/app/components/atoms/TitleMain";
+import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import Image from "next/image";
 import React from "react";
 import { motion } from "framer-motion";
@@ -54,8 +54,8 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       }}
     >
       <Link href={href} className="size-full inline-block ">
-      <figure className="">
-        <Image
+        <figure className="">
+          <Image
             src={src}
             alt={alt}
             fill
@@ -63,8 +63,8 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
             loading="lazy"
             className="rounded-xl object-cover duration-500 group-hover:scale-150"
           />
-      </figure>
-          
+        </figure>
+
         <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
           <TitleMain className="text-2xl font-bold text-white" title={title} />
           <p className="text-lg text-white">{text}</p>

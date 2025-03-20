@@ -30,7 +30,6 @@ function QrCode() {
         title={datas.qrCode.banner.title}
         bgSrc={datas.qrCode.banner.bgSrc}
         classNameDescription="md:items-start md:pl-20"
-        classNameTitle="md:text-9xl"
       />
       <ConnectiviteInstantanee />
       <QuestionQrCode />
