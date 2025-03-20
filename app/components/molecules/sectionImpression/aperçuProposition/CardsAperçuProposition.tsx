@@ -41,7 +41,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
 
   return (
     <motion.figure
-      className={`relative group inline-block cursor-pointer overflow-hidden rounded-xl ${getFigureClass(
+      className={`relative group inline-block cursor-pointer overflow-hidden rounded-xl hover:rounded-none ${getFigureClass(
         index
       )}`}
       initial={{ opacity: 0, y: 0 }}
@@ -61,11 +61,11 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
             fill
             quality={80}
             loading="lazy"
-            className="rounded-xl object-cover duration-500 group-hover:scale-150"
+            className="rounded-xl object-cover duration-500 group-hover:scale-150 hover:rounded-none"
           />
         </figure>
 
-        <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl">
+        <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl hover:rounded-none">
           <TitleMain className="text-2xl font-bold text-white" title={title} />
           <p className="text-lg text-white">{text}</p>
         </figcaption>
