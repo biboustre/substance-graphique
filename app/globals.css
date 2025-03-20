@@ -176,3 +176,21 @@
   filter: invert(1);
 }
 
+
+/* ANIMATION DE LA NAVIGATION MENU */
+.animNav ul li {
+  transition: opacity 0.3s ease;
+} 
+
+ .animNav ul li:hover {
+  opacity: 1 !important;
+} 
+
+ .animNav ul li:not(:hover) {
+  opacity: 0.5;
+}
+
+/*  */
+.link-grey {
+  color: grey;
+}

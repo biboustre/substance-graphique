@@ -40,7 +40,7 @@ const Header: React.FC = () => {
   return (
     <header className="fixed z-20 w-full px-1 pt-10 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
-        <Link href="/">
+        <Link href="/" onClick={closeMenu}>
           <figure className="flex items-center gap-2">
             <Image
               src="/images/logo/logo.webp"

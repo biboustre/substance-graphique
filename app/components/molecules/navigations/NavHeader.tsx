@@ -2,12 +2,16 @@ import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
 import datas from "@/app/data/datas";
+import { useState } from "react";
+
 interface NavHeaderProps {
   isOpen: boolean;
   closeMenu: () => void;
 }
 
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
+  const [hoveredLink, setHoveredLink] = useState<string | null>(null);
+
   return (
     <nav
       className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-90 navHeader ${
@@ -34,13 +38,15 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
         </svg>
       </Btn>
 
-      <ul className="text-white text-6xl uppercase flex flex-col gap-4 animNav">
+      <ul className="text-white text-6xl uppercase flex flex-col gap-4">
         <AnimatePresence>
           {isOpen &&
             datas.linksHearder.map((link) => (
               <motion.li
                 key={link.number}
-                className="relative flex items-center justify-center font-bigNoodle "
+                className={`relative flex items-center justify-center font-bigNoodle ${
+                  hoveredLink && hoveredLink !== link.number ? "text-zinc-600/50  duration-300" : ""
+                }`}
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -50 }}
@@ -48,6 +54,8 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                   duration: 0.5,
                   delay: parseInt(link.number) * 0.1,
                 }}
+                onMouseEnter={() => setHoveredLink(link.number)}
+                onMouseLeave={() => setHoveredLink(null)}
               >
                 <Link
                   href={link.href}
