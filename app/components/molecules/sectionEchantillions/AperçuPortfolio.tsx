@@ -7,7 +7,7 @@ import TitleMain from "../../atoms/titles/TitleMain";
 
 function AperçuPortfolio() {
   return (
-    <section className="bg-black/70 py-10">
+    <section className="bg-black/70 py-20">
       <TitleMain
         title={data.echantillions.title}
         className="bg-gradient-to-r from-pink-500 to-yellow-500 bg-clip-text text-transparent"
