@@ -1,33 +1,19 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { } from "react";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import TitleMain from "../../atoms/titles/TitleMain";
 import data from "@/app/data/datas";
 import Accordéon from "@/app/features/Accordéon";
-import { motion, useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import Btn from "../../atoms/buttons/Btn";
+import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function TheSolution() {
-  const controls = useAnimation();
-  const sectionRef = useRef<HTMLDivElement>(null);
-
-  useScrollAnimation(sectionRef, controls);
 
   return (
-    <section
-      ref={sectionRef}
-      className="relative h-auto bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-28 "
-    >
-      <motion.section
-        style={{ willChange: "transform" }}
-        initial={{ y: 100 }}
-        animate={controls}
-        transition={{ type: "spring", stiffness: 50, damping: 20 }}
-        className="flex flex-col items-center justify-center w-full"
-      >
+    <SlideUpReveal className="relative h-auto bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-28 ">
+      <section className="flex flex-col items-center justify-center w-full">
         <Image
           src="/images/imprimerie/fond-sushi.webp"
           alt="Background Image"
@@ -67,8 +53,8 @@ function TheSolution() {
         >
           DEVIS GRATUIT
         </Btn>
-      </motion.section>
-    </section>
+      </section>
+    </SlideUpReveal>
   );
 }
 

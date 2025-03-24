@@ -23,12 +23,12 @@ function MentionLégale() {
   }) => {
     return (
       <section className="flex flex-col gap-10">
-        <h2 className="md:text-2xl">{cat}</h2>
-        <h1 className="md:text-5xl font-bold">{title}</h1>
-        {text && <p className="text-xl">{text}</p>}
+        <h2 className="text-2xl">{cat}</h2>
+        <h1 className="text-3xl md:text-5xl font-bold">{title}</h1>
+        {text && <p className="sm:text-lg md:text-xl">{text}</p>}
         <section>
           {siret && name && email && (
-            <p className="text-xl">
+            <p className="md:text-xl">
               {name} <br />
               {email} <br />
               {siret}

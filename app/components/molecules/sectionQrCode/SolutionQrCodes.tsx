@@ -1,19 +1,23 @@
+
 "use client";
 
 import Image from "next/image";
-import React from "react";
+import React, {  } from "react";
 import datas from "../../../data/datas";
-import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function SolutionQrCodes() {
+
+
+
+
   return (
-    <SlideUpReveal
+    <section
       style={{ backgroundImage: "url('/images/QR/back offres.webp')" }}
-      // src={datas.qrCode.solutionCompleteQrCode.bgSrc}
-      alt={datas.qrCode.solutionCompleteQrCode.alt}
-      className="py-20 text-white parallaxe2"
+      className="py-20 text-white parallaxe2 h-auto relative"
     >
-      <section className="flex flex-col items-center justify-center gap-2">
+      <section
+        className="flex flex-col items-center justify-center gap-2"
+      >
         <hr className="w-1/2 h-1" />
         <h1 className="text-3xl font-bold text-center pt-10 md:text-4xl">
           {datas.qrCode.solutionCompleteQrCode.title}
@@ -24,7 +28,9 @@ function SolutionQrCodes() {
         <hr className="w-1/2 h-1" />
       </section>
 
-      <section className="pt-24 flex flex-col items-center justify-center">
+      <section
+        className="pt-24 flex flex-col items-center justify-center"
+      >
         <h2 className="text-[70px] font-bigNoodle font-semibold">
           {datas.qrCode.solutionCompleteQrCode.subtitle}
         </h2>
@@ -44,7 +50,7 @@ function SolutionQrCodes() {
           ))}
         </section>
       </section>
-    </SlideUpReveal>
+    </section>
   );
 }
 

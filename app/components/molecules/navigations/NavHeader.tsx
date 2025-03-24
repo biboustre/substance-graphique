@@ -65,7 +65,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                   <span className="text-2xl transform -translate-y-1/2">
                     {link.number}
                   </span>
-                  <span className="ml-6 text-center">{link.text}</span>
+                  <span className="ml-6 text-center text-4xl sm:text-5xl 2xl:text-7xl">{link.text}</span>
                 </Link>
               </motion.li>
             ))}

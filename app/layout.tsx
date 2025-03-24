@@ -4,6 +4,7 @@ import Header from "./layout/header/Header";
 import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
+import ClientLoading from "./components/molecules/ClientLoading";
 
 export const metadata: Metadata = {
   title: "Substance graphique",
@@ -19,6 +20,7 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body className="behavior- bg-black/90">
+        <ClientLoading />
         <CursorCircle />
         <Header />
         <main className={`overflow-hidden`}>{children}</main>

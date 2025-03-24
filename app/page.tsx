@@ -11,7 +11,6 @@ import PotentielProjet from "./components/molecules/sectionsNative/PotentielProj
 import ScrollingText from "./features/ScrollingText";
 
 const Home: React.FC = () => {
-
   return (
     <>
       <BannerMain
@@ -31,8 +30,15 @@ const Home: React.FC = () => {
           href={banner.href}
         />
       ))}
-      <ScrollingText text="le laboratoire substance graphique -" className="bg-black" />
-      <ScrollingText text="le laboratoire substance graphique" className="bg-black" direction="right"/>
+      <ScrollingText
+        text="le laboratoire substance graphique -"
+        className="bg-black"
+      />
+      <ScrollingText
+        text="le laboratoire substance graphique"
+        className="bg-black"
+        direction="right"
+      />
       <SectionCitation
         text={datas.home.citation.text}
         classNameMain="bg-black"
@@ -41,7 +47,7 @@ const Home: React.FC = () => {
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />
       <ReferencesSection />
-      <PotentielProjet text="&quot;libérez le potentiel de votre projet&quot;" />
+      <PotentielProjet text='"libérez le potentiel de votre projet"' />
     </>
   );
 };

@@ -1,7 +1,75 @@
-import React from "react";
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+// import React from "react";
+// import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+// import { motion, useAnimation } from "framer-motion";
+// import { useRef } from "react";
+// import Image from "next/image";
+// import TitleMain from "../components/atoms/titles/TitleMain";
+
+// interface SlideUpRevealProps {
+//   className?: string;
+//   children: React.ReactNode;
+//   src?: string;
+//   classNameMain?: string;
+//   alt?: string;
+//   classNameImg?: string;
+//   title?: string;
+//   style?: object;
+// }
+
+// const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
+//   children,
+//   classNameImg,
+//   className,
+//   src,
+//   classNameMain,
+//   alt = "",
+//   title,
+//   style,
+// }) => {
+//   const controls = useAnimation();
+//   const sectionRef = useRef<HTMLDivElement>(null);
+
+//   useScrollAnimation(sectionRef, controls);
+
+//   return (
+//     <section
+//       ref={sectionRef}
+//       className={`relative h-auto px-2 -z-90 ${className}`}
+//       style={style}
+//     >
+//       <figure>
+//         {src && (
+//           <Image
+//             src={src}
+//             alt={alt}
+//             fill
+//             quality={80}
+//             loading="lazy"
+//             className={`object-cover ${classNameImg}`}
+//           />
+//         )}
+//       </figure>
+
+//       {title && <TitleMain title={title} />}
+//       <motion.section
+//         initial={{ y: 100 }}
+//         animate={controls}
+//         style={{ willChange: "transform" }}
+//         transition={{ type: "spring", stiffness: 50, damping: 20 }}
+//         className={`${classNameMain}`}
+//       >
+//         {children}
+//       </motion.section>
+//     </section>
+//   );
+// };
+
+// export default SlideUpReveal;
+"use client";
+
+import React, { useEffect } from "react";
 import { motion, useAnimation } from "framer-motion";
-import { useRef } from "react";
+import { useInView } from "react-intersection-observer";
 import Image from "next/image";
 import TitleMain from "../components/atoms/titles/TitleMain";
 
@@ -27,13 +95,20 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   style,
 }) => {
   const controls = useAnimation();
-  const sectionRef = useRef<HTMLDivElement>(null);
+  const [ref, inView] = useInView({
+    threshold: 0.4,
+    triggerOnce: true,
+  });
 
-  useScrollAnimation(sectionRef, controls);
+  useEffect(() => {
+    if (inView) {
+      controls.start({ y: 0, opacity: 1 });
+    }
+  }, [inView, controls]);
 
   return (
     <section
-      ref={sectionRef}
+      ref={ref}
       className={`relative h-auto px-2 -z-90 ${className}`}
       style={style}
     >
@@ -52,7 +127,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
 
       {title && <TitleMain title={title} />}
       <motion.section
-        initial={{ y: 100 }}
+        initial={{ y: 300, opacity: 0 }}
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
