@@ -33,9 +33,9 @@ const HamburgerBtn: React.FC<HamburgerButtonProps> = ({
         </svg>
       ) : (
         <section className="">
-          <div className="mb-1 h-1 w-6 bg-slate-100"></div>
-          <div className="mb-1 h-1 w-6 bg-slate-100"></div>
-          <div className="h-1 w-4 bg-slate-100"></div>
+          <div className="mb-1 h-[2px] w-6 bg-slate-100"></div>
+          <div className="mb-1 h-[2px] w-6 bg-slate-100"></div>
+          <div className="h-[2px] w-4 bg-slate-100"></div>
         </section>
       )}
     </button>

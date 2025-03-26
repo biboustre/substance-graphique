@@ -56,18 +56,18 @@ const Carousel: React.FC<CarouselProps> = ({
       <Slider {...mergedSettings}>
         {images &&
           images.map((image, index) => (
-            <section key={index} className="px-2">
+            <section key={index} className="px-2 py-10">
               {image.src ? (
                 image.href ? (
                   <Link
                     href={image.href}
-                    className=" h-[400px] w-full flex justify-center items-center"
+                    className=" h-auto w-full flex justify-center items-center"
                   >
                     <Image
                       src={image.src}
                       alt={image.alt}
-                      width={300}
-                      height={300}
+                      width={150}
+                      height={150}
                       className="object-cover hover:scale-150 duration-300 ease-in-out"
                     />
                   </Link>
@@ -91,7 +91,7 @@ const Carousel: React.FC<CarouselProps> = ({
                 key={index}
                 className={` w-full text-center xl:py-10 ${className}`}
               >
-                <p className="text-white text-2xl lg:text-3xl  px-10 w-full text-center ">
+                <p className="text-white text-2xl lg:text-2xl  px-10 w-full text-center ">
                   {text}
                 </p>
               </section>
@@ -117,7 +117,7 @@ const Carousel: React.FC<CarouselProps> = ({
         }
 
         .slick-slider {
-          padding-bottom: 120px;
+          padding-bottom: 50px;
         }
 
         @media (max-width: 600px) {

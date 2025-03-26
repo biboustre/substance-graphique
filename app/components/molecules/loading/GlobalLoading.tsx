@@ -16,10 +16,9 @@ export default function GlobalLoading({
     setIsLoading(true); // Afficher le chargement
 
     const timer = setTimeout(() => {
-      setIsLoading(false); // Masquer le chargement après 1 secondes
-    }, 1200); // Délai de 1 secondes
+      setIsLoading(false); 
+    }, 1200); 
 
-    // Nettoyer le timer
     return () => clearTimeout(timer);
   }, [pathname]); // Déclencher l'effet à chaque changement de route
 

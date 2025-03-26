@@ -573,7 +573,7 @@ const dataTextes = {
       title: "Libérez le potentiel de votre projet contactez-nous",
       text: "Expérimentez notre savoir faire",
       bgSrc: "/images/main-contact QR.webp",
-      imgSrc: "/images/contact S.webp",
+      imgSrc: "/images/contact-S.webp",
     },
     sliderQrCode: [
       {

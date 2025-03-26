@@ -1,7 +1,6 @@
 import React from "react";
 import Btn from "../../../atoms/buttons/Btn";
 import SubtitleMain from "@/app/components/atoms/SubtitleMain";
-import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import TextWithLineBreaks from "@/app/features/TextWithLineBreak";
 
 interface NativeSectionTextProps {
@@ -19,17 +18,16 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
 }) => {
   return (
     <section className=" w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-1 md:px-0  xl:justify-start  xl:pl-20">
-      <TitleMain
-        title={title}
-        className="text-center md:text-start 2xl:text-[90px]"
-      />
+      <h1 className="uppercase font-bigNoodle text-5xl text-center md:text-start md:text-6xl 2xl:text-[90px]">
+        {title}
+      </h1>
       <hr className="w-full border-t-2 border-white" />
       <SubtitleMain
         subtitle={subtitle}
-        className="text-center md:text-start 2xl:text-[30px]"
+        className="text-center md:text-start md:text-xl 2xl:text-[30px]"
       />
       <TextWithLineBreaks
-        className="text-center md:text-start mt-4 text-[14px] font-semibold lg:text-[18px] 2xl:text-[22px]"
+        className="text-center md:text-start mt-4 text-[14px] font-semibold lg:text-[15px] 2xl:text-[22px]"
         text={text}
       />
       {href && (

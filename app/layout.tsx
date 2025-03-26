@@ -4,7 +4,8 @@ import Header from "./layout/header/Header";
 import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
-import GlobalLoading from "./components/molecules/loading/GlobalLoading";
+import { CursorProvider } from "./contexts/CursorContext";
+// import GlobalLoading from "./components/molecules/loading/GlobalLoading";
 
 export const metadata: Metadata = {
   title: "Substance graphique",
@@ -20,13 +21,16 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body className="behavior- bg-black/90 relative">
-        <GlobalLoading>
+        {/* <GlobalLoading> */}
+        <CursorProvider>
           <CursorCircle />
           <Header />
           <main className={`overflow-hidden`}>{children}</main>
           <ClientFooter />
           <ScrollToTopButton />
-        </GlobalLoading>
+        </CursorProvider>
+
+        {/* </GlobalLoading> */}
       </body>
     </html>
   );

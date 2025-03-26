@@ -1,18 +1,21 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import data from "@/app/data/datas";
 import TitleMain from "../../atoms/titles/TitleMain";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Link from "next/link";
+import ScrollingText from "@/app/features/ScrollingText";
 
 interface LiberezPotentielProjetProps {
   bgSrc: string;
 }
 
 function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
+  const [showScrollingText, setShowScrollingText] = useState(false);
+
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -24,16 +27,6 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
       className="relative h-auto bg-black parallaxe2"
       style={{ backgroundImage: `url('${bgSrc}')` }}
     >
-      {/* <Image
-        src={data.qrCode.liberezPotentielProjet.bgSrc}
-        alt="LiberezPotentielProjet"
-        // width={1920}
-        // height={1080}
-        fill
-        loading="lazy"
-        quality={80}
-        className="absolute object-cover w-full h-full"
-      /> */}
       <motion.section
         ref={sectionRef}
         initial={{ y: 100 }}
@@ -43,18 +36,37 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
         className="flex flex-col items-center justify-center pt-24 pb-20"
       >
         <Link href="/contact">
-          <figure>
-            <Image
-              src={data.qrCode.liberezPotentielProjet.imgSrc}
-              alt="LiberezPotentielProjet"
-              width={700}
-              height={600}
-              loading="lazy"
-              quality={80}
-              className="hover:scale-125 duration-300 ease-in-out cursor-pointer"
-            />
-          </figure>
+          <section
+            onMouseEnter={() => setShowScrollingText(true)}
+            onMouseLeave={() => setShowScrollingText(false)}
+            className="relative w-[700px] h-[400px] overflow-hidden hover-image" // Ajout de la classe hover-image
+          >
+            {/* Image */}
+            <figure
+              className={`absolute inset-0 w-full h-full transition-all duration-500 ease-in-out transform ${
+                showScrollingText ? "opacity-0 scale-90" : "opacity-100 scale-100"
+              }`}
+            >
+              <Image
+                src={data.qrCode.liberezPotentielProjet.imgSrc}
+                alt="LiberezPotentielProjet"
+                width={700}
+                height={600}
+                loading="lazy"
+                quality={80}
+                className="w-full h-full object-cover "
+              />
+            </figure>
+            <section
+              className={`absolute inset-0 flex items-center justify-center text-xl transition-all duration-500 ease-in-out transform ${
+                showScrollingText ? "opacity-100 scale-100" : "opacity-0 scale-90"
+              }`}
+            >
+              <ScrollingText text="- le laboratoire substance graphique" />
+            </section>
+          </section>
         </Link>
+
         <TitleMain
           title={data.qrCode.liberezPotentielProjet.title}
           className="text-white max-w-[1000px]"

@@ -7,12 +7,13 @@ function loading() {
       <Image
         src="/images/contact S.webp"
         alt="loading"
-        width={100}
-        height={100}
-        className="animate-ping"
+        width={250}
+        height={250}
+        className="pulsation"
       />
     </figure>
   );
 }
 
 export default loading;
+// créer l'animation lors de l'apparition de cette page loading !!!!!!!!!

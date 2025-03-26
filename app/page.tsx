@@ -31,23 +31,27 @@ const Home: React.FC = () => {
         />
       ))}
       <ScrollingText
-        text="le laboratoire substance graphique -"
+        text="- le laboratoire substance graphique"
         className="bg-black"
       />
       <ScrollingText
-        text="le laboratoire substance graphique"
+        text="- le laboratoire substance graphique"
         className="bg-black"
         direction="right"
       />
       <SectionCitation
         text={datas.home.citation.text}
         classNameMain="bg-black"
-        className="lg:text-5xl md:w-[50vw] sm:text-3xl lg:w-[60vw] max-w-[900px] 2xl:py-10"
+        className=" md:w-[55vw] sm:text-3xl lg:w-[40vw] max-w-[900px] 2xl:text-5xl 2xl:py-10"
       />
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />
       <ReferencesSection />
-      <PotentielProjet text='"libérez le potentiel de votre projet"' />
+      <PotentielProjet
+        text="libérez le potentiel de votre projet"
+        href="contact"
+        textLien="CONTACT"
+      />
     </>
   );
 };

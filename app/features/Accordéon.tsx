@@ -31,20 +31,23 @@ const Accordéon: React.FC<AccordionProps> = ({
   }, [isOpen]);
 
   return (
-    <section className={`relative ${className}`}>
-      <button
-        className="flex justify-between items-center w-full px-4 sm:px-0 pt-4 text-left text-xl font-bold text-white"
+    <section className={`relative pl-2 ${className}`}>
+      <section className="flex justify-between items-center">
+        <h2 className="text-2xl md:text-[27px] 2xl:text-[30px] font-bold w-[80%]">{title}</h2>
+        <button
+        className=" px-4 sm:px-0 pt-4  text-xl font-bold text-white"
         onClick={toggleAccordion}
       >
-        <span className="md:text-[27px] xl:text-[30px]">{title}</span>
         <span className="text-6xl font-normal">{isOpen ? "-" : "+"}</span>
       </button>
-      {text && <p className="pb-8 px-4 text-white sm:px-0 md:text-[18px] w-[90%] xl:text-[20px]">{text}</p>}
+      </section>
+      
+      {text && <p className="pb-8 text-white sm:px-0 md:text-[18px] w-[80%] 2xl:text-[20px]">{text}</p>}
       <div
         ref={contentRef}
         className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"
       >
-        <aside className="px-4 py-5 text-white sm:w-[80%] md:text-[18px] xl:text-[22px] ">
+        <aside className="px-2 py-5 text-white sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
           <p>{content}</p>
         </aside>
       </div>

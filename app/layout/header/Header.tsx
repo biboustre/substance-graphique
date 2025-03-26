@@ -38,15 +38,15 @@ const Header: React.FC = () => {
   }, []);
 
   return (
-    <header className="fixed z-20 w-full px-1 pt-10 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
+    <header className="fixed z-20 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/" onClick={closeMenu}>
-          <figure className="flex items-center gap-2">
+          <figure className="flex items-center gap-3">
             <Image
               src="/images/logo/logo.webp"
               alt="logo"
-              width={60}
-              height={60}
+              width={40}
+              height={40}
               className="relative z-50 size-auto"
               priority
             />
@@ -54,8 +54,8 @@ const Header: React.FC = () => {
               <Image
                 src="/images/logo/img-substance.webp"
                 alt="logo"
-                width={150}
-                height={100}
+                width={140}
+                height={90}
                 className="hidden md:block transition-opacity duration-300 size-auto"
                 priority
               />
@@ -67,18 +67,18 @@ const Header: React.FC = () => {
       <section className="flex items-center gap-5">
         <Btn
           href="/contact"
-          className="btn-gradient text-[25px] uppercase bg-white border-2 h-16 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center"
+          className="btn-gradient text-[17px] uppercase bg-white border-2 h-12 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center border-none scale-90 hover:scale-100 duration-300"
         >
           <Image
             src="/images/logo/logo.webp"
             alt="Button Image"
-            width={40}
-            height={24}
+            width={22}
+            height={22}
             className="invert"
           />
           contact !
         </Btn>
-        <section className="rounded-full p-4 border-2">
+        <section className="rounded-full p-2 border-2">
           <HamburgerBtn
             isOpen={isOpen}
             onMouseEnter={handleMouseEnter}

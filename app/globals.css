@@ -102,13 +102,13 @@
   background: rgb(13, 2, 31);
 }
 /**********CURSEUR CIRCLE*/
-.cursor-circle {
+/* .cursor-circle {
   position: fixed;
   width: 40px;
   height: 40px;
   border: 2px solid white;
   border-radius: 50%;
-  pointer-events: none; /* Empêche le cercle d'interférer avec les clics */
+  pointer-events: none; 
   transform: translate(-50%, -50%);
   z-index: 9999;
   transition: width 0.3s ease, height 0.3s ease, background 0.3s ease;
@@ -120,8 +120,25 @@
   background: url("/images/ssss.webp") no-repeat center center;
   background-size: cover;
   background-color: white;
+} */
+
+.cursor-circle {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 2px solid white;
+  border-radius: 50%;
+  pointer-events: none; /* Empêche le cercle d'interférer avec les clics */
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease, transform 0.3s ease;
 }
 
+.hovering-link {
+  background-color: transparent;
+}
+
+/* **********************************************/
 .bg-size-custom {
   background-size: 150% 230%;
   background-position: center;
@@ -190,4 +207,36 @@
   opacity: 0.5;
 }
 
-/*  */
+/* Animation de pulsation du loader global */
+.pulsation {
+	-webkit-animation: pulsation 0.8s infinite ;
+	        animation: pulsation 0.8s infinite ;
+}
+ @-webkit-keyframes pulsation {
+  0% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+  50% {
+    -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}
+@keyframes pulsation {
+  0% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+  50% {
+    -webkit-transform: scale(1.1);
+            transform: scale(1.1);
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}

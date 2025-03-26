@@ -53,7 +53,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         scale: { duration: 0.4 },
       }}
     >
-      <Link href={href} className="size-full inline-block ">
+      <Link href={href} className="size-full inline-block hover-cards">
         <figure className="">
           <Image
             src={src}
@@ -61,11 +61,11 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
             fill
             quality={80}
             loading="lazy"
-            className="rounded-xl object-cover duration-500 group-hover:scale-150 hover:rounded-none"
+            className="rounded-xl object-cover duration-500 group-hover:scale-110 hover:rounded-none"
           />
         </figure>
 
-        <figcaption className="absolute inset-0 w-full flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 rounded-xl hover:rounded-none">
+        <figcaption className="absolute inset-0 w-[110%] flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20 rounded-xl hover:rounded-none">
           <TitleMain className="text-2xl font-bold text-white" title={title} />
           <p className="text-lg text-white">{text}</p>
         </figcaption>
