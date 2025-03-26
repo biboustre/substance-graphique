@@ -45,7 +45,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
               <motion.li
                 key={link.number}
                 className={`relative flex items-center justify-center font-bigNoodle ${
-                  hoveredLink && hoveredLink !== link.number ? "text-zinc-600/50  duration-300" : ""
+                  hoveredLink && hoveredLink !== link.number ? "text-zinc-600/50  duration-300" : "duration-300 delay-75"
                 }`}
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}

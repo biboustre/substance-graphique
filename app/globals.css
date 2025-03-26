@@ -97,31 +97,11 @@
   filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#24000c",endColorstr="#48005a",GradientType=1);
 }
 
-/********** BG section Image vers QR codes */
+/********** BG section "Image vers QR codes" */
 .bg-img-qr {
   background: rgb(13, 2, 31);
 }
 /**********CURSEUR CIRCLE*/
-/* .cursor-circle {
-  position: fixed;
-  width: 40px;
-  height: 40px;
-  border: 2px solid white;
-  border-radius: 50%;
-  pointer-events: none; 
-  transform: translate(-50%, -50%);
-  z-index: 9999;
-  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease;
-}
-
-.hovering-link {
-  width: 90px;
-  height: 90px;
-  background: url("/images/ssss.webp") no-repeat center center;
-  background-size: cover;
-  background-color: white;
-} */
-
 .cursor-circle {
   position: fixed;
   width: 40px;
@@ -177,10 +157,10 @@
 }
 
 .hide-scrollbar::-webkit-scrollbar {
-  display: none; /* Safari and Chrome */
+  display: none; /* Safari et Chrome */
 }
 
-/* parralaxe 2 sans ralentissement ou effet */
+/* Parralaxe 2 sans ralentissement ou effet */
 .parallaxe2 {
   background-attachment: fixed;
   background-position: center;
@@ -188,13 +168,13 @@
 }
 
 
-/* changement de couleur du logo S*/
+/* Changement de couleur du logo S */
 .invert {
   filter: invert(1);
 }
 
 
-/* ANIMATION DE LA NAVIGATION MENU */
+/* ANIMATION DE LA NAVIGATION DU MENU */
 .animNav ul li {
   transition: opacity 0.3s ease;
 } 
