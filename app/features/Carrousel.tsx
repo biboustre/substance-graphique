@@ -1,9 +1,13 @@
-import React from "react";
-import Slider, { Settings } from "react-slick"; // librairie react pour carousel ainsi que les settings
+import React, { } from "react";
+import Slider, { Settings } from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Image from "next/image";
 import Link from "next/link";
+import TextDuCarrousel from "../components/molecules/carrousel/TextDuCarrousel";
+
+
+
 
 interface ImageData {
   src: string;
@@ -26,7 +30,8 @@ const Carousel: React.FC<CarouselProps> = ({
   className,
   children,
 }) => {
-  // paramtres par default du comportement du carousel
+ 
+
   const defaultSettings = {
     dots: true,
     infinite: true,
@@ -85,21 +90,18 @@ const Carousel: React.FC<CarouselProps> = ({
               ) : null}
             </section>
           ))}
-          {texts &&
-            texts.map((text, index) => (
-              <section
-                key={index}
-                className={` w-full text-center xl:py-10 ${className}`}
-              >
-                <p className="text-white text-2xl lg:text-2xl  px-10 w-full text-center ">
-                  {text}
-                </p>
-              </section>
-            ))}
+        {texts &&
+          texts.map((text, index) => (
+            <TextDuCarrousel
+              key={index}
+              text={text}
+              className={`w-full text-center xl:py-10  ${className}`}
+              classNameText="text-white text-xl 2xl:text-2xl"
+            />
+          ))}
         {children}
       </Slider>
 
-      {/* Pour styliser les classe de la librairie react-slick */}
       <style jsx global>{`
         .slick-center p {
           opacity: 1 !important;
@@ -135,5 +137,6 @@ const Carousel: React.FC<CarouselProps> = ({
     </>
   );
 };
+
 
 export default Carousel;

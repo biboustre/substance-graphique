@@ -23,9 +23,9 @@ function MentionLégale() {
   }) => {
     return (
       <section className="flex flex-col gap-10">
-        <h2 className="text-2xl">{cat}</h2>
-        <h1 className="text-3xl md:text-5xl font-bold">{title}</h1>
-        {text && <p className="sm:text-lg md:text-xl">{text}</p>}
+        <h2 className="text-xl">{cat}</h2>
+        <h1 className="text-xl md:text-3xl font-bold">{title}</h1>
+        {text && <p className="sm:text-base md:text-lg">{text}</p>}
         <section>
           {siret && name && email && (
             <p className="md:text-xl">
@@ -43,7 +43,7 @@ function MentionLégale() {
     <>
     <BannerMain title="Mentions légales" bgSrc={datas.mentionsLegales.bgSrc} alt={datas.mentionsLegales.alt} />
       <section className="bg-black/95 text-white px-4 ">
-        <section className="py-28 flex flex-col gap-20 md:px-[10%]">
+        <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (
             <SectionMention
               key={index}

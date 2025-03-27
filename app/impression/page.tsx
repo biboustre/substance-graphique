@@ -28,8 +28,9 @@ function Impression() {
         title={data.impression.citation.title}
         text={data.impression.citation.textMain}
         // src={data.impression.citation.src}
-        className="lg:text-3xl max-w-[1300px]"
-        classNameMain="xl:py-20 "
+        classNameText="lg:text-xl max-w-[800px]"
+        classNameMain="xl:py-20"
+        classNameTitle="max-w-[1000px] md:text-[41px]"
       >
         <ExperiencesImpression />
       </SectionCitation>

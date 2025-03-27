@@ -122,13 +122,34 @@ const dataTextes = {
       title: "Retour d'expériences",
       textes: [
         {
-          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
+          text: "«Substance Graphique est un partenaire en qui nous avons confiance, à l'écoute réactive et perspicace. Chaque projet est abordé avec un souci constant de perfection, et le résultat dépasse toujours nos attentes. Nous sommes très fiers de collaborer avec Substance Graphique et recommandons vivement leurs services à toute entreprise souhaitant donner vie à des projets visuels d’exception.»   Assaa oud",
         },
         {
-          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
+          text: "«J'ai travaillé à de nombreuses reprises avec Substance Graphique, travail très efficace et organisé ,ils a toujours de bonnes idées, j'ai toujours été très satisfait du résultat je recommande sans hésiter.» Fabien m",
         },
         {
-          text: "Le design graphique de qualité est l'alchimie harmonieuse où la science du détail rencontre l'art de l'innovation, dans le laboratoire créatif de l'imagination.",
+          text: "«J'ai fait appel à Substance Graphique dès l'ouverture de mon entreprise pour une création de logo, carte de visite et fiche de devis. Lors de mon entretien j'ai expliqué mes attentes pour le design du logo et le résultat était supérieur à ce que j'attendais. C’est un réel accompagnement pour peaufiner les détails. Les clients à qui je dépose mes cartes me font toujours des éloges donc je le recommander vivement. ladidi carelages»",
+        },
+        {
+          text: "«Modernes esthétique vous avez su viser juste !C’est un style qui me représente, mon nouveau logo m'a charmé.» yasmine",
+        },
+        {
+          text: "«Nous souhaitons exprimer toute notre gratitude et notre admiration pour le travail remarquable de Substance Graphique, qui accompagne la maison de parfum Jonathan Blanc depuis ses débuts.Du design de nos écrins à la conception des plaques pour flacons, en passant par les illustrations et les finitions sur ces dernières, chaque création reflète parfaitement l’ADN de notre marque : élégance, raffinement et singularité. Leur sens du détail, leur créativité et leur professionnalisme font toute la différence.Merci encore à toute l’équipe pour votre dévouement et votre talent, qui contribuent à sublimer l’identité de Jonathan Blanc.»Jonathan BastideMaison de Parfum Jonathan Blanc",
+        },
+        {
+          text: "«Superbe collaboration.Professionnel à l’écoute, il a su retranscrire nos besoins dans le produit final.J’ai sollicité Substance Graphique pour faire le design de vitro phanie, covering de mon magasin et des panneau et je suis très satisfait. Qualité du graphisme, produits de très bonne qualité, service rapide. Je recommande vivement. 1000 merci.»Formule 2.0",
+        },
+        {
+          text: "«Je recommande fortement la société Substance Graphique  pour son travail dans le graphisme,  il est sérieux, à l'écoute,  prend le temps de comprendre au mieux vos attentes, son travail est à la hauteur, et pourtant j'ai eu à travailler avec beaucoup de graphistes et il n’y a rien dire, il se démarque de ses concurrents par sa qualité professionnelle.»Koulway",
+        },
+        {
+          text: "«Très bonne qualité de travail, nous avons collaborés de nombreuses fois avec Substance Graphique pour notre restaurant. C’est un graphiste  appliqué et  passionné, je le recommande à 1000%» Le Rital",
+        },
+        {
+          text: "“Je tiens à remercier Substance Graphique pour son excellent travail. Il fait preuve d’une grande compétence dans le domaine du graphisme, tout en respectant rigoureusement les délais fixés. Sa réactivité et son professionnalisme sont remarquables, et ce fut un réel plaisir de collaborer avec lui. Je recommande vivement ses services !” Salim Nonnomino",
+        },
+        {
+          text: "«Mon retour sur le travail de Substance Graphique, Je dirais que j'ai cherché auprès de plusieurs entreprises est je n'ai pas trouvé le professionnalisme de Substance Graphique. Aussi je rajouterai qu'il a énormément de goût et de culture graphique et qu'il sait répondre à la demande du client .Personnellement je continue à travailler avec et je le recommande grandement.»Bianchi Desserts",
         },
       ],
     },

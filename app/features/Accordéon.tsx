@@ -7,6 +7,7 @@ interface AccordionProps {
   content: string;
   className?: string;
   text?: string;
+  classNameTitle?: string;
 }
 
 const Accordéon: React.FC<AccordionProps> = ({
@@ -14,6 +15,7 @@ const Accordéon: React.FC<AccordionProps> = ({
   content,
   className,
   text,
+  classNameTitle,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -33,7 +35,7 @@ const Accordéon: React.FC<AccordionProps> = ({
   return (
     <section className={`relative pl-2 ${className}`}>
       <section className="flex justify-between items-center">
-        <h2 className="text-2xl md:text-[27px] 2xl:text-[30px] font-bold w-[80%]">{title}</h2>
+        <h2 className={`text-2xl md:text-[27px] 2xl:text-[30px] font-bold w-[80%] ${classNameTitle}`}>{title}</h2>
         <button
         className=" px-4 sm:px-0 pt-4  text-xl font-bold text-white"
         onClick={toggleAccordion}

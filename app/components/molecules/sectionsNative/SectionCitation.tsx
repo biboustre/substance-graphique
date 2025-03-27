@@ -12,7 +12,8 @@ interface SectionCitationProps {
   text: string | string[];
   src?: string;
   children?: React.ReactNode;
-  className?: string;
+  classNameText?: string;
+  classNameTitle?: string;
   classNameHr?: string;
   classNameMain?: string;
   classNameSection?: string;
@@ -24,7 +25,8 @@ function SectionCitation({
   src = "",
   children,
   title,
-  className,
+  classNameText,
+  classNameTitle,
   classNameHr,
   classNameMain,
   classNameSection,
@@ -50,20 +52,20 @@ function SectionCitation({
         {title && (
           <TitleMain
             title={title}
-            className="text-white text-3xl font-bold tracking-wide md:text-[50px] xl:text-[70px]"
+            className={`text-white tracking-wide md:text-[50px] 2xl:text-[70px]  ${classNameTitle}`}
           />
         )}
         {Array.isArray(text) ? (
           text.map((line, index) => (
             <p
               key={index}
-              className={`text-white text-xl font-semibold   ${className}`}
+              className={`text-white text-xl font-semibold   ${classNameText}`}
             >
               {line}
             </p>
           ))
         ) : (
-          <p className={`text-white text-xl font-semibold   ${className}`}>
+          <p className={`text-white text-xl font-semibold   ${classNameText}`}>
             {text}
           </p>
         )}

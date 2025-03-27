@@ -26,7 +26,7 @@ function TheSolution() {
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}
-            className="text-center font-bigNoodle"
+            className="text-center font-bigNoodle tracking-wider"
           />
           <TitleMain
             title={data.impression.solution.title}
@@ -44,6 +44,7 @@ function TheSolution() {
               title={accordéon.title}
               content={accordéon.content}
               className="w-[90%] md:w-full mx-auto py-4"
+              classNameTitle="text-base text-center sm:text-start sm:text-lg md:text-xl"
             />
           ))}
         </section>
