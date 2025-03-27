@@ -1,9 +1,10 @@
+// import React from "react";
 import React, { useEffect, useRef, useState } from "react";
-import { useAnimation } from "framer-motion";
-import { useInView } from "react-intersection-observer";
+// import { useAnimation } from "framer-motion";
+// import { useInView } from "react-intersection-observer";
+// import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import TextSectionNative from "./TextSectionsNative";
 import ImageSection from "./ImageSection";
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 
 interface SectionBannerNativeProps {
   bgSrcDesktop: string;
@@ -24,12 +25,12 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   text,
   href = "",
 }) => {
-  const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
-  const { inView } = useInView({ triggerOnce: true });
+  // const controls = useAnimation();
+  // const { inView } = useInView({ triggerOnce: true });
 
-  useScrollAnimation(sectionRef, controls);
+  // useScrollAnimation(sectionRef, controls);
 
   useEffect(() => {
 
@@ -50,21 +51,13 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
     };
   }, [bgSrcDesktop, bgSrcMobile]);
 
-  useEffect(() => {
-    if (inView) {
-      controls.start({ y: 1000, opacity: 1 });
-    }
-  }, [inView, controls]);
+  // useEffect(() => {
+  //   if (inView) {
+  //     controls.start({ y: 1000, opacity: 1 });
+  //   }
+  // }, [inView, controls]);
 
-  const parallaxStyle = {
-    // backgroundPositionY: `${scrollY * -0.1}px`,
-    backgroundAttachment: "fixed",
-    // backgroundRepeat: "no-repeat",
-    // backgroundSize: " 185% 170%",
-    backgroundSize: "cover",
-    // backgroundPosition: "bottom left",
-
-  };
+  
 
   return (
     <section

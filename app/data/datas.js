@@ -987,7 +987,7 @@ const dataTextes = {
       {
         title: "identité visuelle branding",
         number: 1,
-        src: "/images/aptitudes/id visuelle.webp",
+        src: "/images/aptitudes/id-visuelle.webp",
         alt: "image identité visuelle",
       },
       {
@@ -1006,25 +1006,25 @@ const dataTextes = {
       {
         title: "packaging",
         number: 4,
-        src: "/images/aptitudes/packaging apt.webp",
+        src: "/images/aptitudes/packaging-apt.webp",
         alt: "image packaging",
       },
       {
         title: "conception de sites web",
         number: 5,
-        src: "/images/aptitudes/sites web.webp",
+        src: "/images/aptitudes/sites-web.webp",
         alt: "image site web",
       },
       {
         title: "web design",
         number: 6,
-        src: "/images/aptitudes/web design.webp",
+        src: "/images/aptitudes/web-design.webp",
         alt: "image web design",
       },
       {
         title: "développement web",
         number: 7,
-        src: "/images/aptitudes/developpement web.webp",
+        src: "/images/aptitudes/developpement-web.webp",
         alt: "image développement web",
       },
       {
@@ -1036,13 +1036,13 @@ const dataTextes = {
       {
         title: "rédaction web",
         number: 9,
-        src: "/images/aptitudes/redac apt.webp",
+        src: "/images/aptitudes/redac-apt.webp",
         alt: "image rédaction web",
       },
       {
         title: "réseaux sociaux",
         number: 10,
-        src: "/images/aptitudes/reseaux sociaux apt.webp",
+        src: "/images/aptitudes/reseaux-sociaux-apt.webp",
         alt: "image réseaux sociaux",
       },
     ],

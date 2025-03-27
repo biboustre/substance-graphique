@@ -1,8 +1,8 @@
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
 import datas from "@/app/data/datas";
-import { useState } from "react";
 
 interface NavHeaderProps {
   isOpen: boolean;
@@ -11,6 +11,13 @@ interface NavHeaderProps {
 
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   const [hoveredLink, setHoveredLink] = useState<string | null>(null);
+  const [animationComplete, setAnimationComplete] = useState(false); // État pour suivre la fin de l'animation
+
+  useEffect(() => {
+    if (isOpen) {
+      setAnimationComplete(false); // Réinitialise l'état lorsque le menu s'ouvre
+    }
+  }, [isOpen]);
 
   return (
     <nav
@@ -45,7 +52,11 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
               <motion.li
                 key={link.number}
                 className={`relative flex items-center justify-center font-bigNoodle ${
-                  hoveredLink && hoveredLink !== link.number ? "text-zinc-600/50  duration-300" : "duration-300 delay-75"
+                  hoveredLink && hoveredLink !== link.number
+                    ? "text-zinc-600/50 duration-200"
+                    : animationComplete
+                    ? "duration-200"
+                    : ""
                 }`}
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -53,6 +64,11 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                 transition={{
                   duration: 0.5,
                   delay: parseInt(link.number) * 0.1,
+                }}
+                onAnimationComplete={() => {
+                  if (link.number === datas.linksHearder[datas.linksHearder.length - 1].number) {
+                    setAnimationComplete(true); // Marque l'animation comme terminée après le dernier lien
+                  }
                 }}
                 onMouseEnter={() => setHoveredLink(link.number)}
                 onMouseLeave={() => setHoveredLink(null)}
@@ -65,7 +81,9 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                   <span className="text-2xl transform -translate-y-1/2">
                     {link.number}
                   </span>
-                  <span className="ml-6 text-center text-4xl sm:text-5xl 2xl:text-7xl">{link.text}</span>
+                  <span className="ml-6 text-center text-4xl sm:text-5xl 2xl:text-7xl">
+                    {link.text}
+                  </span>
                 </Link>
               </motion.li>
             ))}

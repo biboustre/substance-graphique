@@ -1,63 +1,84 @@
+// 'use client';
+
+// import React, { } from "react";
+
+// interface CardsSkillsProps {
+//   bgSrc: string
+//   title: string;
+//   number: number;
+// }
+
+// const CardsSkills: React.FC<CardsSkillsProps> = ({
+//   bgSrc,
+//   title,
+//   number,
+// }) => {
+
+//   const parallaxStyle = {
+//     backgroundAttachment: "fixed",      
+//     backgroundSize: "50% 80%",
+//     backgroundPosition: "bottom",
+//     transition: "backgroundSize 0.5s ease-in-out",
+
+//   };
+
+//   return (
+//     <figure
+//       className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] xl:w-[450px] xl:h-[550px]  overflow-hidden"
+//       style={{
+//         backgroundImage: `url(${bgSrc})`,
+//         ...parallaxStyle,
+//       }}
+//     >
+      
+//       <figcaption className=" p-5 flex justify-between w-full text-white font-bold">
+//         <h1 className="text-2xl">{title}</h1>
+//         <span className="border-2 text-3xl w-14 text-center py-2">
+//           {number}
+//         </span>
+//       </figcaption>
+//     </figure>
+//   );
+// };
+
+// export default CardsSkills;
+
 'use client';
 
-import Image from "next/image";
-import React, { useEffect } from "react";
-import { motion, useAnimation } from "framer-motion";
-import { useInView } from "react-intersection-observer";
+import React from "react";
 
 interface CardsSkillsProps {
-  src: string;
-  alt: string;
+  bgSrc: string;
   title: string;
   number: number;
+  scrollPosition: number; // Nouvelle prop pour la position de défilement horizontal
 }
 
 const CardsSkills: React.FC<CardsSkillsProps> = ({
-  src,
-  alt,
+  bgSrc,
   title,
   number,
+  scrollPosition,
 }) => {
-  const controls = useAnimation();
-  const [ref, inView] = useInView({ triggerOnce: true });
-
-  useEffect(() => {
-    if (inView) {
-      controls.start({ x: 0 });
-    }
-  }, [controls, inView]);
+  const parallaxOffset = scrollPosition * 0.2; // Ajuste la vitesse de défilement (facteur de réduction)
 
   return (
-    <motion.figure
-      ref={ref}
-      className="bg-red-400 h-[250px] w-[250px] md:w-[400px] md:h-[450px] xl:w-[400px] xl:h-[500px] relative overflow-hidden"
-      // style={{ backgroundAttachment: "fixed", backgroundSize: "150%", backgroundPosition: "" }}
-      animate={controls}
-      initial={{ x: -50 }}
-      transition={{ type: "spring", stiffness: 50, damping: 20 }}
+    <figure
+      className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] xl:w-[450px] xl:h-[550px] overflow-hidden"
+      style={{
+        backgroundImage: `url(${bgSrc})`,
+        backgroundPosition: `${parallaxOffset}px center`, // Déplace l'image horizontalement
+        backgroundSize: "200% 200%",
+        transition: "background-position 0.5s ease-out",
+      }}
     >
-      <motion.div
-        className="w-full h-full"
-        style={{ scale: 1.1 }}
-        animate={{ x: inView ? 0 : -50 }}
-        transition={{ type: "spring", stiffness: 50, damping: 20 }}
-      >
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          className="object-cover  -z-10"
-          loading="lazy"
-          quality={80}
-        />
-      </motion.div>
-      <figcaption className="absolute bottom-0 left-0 right-0 p-5 flex justify-between items-center text-white font-bold">
+      <figcaption className="p-5 flex justify-between w-full text-white font-bold">
         <h1 className="text-2xl">{title}</h1>
         <span className="border-2 text-3xl w-14 text-center py-2">
           {number}
         </span>
       </figcaption>
-    </motion.figure>
+    </figure>
   );
 };
 

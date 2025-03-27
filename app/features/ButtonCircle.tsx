@@ -40,7 +40,7 @@ function ButtonCircle() {
       initial={{ opacity: 1, x: 0 }}
       animate={isButtonHidden ? { opacity: 0, x: -200 } : { opacity: 1, x: 0 }}
       transition={{ duration: 1, ease: "easeInOut" }}
-      className={`absolute z-20 left-16 -bottom-16 bg-transparent cursor-pointer 
+      className={`absolute z-10 left-16 -bottom-16 bg-transparent cursor-pointer 
          ${isButtonHidden ? "transform -translate-x-[290px] opacity-0" : "opacity-100"}
          `}
       onClick={handleScrollButtonClick}
