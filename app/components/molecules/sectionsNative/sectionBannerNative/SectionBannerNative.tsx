@@ -57,6 +57,16 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   //   }
   // }, [inView, controls]);
 
+  const parallaxStyle = {
+    // backgroundPositionY: `${scrollY * -0.1}px`,
+    backgroundAttachment: "fixed",
+    // backgroundRepeat: "no-repeat",
+    // backgroundSize: " 185% 170%",
+    backgroundSize: "cover",
+
+    // backgroundPosition: "bottom left",
+
+  };
   
 
   return (

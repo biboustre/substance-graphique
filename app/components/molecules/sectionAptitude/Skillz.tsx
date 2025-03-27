@@ -185,19 +185,6 @@ const Skillz = () => {
       }
     };
 
-    const scrollContainer = scrollContainerRef.current;
-    if (scrollContainer) {
-      scrollContainer.addEventListener("wheel", handleWheel);
-    }
-
-    return () => {
-      if (scrollContainer) {
-        scrollContainer.removeEventListener("wheel", handleWheel);
-      }
-    };
-  }, []);
-
-  useEffect(() => {
     const handleScroll = () => {
       if (scrollContainerRef.current) {
         const scrollLeft = scrollContainerRef.current.scrollLeft;
@@ -205,19 +192,22 @@ const Skillz = () => {
       }
     };
 
-    if (scrollContainerRef.current) {
-      scrollContainerRef.current.addEventListener("scroll", handleScroll);
+    const scrollContainer = scrollContainerRef.current;
+    if (scrollContainer) {
+      scrollContainer.addEventListener("wheel", handleWheel);
+      scrollContainer.addEventListener("scroll", handleScroll);
     }
 
     return () => {
-      if (scrollContainerRef.current) {
-        scrollContainerRef.current.removeEventListener("scroll", handleScroll);
+      if (scrollContainer) {
+        scrollContainer.removeEventListener("wheel", handleWheel);
+        scrollContainer.removeEventListener("scroll", handleScroll);
       }
     };
   }, []);
 
   return (
-    <section className="relative h-screen" >
+    <section className="relative h-screen">
       {/* image de fond */}
       <Image
         src={datas.aptitudes.skillz.bgSrc}
@@ -230,7 +220,8 @@ const Skillz = () => {
       {/* section avec titre et texte */}
       <section
         ref={scrollContainerRef}
-        className="h-screen pt-40 flex overflow-y-hidden items-center hide-scrollbar w-auto gap-40 "
+        className="h-screen pt-40  flex overflow-y-hidden items-center hide-scrollbar w-auto gap-40 "
+        style={{ transition: "0.5s ease-out" }}
       >
         <section className="text-white uppercase pl-5 lg:pl-32">
           <h1 className="text-5xl md:text- lg:text-[130px] font-bold leading-none tracking-wider">
@@ -249,7 +240,7 @@ const Skillz = () => {
           </h3>
         </section>
         {/* section contenant les cartes */}
-        <section className="flex gap-20 md:gap-28" >
+        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52">
           {datas.aptitudes.cardsSkills.map((card, index) => (
             <CardsSkills
               key={index}
@@ -261,19 +252,22 @@ const Skillz = () => {
           ))}
         </section>
         {/* texte de fin animé avant le footer */}
-        <section ref={sectionRef} className="flex flex-col mr-60">
-          {datas.aptitudes.textEndSkills.map((text, index) => (
-            <motion.p
-              key={index}
-              custom={index}
-              initial={{ x: -100, opacity: 0 }}
-              animate={controls}
-              className="text-white md:text-[100px] leading-none uppercase text-center font-extrabold w-[1100px]"
-            >
-              {text}
-            </motion.p>
-          ))}
-        </section>
+          <section
+            ref={sectionRef}
+            className="flex flex-col mr-60"
+          >
+            {datas.aptitudes.textEndSkills.map((text, index) => (
+              <motion.p
+                key={index}
+                custom={index}
+                initial={{ x: -100, opacity: 0 }}
+                animate={controls}
+                className="text-white md:text-[100px] leading-none uppercase text-center font-extrabold w-[120vw]"
+              >
+                {text}
+              </motion.p>
+            ))}
+          </section>
         <Footer className="-rotate-90 fixed mr-32" classNameTexts="w-[400px]" />
       </section>
     </section>
