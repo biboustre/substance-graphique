@@ -10,7 +10,7 @@ function SecuriteScanQr() {
   return (
     <section className="bg-black text-white">
       <SlideUpReveal className="pt-20 sm:px-3">
-        <h1 className="text-3xl font-bold md:text-5xl text-center max-w-[1000px] mx-auto">
+        <h1 className="text-3xl font-bold md:text-4xl text-center max-w-[1000px] mx-auto 2xl:text-5xl">
           {datas.qrCode.securitéScanQr.title}
         </h1>
         <section className="flex flex-col items-center gap-20 pt-20 md:flex-row md:justify-center md:px-10 max-w-[1700px] mx-auto">

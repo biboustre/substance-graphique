@@ -10,9 +10,9 @@ function Marketing() {
         text={data.qrCode.marketing.text}
         // src={data.qrCode.marketing.imgSrc}
         classNameHr="bg-white"
-        className="lg:text-3xl max-w-[1000px] xl:py-10"
+        classNameText="lg:text-2xl max-w-[1000px] xl:py-5 2xl:text-3xl"
         // className="lg:text-2xl max-w-[800px] xl:py-10"
-        classNameMain="xl:py-28 md:px-28 "
+        classNameMain="xl:py- md:px-28 "
         
       />
     </section>

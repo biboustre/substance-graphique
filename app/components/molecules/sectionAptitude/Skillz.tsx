@@ -4,11 +4,10 @@ import React, { useEffect, useRef, useState } from "react";
 import datas from "../../../data/datas";
 import Image from "next/image";
 import CardsSkills from "./CardsSkills";
-import { motion, useAnimation } from "framer-motion";
+import { motion } from "framer-motion";
 import Footer from "@/app/layout/footer/Footer";
 
 const Skillz = () => {
-  const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [scrollPosition, setScrollPosition] = useState(0); // État pour suivre la position de défilement horizontal
@@ -87,23 +86,20 @@ const Skillz = () => {
           ))}
         </section>
         {/* texte de fin animé avant le footer */}
-        <section
-          ref={sectionRef}
-          className="flex flex-col mr-60"
-        >
+        <section ref={sectionRef} className="flex flex-col">
           {datas.aptitudes.textEndSkills.map((text, index) => (
             <motion.p
               key={index}
               initial={{ x: 100, opacity: 0 }} // Commence hors de la vue à droite
               whileInView={{ x: 0, opacity: 1 }} // Anime vers sa position finale
-              viewport={{ once: true, margin: "-50px" }} // Détecte lorsqu'il est dans la vue
+              viewport={{ once: true, margin: "-150px" }} // Détecte lorsqu'il est dans la vue
               transition={{
-                delay: index * 0.3, // Ajoute un délai pour chaque phrase
+                delay: index * 0.6, // Ajoute un délai pour chaque phrase
                 type: "spring",
                 stiffness: 50,
                 damping: 20,
               }}
-              className="text-white md:text-[150px] leading-none uppercase text-center font-extrabold w-[120vw]"
+              className="text-slate-300 md:text-[120px] leading-none uppercase text-center font-extrabold w-[120vw]"
             >
               {text}
             </motion.p>
@@ -116,4 +112,3 @@ const Skillz = () => {
 };
 
 export default Skillz;
-
