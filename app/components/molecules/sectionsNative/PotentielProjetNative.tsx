@@ -1,3 +1,5 @@
+'use client';
+
 import Image from "next/image";
 import React, { useRef } from "react";
 import { motion, useAnimation, useInView } from "framer-motion";
@@ -5,22 +7,22 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 // import ImageSection from "./sectionBannerNative/ImageSection";
 import Link from "next/link";
 
-interface PotentielProjetProps {
+interface PotentielProjetNativeProps {
   text: string;
   href?: string;
   textLien?: string;
 }
 
-function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
+function PotentielProjetNative({ text, href, textLien }: PotentielProjetNativeProps) {
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
   const imgRef = useRef<HTMLDivElement>(null);
   const isInView = useInView(sectionRef, { once: false });
   const isImgInView = useInView(imgRef, { once: false });
 
-  const bgSrc2 = "/images/illustration paralax 2.webp";
-  const bgSrc = "/images/illustration paralax3.webp";
-  const imgSrc = "/images/illustration paralax 1.5.webp";
+  const bgSrc2 = "/images/illustration-paralax-2.webp";
+  const bgSrc = "/images/illustration-paralax3.webp";
+  const imgSrc = "/images/illustration-paralax-1.5.webp";
 
   React.useEffect(() => {
     if (isInView) {
@@ -55,7 +57,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
             className="object-cover absolute inset-0 -z-10"
           />
         )}
-        {/* Bannière avec les imeubles en second plan */}
+        {/* Bannière avec les imeubles en premier plan */}
         {bgSrc2 && (
           <motion.section
             initial={{ y: 100 }}
@@ -72,7 +74,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
               loading="lazy"
               className=" object-left object-cover"
             />
-            {/* TITRE et TEXT de la bannière */}
+            {/*SECTION TITRE et TEXT de la bannière */}
             <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-50 font-bold font-bigNoodle pb-36">
               <h1 className="uppercase text-white text-5xl xl:text-[70px] tracking-wider max-w-[800px] text-center ">
                 {text}
@@ -86,7 +88,7 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
           </motion.section>
         )}
       </figure>
-      {/* image de la boule de peinture */}
+      {/*SECTION image de la boule de peinture */}
       <motion.figure
         ref={imgRef}
         initial="initial"
@@ -110,4 +112,4 @@ function PotentielProjet({ text, href, textLien }: PotentielProjetProps) {
   );
 }
 
-export default PotentielProjet;
+export default PotentielProjetNative;

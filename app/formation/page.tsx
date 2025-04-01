@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
 import React from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
 import datas from "../data/datas";
 import ComingSoon from "../components/molecules/sectionFormation/ComingSoon";
-import PotentielProjet from "../components/molecules/sectionsNative/PotentielProjet";
+import PotentielProjet from "../components/molecules/sectionsNative/PotentielProjetNative";
 
 function Formation() {
   return (
@@ -16,7 +16,11 @@ function Formation() {
         classNameTitle="md:text-9xl"
       />
       <ComingSoon />
-      <PotentielProjet text="contactez nous pour en savoir plus sur la formation" href="contact" textLien="Contact"/>
+      <PotentielProjet
+        text="contactez nous pour en savoir plus sur la formation"
+        href="contact"
+        textLien="Contact"
+      />
     </>
   );
 }

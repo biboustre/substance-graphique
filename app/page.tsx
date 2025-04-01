@@ -7,7 +7,7 @@ import ComportementSubstance from "./components/molecules/sectionsNative/Comport
 import RetourExperiences from "./components/molecules/sectionsNative/RetourExperiences";
 import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
 import datas from "./data/datas";
-import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjet";
+import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjetNative";
 import ScrollingText from "./features/ScrollingText";
 
 const Home: React.FC = () => {
