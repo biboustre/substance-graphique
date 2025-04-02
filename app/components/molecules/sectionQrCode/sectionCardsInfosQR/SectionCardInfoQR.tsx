@@ -20,8 +20,8 @@ const SectionCardInfoQR: React.FC = () => {
       <Image
         src={dataTextes.qrCode.sectionCardInfoQR.imgSrc}
         alt={dataTextes.qrCode.sectionCardInfoQR.imgSrc}
-        width={450}
-        height={450}
+        width={380}
+        height={380}
         loading="lazy"
         className="absolute inset-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-60 xl:opacity-100"
       />
@@ -31,7 +31,7 @@ const SectionCardInfoQR: React.FC = () => {
         viewport={{ once: true }}
         transition={{ staggerChildren: 0.2, duration: 1.5 }}
         variants={variants}
-        className="relative flex flex-col justify-center items-center gap-y-14 md:flex-row sm:gap-x-0 md:gap-x-[500px] flex-wrap w-full max-w-[1400px] mx-auto lg:px-"
+        className="relative flex flex-col justify-center items-center gap-y-14 lg:flex-row sm:gap-x-0 lg:gap-x-[500px] flex-wrap w-full max-w-[1400px] mx-auto lg:px-"
       >
         {dataTextes.qrCode.sectionCardInfoQR.cards.map((card, index) => (
           <CardInfoQR
