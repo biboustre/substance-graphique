@@ -110,7 +110,7 @@ import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
 import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
 import ButtonCircle from "@/app/features/ButtonCircle";
-import AnimatedText from "@/app/features/TextAnimation"; // Importez AnimatedText
+// import AnimatedText from "@/app/features/TextAnimation"; // Importez AnimatedText
 import TextAnimation from "@/app/features/TextAnimation";
 
 interface BannerMainProps {
@@ -133,7 +133,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   title,
   text = "",
   classNameDescription = "",
-  classNameTitle = "",
+  // classNameTitle = "",
   videoSrc = "",
   classNameBgSrc = "",
   setBannerRef,

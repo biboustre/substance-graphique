@@ -54,6 +54,8 @@ function ButtonCircle() {
           alt="arrow-up"
           width={192}
           height={192}
+          loading="lazy"
+          className="w-[192px] h-[192px]"
         />
       </motion.figure>
       <svg

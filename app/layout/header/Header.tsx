@@ -41,13 +41,14 @@ const Header: React.FC = () => {
     <header className="fixed z-20 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/" onClick={closeMenu}>
-          <figure className="flex items-center gap-3">
+          <figure className="flex items-center gap-3 h-auto w-auto">
             <Image
               src="/images/logo/logo.webp"
               alt="logo"
               width={40}
               height={40}
-              className="relative z-50 size-auto"
+              quality={100}
+              className="relative z-50"
               priority
             />
             {!isAptitudesPage && isImageVisible && (

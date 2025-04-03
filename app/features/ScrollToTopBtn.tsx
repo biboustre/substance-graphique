@@ -18,7 +18,7 @@ const ScrollToTopButton: React.FC = () => {
         alt="Retour en haut"
         width={64}
         height={64}
-        className="mr-2"
+        className="mr-2 w-[64px] h-[64px]"
       />
     </button>
   );
