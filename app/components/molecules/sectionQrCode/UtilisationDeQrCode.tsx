@@ -10,7 +10,6 @@ import data from "@/app/data/datas";
 
 function UtilisationDeQrCode() {
   const sliderRef = useRef<Slider | null>(null);
-  const scrollContainerRef = useRef<HTMLDivElement>(null); // Référence pour le conteneur défilable
   const [activeButton, setActiveButton] = useState<number | null>(null); // État pour suivre le bouton actif
 
   const handleBtnClick = (index: number) => {
@@ -20,22 +19,7 @@ function UtilisationDeQrCode() {
     }
   };
 
-  // Gestionnaire pour convertir le défilement vertical en horizontal
-  const handleWheel = (event: React.WheelEvent) => {
-    if (scrollContainerRef.current) {
-      scrollContainerRef.current.scrollLeft += event.deltaY; // Déplace horizontalement
-    }
-  };
 
-  // Désactive le défilement vertical de la page
-  const disablePageScroll = () => {
-    document.body.style.overflow = "hidden";
-  };
-
-  // Réactive le défilement vertical de la page
-  const enablePageScroll = () => {
-    document.body.style.overflow = "auto";
-  };
 
   const settings = {
     dots: true,
@@ -57,11 +41,7 @@ function UtilisationDeQrCode() {
         </p>
 
         <section
-          ref={scrollContainerRef}
-          onWheel={handleWheel}
-          onMouseEnter={disablePageScroll}
-          onMouseLeave={enablePageScroll}
-          className="flex justify-center overflow-x-auto hide-scrollbar whitespace-nowrap lg:justify-start gap-5 mb-10"
+          className="hidden lg:flex lg:justify-start flex-wrap gap-5 mb-10"
         >
           {data.qrCode.sliderQrCode.map((btn, index) => (
             <Btn
