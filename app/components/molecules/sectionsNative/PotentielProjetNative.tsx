@@ -248,7 +248,7 @@ function PotentielProjetNative({
           loading="lazy"
           width={1000}
           height={1000}
-          className=""
+          className="h-[1000px] w-[1000px]"
         />
       </motion.figure>
     </section>

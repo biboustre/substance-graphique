@@ -5,6 +5,12 @@ import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
+// import localFont from "next/font/local";
+
+// const bigNoodleTitling = localFont({
+//   src: "../public/fonts/big_noodle_titling.ttf",
+//   display: "swap", 
+// });
 
 export const metadata: Metadata = {
   title: "Substance graphique",

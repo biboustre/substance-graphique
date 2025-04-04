@@ -48,7 +48,7 @@ const Header: React.FC = () => {
               width={40}
               height={40}
               quality={100}
-              className="relative z-50"
+              className=""
               priority
             />
             {!isAptitudesPage && isImageVisible && (
@@ -57,7 +57,7 @@ const Header: React.FC = () => {
                 alt="logo"
                 width={140}
                 height={90}
-                className="hidden md:block transition-opacity duration-300 size-auto"
+                className="hidden md:block transition-opacity duration-300 h-auto w-auto"
                 priority
               />
             )}
