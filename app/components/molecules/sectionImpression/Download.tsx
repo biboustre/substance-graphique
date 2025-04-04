@@ -11,7 +11,7 @@ function DownloadPDF() {
         classNameHr="hidden"
         // src={datas.impression.uploadPDF.src}
         text={datas.impression.uploadPDF.text}
-        className="lg:w-[90vw] lg:text-3xl 2xl:text-4xl"
+        classNameText="lg:w-[90vw] lg:text-3xl 2xl:text-4xl"
         classNameMain="py-14 2xl:h-[50vh] flex flex-col items-center justify-center parallaxe2"
       >
         <Link href={datas.impression.uploadPDF.pdf} download>
