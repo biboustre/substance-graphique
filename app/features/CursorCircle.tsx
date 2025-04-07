@@ -1,8 +1,11 @@
 "use client";
 
 import React, { useEffect, useState, useRef } from "react";
+import { useCursor } from "@/app/contexts/CursorContext";
 
 const CursorCircle: React.FC = () => {
+  const { resetCursor } = useCursor(); // Utilisation du contexte pour réinitialiser le curseur
+
   const hoverImage = ".hover-image";
   const [cursorStyle, setCursorStyle] = useState({
     isHoveringLink: false,
@@ -106,6 +109,11 @@ const CursorCircle: React.FC = () => {
     };
   }, []);
 
+  // Exemple d'utilisation de resetCursor
+  const handleClick = () => {
+    resetCursor(); // Réinitialise le curseur
+  };
+
   return (
     <div
       className={`cursor-circle ${
@@ -123,6 +131,7 @@ const CursorCircle: React.FC = () => {
         backgroundPosition: "center",
         backgroundColor: cursorStyle.cursorImage ? "transparent" : "",
       }}
+      onClick={handleClick} // Réinitialise le curseur au clic
     />
   );
 };

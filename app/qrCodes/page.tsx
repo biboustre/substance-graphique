@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import BannerMain from "../components/molecules/banner/BannerMain";
 import datas from "../data/datas";
@@ -23,7 +23,6 @@ import Tableau from "../components/molecules/sectionQrCode/Tableau";
 import SecuriteScanQr from "../components/molecules/sectionQrCode/sectionSecuriter/SecuriteScanQr";
 
 function QrCode() {
-
   return (
     <>
       <BannerMain
@@ -34,8 +33,9 @@ function QrCode() {
       <ConnectiviteInstantanee />
       <QuestionQrCode />
       <Marketing />
-      <ScrollingText text="text ici deroulant" className="bg-black" />
-      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc} />
+      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}>
+        <ScrollingText text="laboratoire créatif substance graphique" />
+      </LiberezPotentielProjet>
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />
@@ -48,7 +48,9 @@ function QrCode() {
       <SecuriteScanQr />
       <SolutionQrCodes />
       <Tableau />
-      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc} />
+      <LiberezPotentielProjet
+        bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
+      />
     </>
   );
 }
