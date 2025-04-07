@@ -11,7 +11,7 @@ function CorpsInterieurQr() {
       className="py-36 parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <h1 className="text-4xl pb-20 font-bold md:text-5xl text-white text-center ">
+      <h1 className="text-4xl pb-20 font-bold md:text-4xl text-white text-center ">
         {datas.qrCode.personnalisezQrCodes.title}
       </h1>
       <section className="flex flex-col items-center gap-5 justify-center md:flex-row ">
