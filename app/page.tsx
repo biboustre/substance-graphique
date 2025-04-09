@@ -18,7 +18,7 @@ const Home: React.FC = () => {
         text={datas.home.banner.text}
         videoSrc={datas.home.banner.videoSrc}
       />
-      {datas.home.bannerSectionNative.map((banner) => (
+      {datas.home.bannerSectionNative.map((banner, index) => (
         <SectionBannerNative
           key={banner.id}
           bgSrcDesktop={banner.bgSrcDesktop}
@@ -28,6 +28,7 @@ const Home: React.FC = () => {
           subtitle={banner.subtitle}
           text={banner.text}
           href={banner.href}
+          classNameImg={index === 3 ? "" : ""}
         />
       ))}
       <ScrollingText

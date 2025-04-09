@@ -5,12 +5,14 @@ interface NativeSectionImgProps {
   imgSrc: string;
   altText: string;
   className?: string;
+  classNameImg?: string;
 }
 
 const imgSectionNative: React.FC<NativeSectionImgProps> = ({
   imgSrc,
   altText,
   className = "",
+  classNameImg = "",
 }) => {
   return (
     <figure className={`lg:px-16 ${className}`}>
@@ -20,7 +22,7 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
         width={800}
         height={800}
         quality={100}
-        className="rounded-lg"
+        className={`rounded-lg ${classNameImg}`}
         loading="lazy"
       />
     </figure>

@@ -10,6 +10,7 @@ interface SectionBannerNativeProps {
   subtitle: string;
   text: string;
   href?: string;
+  classNameImg?: string;
 }
 
 const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
@@ -20,12 +21,12 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   subtitle,
   text,
   href = "",
+  classNameImg = "",
 }) => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
 
   useEffect(() => {
-
     const handleResize = () => {
       if (window.innerWidth <= 768) {
         setBgSrc(bgSrcMobile);
@@ -46,7 +47,6 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
     backgroundAttachment: "fixed",
     backgroundSize: "cover",
   };
-  
 
   return (
     <section
@@ -57,14 +57,21 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
         ...parallaxStyle,
       }}
     >
-      <section className="flex flex-col justify-center items-center max-w-[1900px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
+      <section className=" flex flex-col justify-center items-center max-w-[1900px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
         <TextSectionNative
           title={title}
           subtitle={subtitle}
           text={text}
           href={href}
         />
-        {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
+
+        {imgSrc && (
+          <ImageSection
+            imgSrc={imgSrc}
+            altText="Image"
+            classNameImg={classNameImg}
+          />
+        )}
       </section>
     </section>
   );
