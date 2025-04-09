@@ -5,11 +5,14 @@ import FormContact from "../components/organisms/FormContact";
 import ScrollingText from "../features/ScrollingText";
 
 function contact() {
+  const { title, bgSrc, bgSrcMobile } = dataTextes.contact.banner;
+
   return (
     <>
       <BannerMain
-        title={dataTextes.contact.banner.title}
-        bgSrc={dataTextes.contact.banner.bgSrc}
+        title={title}
+        bgSrc={bgSrc || undefined}
+        bgSrcMobile={bgSrcMobile || undefined}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
       />

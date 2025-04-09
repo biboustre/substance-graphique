@@ -7,8 +7,8 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function QrCodesOptimiserFiable() {
   return (
-    <SlideUpReveal className="bg-Qr-optimiser-fiable h-auto  py-28 parallaxe2" >
-      <section className="max-w- mx-auto flex flex-col items-center justify-center">
+    <SlideUpReveal className="bg-Qr-optimiser-fiable h-auto py-28 parallaxe2" >
+      <section className="max-w- mx-auto flex flex-col items-center justify-center ">
         <section className="flex flex-col gap-8">
           <h1 className="text-3xl text-center text-white font-bold md:text-4xl">
             {datas.qrCode.qrCodesOptimiserFiable.title}
@@ -17,15 +17,17 @@ function QrCodesOptimiserFiable() {
             {datas.qrCode.qrCodesOptimiserFiable.text}
           </h2>
         </section>
-        <Image
+        <figure className="">
+          <Image
           src={datas.qrCode.qrCodesOptimiserFiable.src}
           alt="QR Codes hautement optimisés et fiables"
-          width={850}
-          height={800}
+          width={1050}
+          height={900}
           loading="lazy"
           quality={80}
-          className="pt-14"
         />
+        </figure>
+        
       </section>
     </SlideUpReveal>
   );

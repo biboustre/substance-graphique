@@ -16,7 +16,7 @@ const Btn: React.FC<ButtonProps> = ({
   className,
 }) => {
   return href ? (
-    <Link href={href} className={className}>
+    <Link href={href} className={`${className} transition duration-300 ease-in-out`}>
       {children}
     </Link>
   ) : (

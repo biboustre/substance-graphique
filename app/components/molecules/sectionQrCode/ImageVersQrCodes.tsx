@@ -14,19 +14,19 @@ function ImageVersQrCodes() {
         <p className="pt-10 text-xl md:text-2xl">
           {data.qrCode.imageVersQrCodes.text}
         </p>
-        <section className="pt-20 flex flex-col items-center gap-10 md:flex-row md:justify-center">
+        <section className="pt-20 flex flex-col justify-center sm:flex-row  items-center gap-10 md:flex-row md:justify-center">
           <figure>
             <Image
               src={data.qrCode.imageVersQrCodes.imgSrc}
               alt={data.qrCode.imageVersQrCodes.alt}
-              width={200}
+              width={230}
               height={200}
               loading="lazy"
               quality={80}
-              className="md:w-[400px] md:h-[400px] hover:scale-125 duration-300 ease-in-out"
+              className="sm:h-[260px] sm:w-[260px] lg:w-[400px] lg:h-[400px] hover:scale-110 duration-300 ease-in-out"
             />
           </figure>
-          <figure className="grid gap-10 md:grid-cols-2">
+          <figure className="grid grid-cols-2 gap-5 sm:gap-10 md:grid-cols-2">
             {data.qrCode.imageVersQrCodes.images.map((image, index) => (
               <Image
                 key={index}
@@ -36,7 +36,7 @@ function ImageVersQrCodes() {
                 height={200}
                 loading="lazy"
                 quality={80}
-                className="hover:scale-125 duration-300 ease-in-out cursor-pointer"
+                className="w-[120px] h-[120px] lg:w-[200px] lg:h-[200px] hover:scale-125 duration-300 ease-in-out cursor-pointer"
               />
             ))}
           </figure>

@@ -118,9 +118,10 @@
 
 import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
-import Link from "next/link";
+// import Link from "next/link";
 import { motion, useAnimation, useInView } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+import Btn from "../../atoms/buttons/Btn";
 
 interface PotentielProjetNativeProps {
   text: string;
@@ -130,9 +131,9 @@ interface PotentielProjetNativeProps {
 
 function PotentielProjetNative({
   text,
-  href,
-  textLien,
-}: PotentielProjetNativeProps) {
+}: // href,
+// textLien,
+PotentielProjetNativeProps) {
   const sectionRef = useRef<HTMLDivElement>(null);
   const [translateY, setTranslateY] = useState(100); // Initialement cachée (en bas)
   const controls = useAnimation();
@@ -149,8 +150,7 @@ function PotentielProjetNative({
     animate: { opacity: 1, y: 0 },
   };
 
-    const isImgInView = useInView(imgRef, { once: false });
-
+  const isImgInView = useInView(imgRef, { once: false });
 
   // Gestionnaire de défilement pour calculer la position de l'image
   useEffect(() => {
@@ -221,14 +221,20 @@ function PotentielProjetNative({
         <h1 className="uppercase text-white text-5xl xl:text-[70px] max-w-[800px] text-center">
           {text}
         </h1>
-        {href && (
+        {/* {href && (
           <Link
             href={href}
             className="text-3xl tracking-widest border-2 rounded-full px-7 py-2"
           >
             {textLien}
           </Link>
-        )}
+        )} */}
+        <Btn
+          href="contact"
+          className="text-3xl tracking-widest border-2 rounded-full px-7 py-2 text-white hover:bg-white hover:text-black "
+        >
+          CONTACT
+        </Btn>
       </section>
 
       {/* Image de la boule de peinture */}

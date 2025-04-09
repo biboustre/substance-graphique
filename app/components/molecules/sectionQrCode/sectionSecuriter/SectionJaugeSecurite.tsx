@@ -7,7 +7,7 @@ function SectionJaugeSecurite() {
   return (
     <section
       className="relative z-10 lg:py- parallaxe2"
-      style={{ backgroundImage: 'url("/images/wave ok.webp")' }}
+      
     >
       {/* <figure>
         <Image

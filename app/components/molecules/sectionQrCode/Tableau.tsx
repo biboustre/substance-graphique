@@ -4,12 +4,12 @@ import dataTableau from "../../../data/datas";
 function Tableau() {
   return (
     <section className="bg-black py-10">
-      <section className="w-[95%] mx-auto rounded-xl overflow-hidden">
+      <section className=" px-2 mx-auto rounded-xl overflow-hidden sm:px-14 lg:w-[75%] max-w-[1200px]">
         {dataTableau.qrCode.tableau.map((text, index) => (
           <p
             key={index}
-            className={`text-black text-lg pl-5 sm:pl-10 w-full py-2 ${
-              index % 2 === 0 ? "bg-zinc-300" : "bg-white"
+            className={`text-slate-300 text-center py-2 ${
+              index % 2 === 0 ? "bg-zinc-900" : "bg-slate-700"
             }`}
           >
             {text}

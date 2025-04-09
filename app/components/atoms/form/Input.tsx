@@ -18,7 +18,7 @@ const Input: React.FC<InputProps> = ({
   onChange,
 }) => (
   <section className="flex items-center">
-    <span className="text-red-500">*</span>
+    <span className="text-white">*</span>
     <input
       type={type}
       name={name}

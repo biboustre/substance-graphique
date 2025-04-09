@@ -9,6 +9,7 @@ function Echantillion() {
       <BannerMain
         title={data.echantillions.banner.title}
         bgSrc={data.echantillions.banner.bgSrc}
+        bgSrcMobile={data.echantillions.banner.bgSrcMobile}
         classNameBgSrc="object-center"
       />
       <AperçuPortfolio />

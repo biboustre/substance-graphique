@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import NavHeader from "@/app/components/molecules/navigations/NavHeader";
-import Btn from "@/app/components/atoms/buttons/Btn";
 import HamburgerBtn from "@/app/features/HamburgerBtn";
 import Image from "next/image";
 import Link from "next/link";
@@ -38,7 +37,7 @@ const Header: React.FC = () => {
   }, []);
 
   return (
-    <header className="fixed z-20 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
+    <header className="fixed z-30 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
         <Link href="/" onClick={closeMenu}>
           <figure className="flex items-center gap-3 h-auto w-auto">
@@ -48,7 +47,7 @@ const Header: React.FC = () => {
               width={40}
               height={40}
               quality={100}
-              className=""
+              className="z-30"
               priority
             />
             {!isAptitudesPage && isImageVisible && (
@@ -66,7 +65,7 @@ const Header: React.FC = () => {
       </section>
 
       <section className="flex items-center gap-5">
-        <Btn
+        <Link
           href="/contact"
           className="btn-gradient text-[17px] uppercase bg-white border-2 h-12 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center border-none scale-90 hover:scale-100 duration-300"
         >
@@ -78,7 +77,7 @@ const Header: React.FC = () => {
             className="invert"
           />
           contact !
-        </Btn>
+        </Link>
         <section className="rounded-full p-2 border-2">
           <HamburgerBtn
             isOpen={isOpen}

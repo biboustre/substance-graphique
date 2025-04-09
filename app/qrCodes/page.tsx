@@ -15,10 +15,9 @@ import {
   ImageVersQrCodes,
   QrCodesFormeUnique,
   BoostezVosScan,
-  CorpsInterieurQr,
+  PersonnalisezCorpsInterieurQr,
   SolutionQrCodes,
 } from "../components/molecules/sectionQrCode";
-import ScrollingText from "../features/ScrollingText";
 import Tableau from "../components/molecules/sectionQrCode/Tableau";
 import SecuriteScanQr from "../components/molecules/sectionQrCode/sectionSecuriter/SecuriteScanQr";
 
@@ -33,9 +32,7 @@ function QrCode() {
       <ConnectiviteInstantanee />
       <QuestionQrCode />
       <Marketing />
-      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}>
-        <ScrollingText text="laboratoire créatif substance graphique" />
-      </LiberezPotentielProjet>
+      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}/>
       <UtilisationDeQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />
@@ -43,7 +40,7 @@ function QrCode() {
       <CreezQrCodeEtLogo />
       <ImageVersQrCodes />
       <QrCodesFormeUnique />
-      <CorpsInterieurQr />
+      <PersonnalisezCorpsInterieurQr />
       <BoostezVosScan />
       <SecuriteScanQr />
       <SolutionQrCodes />

@@ -6,7 +6,6 @@ import SectionCitation from "../components/molecules/sectionsNative/SectionCitat
 import data from "../data/datas";
 import ExperiencesImpression from "../components/molecules/sectionImpression/ExperiencesImpression";
 import TheSolution from "../components/molecules/sectionImpression/LaSolution";
-import ScrollingText from "../features/ScrollingText";
 import ReferencesSection from "../components/molecules/sectionsNative/ReferencesSection";
 import DownloadPDF from "../components/molecules/sectionImpression/Download";
 import PartenaireIdeal from "../components/molecules/sectionImpression/PartenaireIdeal";
@@ -36,10 +35,6 @@ function Impression() {
       </SectionCitation>
       <InfosImpression />
       <TheSolution />
-      <ScrollingText
-        text="- laboratoire créatif substance graphique"
-        className="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent "
-      />
       <AperçuProposition />
       <DownloadPDF />
       <PartenaireIdeal />

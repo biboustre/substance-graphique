@@ -14,17 +14,18 @@ function QrCodesFormeUnique() {
           <h1 className="text-4xl font-bold md:text-5xl">
             {data.qrCode.qrCodesFormeUnique.title}
           </h1>
-          <figure className="flex flex-col items-center gap-20 md:flex-row md:justify-center lg:gap-36">
+          {/* <figure className="flex flex-wrap justify-center items-center gap-10 md:gap-20 md:flex-row md:justify-center lg:gap-36"> */}
+          <figure className="grid grid-cols-2 mx-auto gap-5 sm:gap-20 md:grid-cols-4">
             {data.qrCode.qrCodesFormeUnique.images.map((img, index) => (
               <Image
                 key={index}
                 src={img.src}
                 alt={img.alt}
-                width={200}
-                height={200}
+                width={120}
+                height={120}
                 loading="lazy"
                 quality={80}
-                className="md:w-[120px] md:h-[120px] lg:w-[160px] lg:h-[160px] hover:scale-125 duration-300 ease-in-out"
+                className="sm:w-[160px] sm:h-[160px] lg:w-[160px] lg:h-[160px] hover:scale-125 duration-300 ease-in-out"
               />
             ))}
           </figure>

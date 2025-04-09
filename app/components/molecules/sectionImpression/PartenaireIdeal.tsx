@@ -4,17 +4,15 @@ import dataTextes from "../../../data/datas";
 import Btn from "../../atoms/buttons/Btn";
 
 function PartenaireIdeal() {
-  const text = dataTextes.impression.partenaireIdeal.text;
-
   return (
    
       <SectionCitation
     style={{backgroundImage: 'url("/images/imprimerie/goutes.webp")'}}
       title={dataTextes.impression.partenaireIdeal.title}
       // src={dataTextes.impression.partenaireIdeal.src}
-      text={text}
+      text={dataTextes.impression.partenaireIdeal.text}
       classNameMain="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent parallaxe2"
-      classNameText=" md:px-5 lg:text-3xl max-w-[1500px]"
+      classNameText=" md:px-5 lg:text-2xl 2xl:text-3xl max-w-[1300px]"
       classNameHr="hidden"
     >
       <Btn

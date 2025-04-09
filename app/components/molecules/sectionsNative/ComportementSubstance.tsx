@@ -45,17 +45,7 @@ const ComportementSubstance: React.FC = () => {
         backgroundImage: 'url("/images/native/bg-comportement-substance.webp")',
       }}
     >
-      {/* <figure className="size-full">
-        <Image
-          src="/images/native/bg-comportement-substance.webp"
-          alt="Background Image Desktop"
-          fill
-          quality={80}
-          loading="lazy"
-          className="object-cover"
-        />
-      </figure> */}
-      <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32">
+      <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32" >
         <section className="text-white flex flex-col gap-4">
           <TitleMain title="comportement de la substance" />
           <h2 className="text-center text-xl font-bold">
@@ -99,7 +89,7 @@ const ComportementSubstance: React.FC = () => {
         </figure>
         <Btn
           href="/processus"
-          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold"
+          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold hover:bg-white hover:text-black "
         >
           Le processus
         </Btn>

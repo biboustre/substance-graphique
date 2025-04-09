@@ -40,7 +40,9 @@ const dataTextes = {
         id: 1,
         bgSrcDesktop: "/images/native/backgroundIdentite.webp",
         bgSrcMobile: "/images/native/identité mobile.webp",
-        imgSrc: "/images/native/identité.webp",
+        imgSrc: "/images/native/id-native.webp",
+    imgSrcMobile: "/images/native/identité.webp",
+        alt: "identité",
         title: "identité",
         subtitle:
           "Bienvenue dans le laboratoire créatif de Substance Graphique ",
@@ -51,6 +53,7 @@ const dataTextes = {
         bgSrcDesktop: "/images/native/aptitudes-background.webp",
         bgSrcMobile: "/images/native/aptitudes mobile-mobile.webp",
         imgSrc: "/images/native/cerveau-aptitudes.webp",
+        alt: "aptitudes",
         title: "aptitudes",
         subtitle:
           "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
@@ -62,6 +65,7 @@ const dataTextes = {
         bgSrcDesktop: "/images/native/echantillons-background.webp",
         bgSrcMobile: "/images/native/echantillons mobile.webp",
         imgSrc: "/images/native/goutte-echantillon.webp",
+        alt: "échantillons",
         title: "échantillons",
         subtitle:
           "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ... ",
@@ -73,6 +77,7 @@ const dataTextes = {
         bgSrcDesktop: "/images/native/QR-background.webp",
         bgSrcMobile: "/images/native/QR mobile.webp",
         imgSrc: "/images/native/portable-QR.webp",
+        alt: "QR codes",
         title: "QR codes ",
         subtitle:
           "Découvrez la nouvelle dimension connectée avec nos QR codes dynamiques personnalisés !",
@@ -83,7 +88,8 @@ const dataTextes = {
         id: 5,
         bgSrcDesktop: "/images/native/impression-background.webp",
         bgSrcMobile: "/images/native/impression mobile.webp",
-        imgSrc: "/images/native/eclaboussure-impression.webp",
+        imgSrc: "/images/native/imprim-native.webp",
+        alt: "impression",
         title: "impression",
         subtitle: "Imprimez de qualité à des tarifs ultras compétitifs",
         text: "À la recherche d'une solution d'impression exceptionnelle pour faire briller votre entreprise ? Substance graphique lance une opération exclusive sur des services d'imprimerie de qualité européenne. Dépliants, flyers, cartes de visite, brochures, affiches, drapeaux , panneaux, et bien plus encore!",
@@ -94,6 +100,7 @@ const dataTextes = {
         bgSrcDesktop: "/images/native/formation-background.webp",
         bgSrcMobile: "/images/native/formation mobile.webp",
         imgSrc: "/images/native/oeil-formation.webp",
+        alt: "formation",
         title: "formation",
         subtitle: "Devenez un Designer Graphique accompli ",
         text: "Le Design Graphique n'a plus de secrets pour nous !Nous vous partageons notre expérience et toutes les connaissances indispensables pour devenir un professionnel du métier.",
@@ -343,6 +350,8 @@ const dataTextes = {
     banner: {
       title: "l'impression réinventée",
       bgSrc: "/images/native/impression-background.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/baniere-mobile-page-imprim.webp",
       imgSrc: "/images/native/eclaboussure-impression.webp",
     },
     citation: {
@@ -473,7 +482,7 @@ const dataTextes = {
     partenaireIdeal: {
       title: "Nous Sommes Votre Partenaire Idéal",
       text: [
-        "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire ; vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.",
+        "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire? vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.",
         "Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !",
       ],
       src: "/images/imprimerie/goutes.webp",
@@ -488,6 +497,8 @@ const dataTextes = {
     banner: {
       title: "CONTACT",
       bgSrc: "/images/contact/baniere contact.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/baniere-mobile-page-contact.webp",
       imgSrc: "/images/native/contact.webp",
     },
     contactForm: {
@@ -524,6 +535,7 @@ const dataTextes = {
     banner: {
       title: "PROCESSUS",
       bgSrc: "/images/processus/baniere processus.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/baniere-mob-page-process.webp",
     },
     nosEchanges: {
       bgSrc: "/images/wave ok.webp",
@@ -549,6 +561,7 @@ const dataTextes = {
     banner: {
       title: "QR CODE",
       bgSrc: "/images/QR/banniere qr.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/banier-mob-page-QR.webp",
     },
     connectiviteInstantanee: {
       title: "découvrez la puissance de la connectivité instantanée",
@@ -793,25 +806,25 @@ const dataTextes = {
         {
           src: "/images/QR/int5.webp",
           alt: "qr code",
-          size: { width: 100, height: 100 },
+          size: { width: 150, height: 150 },
           desktopSize: { width: 150, height: 150 },
         },
         {
           src: "/images/QR/int3.webp",
           alt: "qr code",
-          size: { width: 130, height: 130 },
+          size: { width: 160, height: 160 },
           desktopSize: { width: 200, height: 200 },
         },
         {
           src: "/images/QR/int1.webp",
           alt: "qr code",
-          size: { width: 230, height: 230 },
+          size: { width: 350, height: 350 },
           desktopSize: { width: 300, height: 300 },
         },
         {
           src: "/images/QR/int2.webp",
           alt: "qr code",
-          size: { width: 130, height: 130 },
+          size: { width: 160, height: 160 },
           desktopSize: { width: 200, height: 200 },
         },
         {
@@ -944,6 +957,8 @@ const dataTextes = {
     banner: {
       title: "ÉCHANTILLON",
       bgSrc: "/images/native/banniere echantillons.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/baniere-mobile-page-echantillons.webp",
     },
     title: "Découvrez notre portfolio",
     contentCards: [
@@ -1072,10 +1087,12 @@ const dataTextes = {
   formation: {
     banner: {
       bgSrc: "/images/baniere-formation.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/baier-mobile-page-forma.webp",
       title: "Formations",
     },
     comingSoon: {
       bgSrc: "/images/coming-soon.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/forma-elements.webp",
       alt: "image coming soon",
       srcSubstance: "/images/logo SGste.webp",
       elementsEparpillés: {

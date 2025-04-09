@@ -7,9 +7,8 @@ function DownloadPDF() {
   return (
     <>
       <SectionCitation
-      style={{backgroundImage: 'url("/images/imprimerie/banniere-pdf.webp")'}}
         classNameHr="hidden"
-        // src={datas.impression.uploadPDF.src}
+        src={datas.impression.uploadPDF.src}
         text={datas.impression.uploadPDF.text}
         classNameText="lg:w-[90vw] lg:text-3xl 2xl:text-4xl"
         classNameMain="py-14 2xl:h-[50vh] flex flex-col items-center justify-center parallaxe2"

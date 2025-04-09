@@ -18,26 +18,30 @@ function BoostezVosScan() {
       <h1 className="text-4xl font-bold md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
         {data.qrCode.boostezVosScan.title}
       </h1>
-      <section className="flex flex-col gap-14 items-center justify-center lg:flex-row">
+      <section className="flex flex-col gap-14 items-center justify-center md:flex-row">
         {data.qrCode.boostezVosScan.images.map((img, index) => (
-          <figure key={index} className="flex flex-col items-center gap-5">
-            <Image
-              src={img.src}
-              alt={img.alt}
-              width={150}
-              height={150}
-              loading="lazy"
-              quality={80}
-              className={`md:w-[150px] md:h-[150px] xl:w-[200px] xl:h-[200px] ${
-                index === 2 ? "hover:scale-150  duration-300 ease-in-out" : ""
-              }`}
-            />
+          <section key={index} className="flex flex-col items-center justify-center gap-5">
+            <figure key={index} className="flex flex-col items-center justify-center gap-5">
+              <Image
+                src={img.src}
+                alt={img.alt}
+                width={index === 1 || index === 3 ? 100 : 150}
+                height={index === 1 || index === 3 ? 100 : 150}
+                loading="lazy"
+                quality={80}
+                className={` ${
+                  index === 2 ? "hover:scale-150  duration-300 ease-in-out" : ""
+                }`}
+              />
+            </figure>
             {text ? (
-              <p className="uppercase font-bigNoodle text-3xl lg:text-2xl tracking-wider xl:w-[180px]">
-                {img.text}
-              </p>
+              <figcaption>
+                <p className="uppercase font-bigNoodle text-3xl lg:text-2xl tracking-wider xl:w-[180px]">
+                  {img.text}
+                </p>
+              </figcaption>
             ) : null}
-          </figure>
+          </section>
         ))}
       </section>
     </SlideUpReveal>
@@ -45,3 +49,5 @@ function BoostezVosScan() {
 }
 
 export default BoostezVosScan;
+
+// md:w-[150px] md:h-[150px] xl:w-[200px] xl:h-[200px]

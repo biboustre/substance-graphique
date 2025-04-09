@@ -39,98 +39,100 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="flex flex-col md:flex-row md:h-auto pt-20 bg-black lg:px-10">
-      <section className={` text-white flex flex-col mx-auto lg:w-2/5`}>
-        <p>{datas.contact.contactInfos.substance}</p>
-        <TitleMain
-          title={datas.contact.contactInfos.title}
-          className="text-start"
-        />
-        <section>
-          {datas.contact.contactInfos.infos.map((info, index) => (
-            <p key={index}>{info}</p>
-          ))}
-        </section>
-        <Image
-          src="/images/contact/pill contact.webp"
-          alt="pilule"
-          width={500}
-          height={500}
-        />
-      </section>
-
-      <section className="relative lg:w-3/5 lg:px-">
-        <form
-          onSubmit={onSubmit}
-          className="flex flex-col gap-10 md:w-full 2xl:gap-14"
-        >
-          <div className="flex gap-4">
-            <div className="w-1/2">
-              <Input
-                placeholder="Nom"
-                type="text"
-                name="lastName"
-                value={formData.lastName}
-                onChange={handleChange}
-                className="bg-transparent"
-              />
-            </div>
-            <div className="w-1/2">
-              <Input
-                placeholder="Email"
-                type="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                className="bg-transparent"
-              />
-            </div>
-          </div>
-          <Input
-            placeholder="Objet"
-            type="text"
-            name="objet"
-            value={formData.objet}
-            onChange={handleChange}
-            className="bg-transparent"
+    <section className="md:h-auto pt-20 bg-black lg:px-10">
+      <section className="flex flex-col md:flex-row  max-w-[1300px] mx-auto">
+        <section className={` text-white flex flex-col mx-auto lg:w-2/5 `}>
+          <p className="2xl:text-xl">{datas.contact.contactInfos.substance}</p>
+          <TitleMain
+            title={datas.contact.contactInfos.title}
+            className="text-start"
           />
-
-          <section className="flex flex-col">
-            <label htmlFor="options" className="text-slate-400">
-              Sélectionnez une option <span className="text-red-500">*</span>
-            </label>
-            <select
-              name="option"
-              value={formData.option}
-              onChange={handleChange}
-              className="bg-black border-b border-b-slate-50 text-white p-2"
-              required
-            >
-              <option value="" disabled>
-                -- Sélectionnez une option --
-              </option>
-              {datas.contact.contactForm.options.map((option, index) => (
-                <option key={index} value={option}>
-                  {option}
-                </option>
-              ))}
-            </select>
+          <section>
+            {datas.contact.contactInfos.infos.map((info, index) => (
+              <p className="2xl:text-xl" key={index}>{info}</p>
+            ))}
           </section>
-
-          <Textarea
-            name="message"
-            value={formData.message}
-            onChange={handleChange}
-            placeholder="Message"
+          <Image
+            src="/images/contact/pill contact.webp"
+            alt="pilule"
+            width={500}
+            height={500}
           />
-          <SubmitButton text="Envoyer" />
-        </form>
-        {successMessage && (
-          <div className="mt-4 text-green-500">{successMessage}</div>
-        )}
-        {errorMessage && (
-          <div className="mt-4 text-red-500">{errorMessage}</div>
-        )}
+        </section>
+
+        <section className="relative lg:w-3/5 lg:px-">
+          <form
+            onSubmit={onSubmit}
+            className="flex flex-col gap-10 md:w-full 2xl:gap-14"
+          >
+            <section className="flex gap-4">
+              <div className="w-1/2">
+                <Input
+                  placeholder="Nom"
+                  type="text"
+                  name="lastName"
+                  value={formData.lastName}
+                  onChange={handleChange}
+                  className="bg-transparent"
+                />
+              </div>
+              <div className="w-1/2">
+                <Input
+                  placeholder="Email"
+                  type="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  className="bg-transparent"
+                />
+              </div>
+            </section>
+            <Input
+              placeholder="Objet"
+              type="text"
+              name="objet"
+              value={formData.objet}
+              onChange={handleChange}
+              className="bg-transparent"
+            />
+
+            <section className="flex flex-col">
+              <label htmlFor="options" className="text-slate-400">
+                Sélectionnez une option <span className="text-white">*</span>
+              </label>
+              <select
+                name="option"
+                value={formData.option}
+                onChange={handleChange}
+                className="bg-black border-b border-b-slate-50 text-white p-2"
+                required
+              >
+                <option value="" disabled>
+                  -- Sélectionnez une option --
+                </option>
+                {datas.contact.contactForm.options.map((option, index) => (
+                  <option key={index} value={option}>
+                    {option}
+                  </option>
+                ))}
+              </select>
+            </section>
+
+            <Textarea
+              name="message"
+              value={formData.message}
+              onChange={handleChange}
+              placeholder="Message"
+            />
+            <SubmitButton text="Envoyer" />
+          </form>
+          {successMessage && (
+            <p className="mt-4 text-green-500">{successMessage}</p>
+          )}
+          {errorMessage && (
+            <p className="mt-4 text-red-500">{errorMessage}</p>
+          )}
+        </section>
       </section>
     </section>
   );

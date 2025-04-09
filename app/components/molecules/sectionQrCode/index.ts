@@ -10,5 +10,5 @@ export { default as CreezQrCodeEtLogo } from './CreezQrCodeEtLogo';
 export { default as ImageVersQrCodes } from './ImageVersQrCodes';
 export { default as QrCodesFormeUnique } from './QrCodesFormeUnique';
 export { default as BoostezVosScan } from './BoostezVosScan';
-export { default as CorpsInterieurQr } from './CorpsInterieurQr';
+export { default as PersonnalisezCorpsInterieurQr } from './PersonnalisezCorpsInterieurQr';
 export { default as SolutionQrCodes } from './SolutionQrCodes';

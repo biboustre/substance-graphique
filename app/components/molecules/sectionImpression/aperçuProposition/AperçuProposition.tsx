@@ -1,14 +1,17 @@
 "use client";
 
-import Image from "next/image";
 import TitleMain from "../../../atoms/titles/TitleMain";
 import CardsAperçuProposition from "./CardsAperçuProposition";
 import data from "@/app/data/datas";
 
 const AperçuProposition: React.FC = () => {
   return (
-    <section className="relative bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-32">
-      <figure>
+    <section className="relative bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-32 parallaxe2" style={
+      {
+        backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
+      }
+    }>
+      {/* <figure>
         <Image
           src={data.impression.aperçuProposition.bgSrc}
           alt={data.impression.aperçuProposition.alt}
@@ -16,7 +19,7 @@ const AperçuProposition: React.FC = () => {
           quality={80}
           className="object-cover"
         />
-      </figure>
+      </figure> */}
       <TitleMain
         className="mb-20"
         title="un aperçu de ce que nous pouvons vous proposer"

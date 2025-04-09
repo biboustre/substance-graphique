@@ -1,20 +1,23 @@
 "use client";
 
-import React, { } from "react";
+import React from "react";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import TitleMain from "../../atoms/titles/TitleMain";
 import data from "@/app/data/datas";
 import Accordéon from "@/app/features/Accordéon";
-import Image from "next/image";
+// import Image from "next/image";
 import Btn from "../../atoms/buttons/Btn";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
+import ScrollingText from "@/app/features/ScrollingText";
 
 function TheSolution() {
-
   return (
-    <SlideUpReveal className="relative h-auto bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-28 ">
-      <section className="flex flex-col items-center justify-center w-full">
-        <Image
+    <SlideUpReveal
+      className="relative h-auto bg-pink-800 text-white parallaxe2"
+      style={{ backgroundImage: 'url("/images/imprimerie/fond-sushi.webp")' }}
+    >
+      <section className="flex flex-col items-center justify-center w-full bg-gradient-to-r from-black/90 to-transparent pt-28 ">
+        {/* <Image
           src="/images/imprimerie/fond-sushi.webp"
           alt="Background Image"
           width={900}
@@ -22,7 +25,7 @@ function TheSolution() {
           quality={80}
           loading="lazy"
           className=" object-cover opacity-50 absolute  right-0 top-[400px] w-[600px] sm:top-[230px]"
-        />
+        /> */}
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}
@@ -54,6 +57,10 @@ function TheSolution() {
         >
           DEVIS GRATUIT
         </Btn>
+        <ScrollingText
+          text="- laboratoire créatif substance graphique"
+          className="mt-20"
+        />
       </section>
     </SlideUpReveal>
   );

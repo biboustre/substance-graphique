@@ -115,6 +115,7 @@ import TextAnimation from "@/app/features/TextAnimation";
 
 interface BannerMainProps {
   bgSrc?: string;
+  bgSrcMobile?: string;
   alt?: string;
   imgSrc?: string;
   title?: string;
@@ -128,6 +129,7 @@ interface BannerMainProps {
 
 const BannerMain: React.FC<BannerMainProps> = ({
   bgSrc = "",
+  bgSrcMobile = "",
   alt = "",
   imgSrc = "",
   title,
@@ -178,8 +180,16 @@ const BannerMain: React.FC<BannerMainProps> = ({
             src={bgSrc}
             alt={alt}
             fill
-            quality={80}
-            className={`z-0  w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
+            quality={100}
+            className={`hidden sm:block z-0  w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
+            priority
+          />
+          <Image
+            src={bgSrcMobile}
+            alt={alt}
+            fill
+            quality={100}
+            className={` sm:hidden z-0  w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
             priority
           />
         </figure>

@@ -5,16 +5,16 @@ import React from "react";
 import datas from "@/app/data/datas";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
-function CorpsInterieurQr() {
+function PersonnalisezCorpsInterieurQr() {
   return (
     <SlideUpReveal
-      className="py-36 parallaxe2"
+      className="py-20 md:px-5 md:py-36 parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <h1 className="text-4xl pb-20 font-bold md:text-4xl text-white text-center ">
+      <h1 className="text-3xl pb-20 font-bold md:text-4xl text-white text-center ">
         {datas.qrCode.personnalisezQrCodes.title}
       </h1>
-      <section className="flex flex-col items-center gap-5 justify-center md:flex-row ">
+      <section className="flex items-center gap-2 md:gap-5 justify-center md:flex-row ">
         {datas.qrCode.personnalisezQrCodes.images.map((image, index) => (
           <figure key={index} className="relative hover:scale-125 duration-300 ease-in-out">
             <Image
@@ -42,4 +42,4 @@ function CorpsInterieurQr() {
   );
 }
 
-export default CorpsInterieurQr;
+export default PersonnalisezCorpsInterieurQr;
