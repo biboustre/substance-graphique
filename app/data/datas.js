@@ -52,7 +52,7 @@ const dataTextes = {
         id: 2,
         bgSrcDesktop: "/images/native/aptitudes-background.webp",
         bgSrcMobile: "/images/native/aptitudes mobile-mobile.webp",
-        imgSrc: "/images/native/cerveau-aptitudes.webp",
+        imgSrc: "/images/native/aptitudes-native.webp",
         alt: "aptitudes",
         title: "aptitudes",
         subtitle:
@@ -76,7 +76,7 @@ const dataTextes = {
         id: 4,
         bgSrcDesktop: "/images/native/QR-background.webp",
         bgSrcMobile: "/images/native/QR mobile.webp",
-        imgSrc: "/images/native/portable-QR.webp",
+        imgSrc: "/images/native/image-QR-nativ.webp",
         alt: "QR codes",
         title: "QR codes ",
         subtitle:

@@ -33,7 +33,6 @@
 //   classNameBgSrc = "",
 //   setBannerRef,
 // }) => {
-  
 
 //   const controls = useAnimation();
 //   const sectionRef = useRef<HTMLDivElement>(null);
@@ -108,7 +107,7 @@ import React, { useEffect, useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Image from "next/image";
-import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
+import ImageSection from "../sectionsNative/sectionBannerNative/ImageSectionNative";
 import ButtonCircle from "@/app/features/ButtonCircle";
 // import AnimatedText from "@/app/features/TextAnimation"; // Importez AnimatedText
 import TextAnimation from "@/app/features/TextAnimation";
@@ -201,14 +200,12 @@ const BannerMain: React.FC<BannerMainProps> = ({
         className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-black text-center`}
       >
         {/* Remplacement de TitleBannerMain par AnimatedText */}
-        {title && (
-          <TextAnimation />
-        )}
+        {title && <TextAnimation />}
         {/* Remplacement du paragraphe par AnimatedText */}
         {text && (
-          <p
-            className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300"
-          >{text}</p>
+          <p className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
+            {text}
+          </p>
         )}
       </motion.section>
       <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>

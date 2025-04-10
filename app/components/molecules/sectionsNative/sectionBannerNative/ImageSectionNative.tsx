@@ -15,7 +15,8 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
   classNameImg = "",
 }) => {
   return (
-    <figure className={`lg:px-16 ${className}`}>
+    <section className={`w-full md:w-1/2 flex justify-center 2xl:w-[730px] xl:w-[530px] ${className}`}>
+      <figure className={`lg:px-16 flex justify-center  `}>
       <Image
         src={imgSrc}
         alt={altText}
@@ -26,6 +27,8 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
         loading="lazy"
       />
     </figure>
+    </section>
+    
   );
 };
 

@@ -28,7 +28,8 @@ const Home: React.FC = () => {
           subtitle={banner.subtitle}
           text={banner.text}
           href={banner.href}
-          classNameImg={index === 3 ? "" : ""}
+          classNameImg={index === 1 ? "w-[60%]" : index === 3 ? "" : ""} //Classe personnaliser passer en props pour chaque img de ImageSection
+          className={index === 3 ? "h-full items-end" : ""}
         />
       ))}
       <ScrollingText
