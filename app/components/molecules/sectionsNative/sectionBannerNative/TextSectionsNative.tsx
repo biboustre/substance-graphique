@@ -8,6 +8,7 @@ interface NativeSectionTextProps {
   subtitle: string;
   text: string;
   href?: string;
+  classNameContainerText?: string;
 }
 
 const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
@@ -15,9 +16,10 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
   subtitle,
   text,
   href,
+  classNameContainerText = "",
 }) => {
   return (
-    <section className=" w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-1 md:px-0  xl:justify-start  xl:pl-20">
+    <section className={`${classNameContainerText} w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-1 md:px-0  xl:justify-start  xl:pl-20`}>
       <h1 className="uppercase font-bigNoodle text-5xl text-center md:text-start md:text-6xl 2xl:text-[90px]">
         {title}
       </h1>

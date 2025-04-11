@@ -71,7 +71,7 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
   return (
     <figure
       ref={cardRef}
-      className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] 2xl:w-[600px] 2xl:h-[700px] overflow-hidden bg-[length:110%_100%] 2xl:bg-[length:120%_100%]"
+      className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] xl:w-[450px] xl:h-[500px] 2xl:w-[600px] 2xl:h-[700px] overflow-hidden bg-[length:110%_100%] 2xl:bg-[length:120%_100%]"
       style={{
         backgroundImage: `url(${bgSrc})`,
         backgroundPosition: `${parallaxOffset}px center`,

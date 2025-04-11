@@ -11,7 +11,10 @@ interface SectionBannerNativeProps {
   text: string;
   href?: string;
   classNameImg?: string;
-  className?: string;
+  classNameContainerFigure?: string;
+  classNameFigure?: string;
+  classNameContainertxtImg?: string;
+  classNameContainerText?: string;
 }
 
 const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
@@ -23,7 +26,10 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
   text,
   href = "",
   classNameImg = "",
-  className = "",
+  classNameContainerFigure = "",
+  classNameFigure = "",
+  classNameContainertxtImg = "",
+  classNameContainerText = "",
 }) => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const [bgSrc, setBgSrc] = useState(bgSrcDesktop);
@@ -59,12 +65,13 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
         ...parallaxStyle,
       }}
     >
-      <section className=" flex flex-col justify-center items-center max-w-[1700px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0">
+      <section className={`${classNameContainertxtImg}flex flex-col justify-center items-center max-w-[1700px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0`}>
         <TextSectionNative
           title={title}
           subtitle={subtitle}
           text={text}
           href={href}
+          classNameContainerText={classNameContainerText}
         />
 
         {imgSrc && (
@@ -72,7 +79,8 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
             imgSrc={imgSrc}
             altText="Image"
             classNameImg={classNameImg}
-            className={className}
+            classNameContainerFigure={classNameContainerFigure}
+            classNameFigure={classNameFigure}
           />
         )}
       </section>

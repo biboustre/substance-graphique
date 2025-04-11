@@ -29,7 +29,10 @@ const Home: React.FC = () => {
           text={banner.text}
           href={banner.href}
           classNameImg={index === 1 ? "w-[60%]" : index === 3 ? "" : ""} //Classe personnaliser passer en props pour chaque img de ImageSection
-          className={index === 3 ? "h-full items-end" : ""}
+          classNameContainerFigure={index === 3 ? "h-full items-end" : index === 4 ? "absolute z-0 -right-36 -bottom-36 sm:-right-60 sm:-bottom-60 md:-right-32 md:-bottom-32 lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100" : ""}
+          classNameFigure={index === 4 ? "lg:pr-0" : ""}
+          classNameContainertxtImg={index === 4 ? "items-start" : ""}
+          classNameContainerText={index === 4 ? "xl:pl-40" : ""}
         />
       ))}
       <ScrollingText
