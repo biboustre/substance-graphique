@@ -11,6 +11,8 @@ function Echantillion() {
         bgSrc={data.echantillions.banner.bgSrc}
         bgSrcMobile={data.echantillions.banner.bgSrcMobile}
         classNameBgSrc="object-center"
+        textDefilant="échantillons"
+
       />
       <AperçuPortfolio />
     </>

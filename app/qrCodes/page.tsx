@@ -27,7 +27,9 @@ function QrCode() {
       <BannerMain
         title={datas.qrCode.banner.title}
         bgSrc={datas.qrCode.banner.bgSrc}
+        bgSrcMobile={datas.qrCode.banner.bgSrcMobile}
         classNameDescription="md:items-start md:pl-20"
+        textDefilant="QR CODE"
       />
       <ConnectiviteInstantanee />
       <QuestionQrCode />

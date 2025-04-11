@@ -41,7 +41,13 @@ function MentionLégale() {
 
   return (
     <>
-    <BannerMain title="Mentions légales" bgSrc={datas.mentionsLegales.bgSrc} alt={datas.mentionsLegales.alt} />
+      <BannerMain
+        title="Mentions légales"
+        bgSrc={datas.mentionsLegales.bgSrc}
+        bgSrcMobile={datas.mentionsLegales.bgSrcMobile}
+        alt={datas.mentionsLegales.alt}
+        textDefilant="mentions légales"
+      />
       <section className="bg-black/95 text-white px-4 ">
         <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (

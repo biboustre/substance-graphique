@@ -45,7 +45,7 @@ const Carousel: React.FC<CarouselProps> = ({
     centerPadding: "30%",
     responsive: [
       {
-        breakpoint: 800,
+        breakpoint: 950,
         settings: {
           slidesToShow: 1,
           centerPadding: "0",
@@ -96,7 +96,7 @@ const Carousel: React.FC<CarouselProps> = ({
               key={index}
               text={text}
               className={`w-full text-center xl:py-10  ${className}`}
-              classNameText="text-white text-xl 2xl:text-2xl"
+              
             />
           ))}
         {children}

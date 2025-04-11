@@ -20,7 +20,9 @@ function Impression() {
       <BannerMain
         title={data.impression.banner.title}
         bgSrc={data.impression.banner.bgSrc}
+        bgSrcMobile={data.impression.banner.bgSrcMobile}
         imgSrc={data.impression.banner.imgSrc}
+        textDefilant="impression"
       />
       <SectionCitation
         style={{ backgroundImage: 'url("/images/wave ok.webp")' }}

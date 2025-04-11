@@ -1102,6 +1102,7 @@ const dataTextes = {
   },
   mentionsLegales: {
     bgSrc: "/images/illustration paralax3.webp",
+    bgSrcMobile: "/images/illustration paralax3.webp",
     alt: "image de fond mentions légales montagne",
     title: "Mentions Légales",
     categories: [

@@ -15,6 +15,7 @@ function contact() {
         bgSrcMobile={bgSrcMobile || undefined}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
+        textDefilant="contact"
       />
       <FormContact />
       <ScrollingText text="le laboratoire créatif" className="bg-black" />

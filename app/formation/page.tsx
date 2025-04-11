@@ -11,9 +11,11 @@ function Formation() {
     <>
       <BannerMain
         bgSrc={datas.formation.banner.bgSrc}
+        bgSrcMobile={datas.formation.banner.bgSrcMobile}
         title={datas.formation.banner.title}
         classNameDescription="md:items-start md:pl-20"
         classNameTitle="md:text-9xl"
+        textDefilant="Formation"
       />
       <ComingSoon />
       <PotentielProjet

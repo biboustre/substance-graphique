@@ -33,7 +33,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       if (window.innerWidth <= 768) {
         setBgSrc(bgSrcMobile);
       } else {
-        setBgSrc(bgSrcDesktop);
+        setBgSrc(bgSrcDesktop); 
       }
     };
 

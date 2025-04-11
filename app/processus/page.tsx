@@ -13,7 +13,9 @@ function processus() {
       <BannerMain
         title={datas.processus.banner.title}
         bgSrc={datas.processus.banner.bgSrc}
+        bgSrcMobile={datas.processus.banner.bgSrcMobile}
         classNameDescription="md:items-start md:pl-20"
+        textDefilant="processus"
       />
       <NosEchanges />
       <ScrollingText text="Votre texte défilant ici" className="bg-black" />

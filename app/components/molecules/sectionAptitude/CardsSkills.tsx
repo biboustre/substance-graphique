@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React, { useEffect, useRef, useState } from "react";
 
@@ -16,7 +16,28 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
   scrollPosition,
 }) => {
   const [isVisible, setIsVisible] = useState(false); // État pour suivre la visibilité
+  // const [backgroundSize, setBackgroundSize] = useState("110% 100%"); // État pour gérer la taille du background
   const cardRef = useRef<HTMLDivElement>(null);
+
+  // useEffect(() => {
+  //   const handleResize = () => {
+  //     if (window.innerWidth >= 1536) {
+  //       // Taille d'écran 2xl ou plus
+  //       setBackgroundSize("120% 100%");
+  //     } else {
+  //       // Taille d'écran inférieure à 2xl
+  //       setBackgroundSize("110% 100%");
+  //     }
+  //   };
+
+  //   // Initialisation et écoute des changements de taille d'écran
+  //   handleResize();
+  //   window.addEventListener("resize", handleResize);
+
+  //   return () => {
+  //     window.removeEventListener("resize", handleResize);
+  //   };
+  // }, []);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -50,11 +71,12 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
   return (
     <figure
       ref={cardRef}
-      className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] xl:w-[600px] xl:h-[700px] overflow-hidden"
+      className="flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] 2xl:w-[600px] 2xl:h-[700px] overflow-hidden bg-[length:110%_100%] 2xl:bg-[length:120%_100%]"
       style={{
         backgroundImage: `url(${bgSrc})`,
         backgroundPosition: `${parallaxOffset}px center`,
-        backgroundSize: "110% 100%",
+        // backgroundSize: "110% 100%",
+        // backgroundSize: backgroundSize, // Utilise la taille dynamique du background
         transition: "0.5s ease-out",
       }}
     >
@@ -69,4 +91,3 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
 };
 
 export default CardsSkills;
-
