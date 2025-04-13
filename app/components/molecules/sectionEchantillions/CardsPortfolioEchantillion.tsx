@@ -1,0 +1,83 @@
+'use client';
+
+import React from 'react';
+import Image from "next/image";
+import { motion } from "framer-motion";
+import Link from "next/link";
+import TitleMain from '../../atoms/titles/TitleMain';
+
+interface CardsPortfolioEchantillionProps {
+  src: string;
+  alt?: string;
+  title: string;
+  text: string;
+  href?: string;
+  number: number;
+  index: number; // Ajout de l'index pour alterner les positions
+}
+
+function CardsPortfolioEchantillion({
+  src,
+  alt = "",
+  title,
+  text,
+  href = "",
+  number,
+  index,
+}: CardsPortfolioEchantillionProps) {
+  // Détermine si la carte doit être alignée à gauche ou à droite
+  const isLeft = index % 2 === 0;
+
+  return (
+    <motion.figure
+      className={`relative group cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] ${
+        isLeft ? "mr-auto" : "ml-auto"
+      }`} // Aligne à gauche ou à droite
+      initial={{ opacity: 0, y: 0 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      whileHover={{ scale: 0.95 }}
+      viewport={{ once: true }}
+      transition={{
+        opacity: { duration: 2, delay: 0.5 },
+        scale: { duration: 0.4 },
+      }}
+    >
+      <Link href={href} className="size-full inline-block hover-cards">
+        <figure>
+          <Image
+            src={src}
+            alt={alt}
+            fill
+            quality={100}
+            loading="lazy"
+            className="rounded-xl object-cover duration-500 group-hover:scale-110 hover:rounded-none"
+          />
+        </figure>
+
+        {/* Figcaption avec position alternée */}
+        <figcaption
+          className={`absolute  inset-0  text-center rounded-xl hover:rounded-none flex items-center ${
+            isLeft
+              ? "right-[-45%] justify-end" // Position à gauche
+              : "left-[-40%] justify-start" // Position à droite
+          }`}
+        >
+          <div
+            className={`p-5 text-white rounded-xl ${
+              isLeft ? "text-right" : "text-left"
+            }`}
+          >
+            <span className="inline-block">{number}</span>
+            <TitleMain
+              className="text-2xl font-bold text-white"
+              title={title}
+            />
+            <p className="text-lg text-white">{text}</p>
+          </div>
+        </figcaption>
+      </Link>
+    </motion.figure>
+  );
+}
+
+export default CardsPortfolioEchantillion;

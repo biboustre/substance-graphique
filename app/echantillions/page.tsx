@@ -1,7 +1,7 @@
 import React from "react";
 import data from "@/app/data/datas";
 import BannerMain from "@/app/components/molecules/banner/BannerMain";
-import AperçuPortfolio from "../components/molecules/sectionEchantillions/AperçuPortfolio";
+import PortfolioEchantillions from "../components/molecules/sectionEchantillions/PortfolioEchantillions";
 
 function Echantillion() {
   return (
@@ -12,9 +12,8 @@ function Echantillion() {
         bgSrcMobile={data.echantillions.banner.bgSrcMobile}
         classNameBgSrc="object-center"
         textDefilant="échantillons"
-
       />
-      <AperçuPortfolio />
+      <PortfolioEchantillions />
     </>
   );
 }

@@ -11,15 +11,6 @@ const AperçuProposition: React.FC = () => {
         backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
       }
     }>
-      {/* <figure>
-        <Image
-          src={data.impression.aperçuProposition.bgSrc}
-          alt={data.impression.aperçuProposition.alt}
-          fill
-          quality={80}
-          className="object-cover"
-        />
-      </figure> */}
       <TitleMain
         className="mb-20"
         title="un aperçu de ce que nous pouvons vous proposer"

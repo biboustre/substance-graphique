@@ -1,24 +1,31 @@
 "use client";
 
+// Externes
+import React from "react";
+import datas from "./data/datas";
+// Composants internes
 import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerMain from "./components/molecules/banner/BannerMain";
 import SectionCitation from "./components/molecules/sectionsNative/SectionCitation";
 import ComportementSubstance from "./components/molecules/sectionsNative/ComportementSubstance";
 import RetourExperiences from "./components/molecules/sectionsNative/RetourExperiences";
 import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
-import datas from "./data/datas";
 import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjetNative";
 import ScrollingText from "./features/ScrollingText";
 
-const getClassNameContainerFigure = (index: number): string => {
-  switch (index) {
-    case 3:
-      return "h-full items-end";
-    case 4:
-      return "absolute z-0 -right-36 -bottom-36 sm:-right-60 sm:-bottom-60 md:-right-32 md:-bottom-32 lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100";
-    default:
-      return ""; 
-  }
+const getClassNames = (index: number) => {
+  return {
+    classNameImg: index === 1 ? "w-[60%]" : "",
+    classNameContainerFigure:
+      index === 3
+        ? "h-full items-end"
+        : index === 4
+        ? "absolute z-0 -right-36 -bottom-36 sm:-right-60 sm:-bottom-60 md:-right-32 md:-bottom-32 lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100"
+        : "",
+    classNameFigure: index === 4 ? "lg:pr-0" : "",
+    classNameContainertxtImg: index === 4 ? "items-start" : "",
+    classNameContainerText: index === 4 ? "xl:pl-40" : "",
+  };
 };
 
 const Home: React.FC = () => {
@@ -29,23 +36,22 @@ const Home: React.FC = () => {
         text={datas.home.banner.text}
         videoSrc={datas.home.banner.videoSrc}
       />
-      {datas.home.bannerSectionNative.map((banner, index) => (
-        <SectionBannerNative
-          key={banner.id}
-          bgSrcDesktop={banner.bgSrcDesktop}
-          bgSrcMobile={banner.bgSrcMobile}
-          imgSrc={banner.imgSrc}
-          title={banner.title}
-          subtitle={banner.subtitle}
-          text={banner.text}
-          href={banner.href}
-          classNameImg={index === 1 ? "w-[60%]" : index === 3 ? "" : ""} // Classe personnalisée pour chaque image
-          classNameContainerFigure={getClassNameContainerFigure(index)} 
-          classNameFigure={index === 4 ? "lg:pr-0" : ""}
-          classNameContainertxtImg={index === 4 ? "items-start" : ""}
-          classNameContainerText={index === 4 ? "xl:pl-40" : ""}
-        />
-      ))}
+      {datas.home.bannerSectionNative.map((banner, index) => {
+        const classNames = getClassNames(index); // Récupère les classes conditionnelles pour cet index
+        return (
+          <SectionBannerNative
+            key={banner.id}
+            bgSrcDesktop={banner.bgSrcDesktop}
+            bgSrcMobile={banner.bgSrcMobile}
+            imgSrc={banner.imgSrc}
+            title={banner.title}
+            subtitle={banner.subtitle}
+            text={banner.text}
+            href={banner.href}
+            {...classNames} 
+          />
+        );
+      })}
       <ScrollingText
         text="- le laboratoire substance graphique"
         className="bg-black"
