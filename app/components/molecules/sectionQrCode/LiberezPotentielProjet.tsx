@@ -52,22 +52,6 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
             onMouseLeave={() => setShowScrollingText(false)}
             className="relative w-[700px] h-[400px] overflow-hidden hover-image" // Ajout de la classe hover-image
           >
-            {/* Image */}
-            {/* <figure
-              className={`absolute inset-0 w-full h-full transition-all duration-500 ease-in-out transform ${
-                showScrollingText ? "opacity-0 scale-90" : "opacity-100 scale-100"
-              }`}
-            >
-              <Image
-                src={data.qrCode.liberezPotentielProjet.imgSrc}
-                alt="LiberezPotentielProjet"
-                width={700}
-                height={600}
-                loading="lazy"
-                quality={80}
-                className="w-full h-full object-cover "
-              />
-            </figure> */}
             <section className="text-center flex flex-col items-center justify-center h-full gap-7">
               <TitleMain
                 title={data.qrCode.liberezPotentielProjet.title}

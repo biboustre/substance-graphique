@@ -6,6 +6,7 @@ import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
 import Link from "next/link";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
+import ScrollingText from "@/app/features/ScrollingText";
 
 function NosEchanges() {
   return (
@@ -82,6 +83,8 @@ function NosEchanges() {
         loading="lazy"
         className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
       />
+      <ScrollingText text=" - le laboratoire créatif" className="" />
+
     </SlideUpReveal>
   );
 }

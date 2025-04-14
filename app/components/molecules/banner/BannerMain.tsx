@@ -204,7 +204,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
       <motion.section
         className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-black text-center`}
       >
-        {title && <TextAnimation />}
+        {title && <TextAnimation text={title}  />}
         {text && (
           <p className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
             {text}

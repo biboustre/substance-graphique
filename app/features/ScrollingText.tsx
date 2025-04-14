@@ -9,6 +9,7 @@ interface ScrollingTextProps {
   className?: string;
   classNameText?: string;
   direction?: "left" | "right";
+  speed?: number;
 }
 
 const ScrollingText: React.FC<ScrollingTextProps> = ({
@@ -17,6 +18,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   className,
   classNameText,
   direction = "left",
+  speed = 250, // Vitesse par défaut
 }) => {
   const controls = useAnimation();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -27,11 +29,11 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
       x: animation,
       transition: {
         repeat: Infinity,
-        duration: 590,
+        duration: speed, // Utilisation de la prop `speed` pour ajuster la durée
         ease: "linear",
       },
     });
-  }, [controls, direction]);
+  }, [controls, direction, speed]);
 
   return (
     <section

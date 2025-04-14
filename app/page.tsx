@@ -55,11 +55,13 @@ const Home: React.FC = () => {
       <ScrollingText
         text="- le laboratoire substance graphique"
         className="bg-black"
+        speed={450}
       />
       <ScrollingText
         text="- le laboratoire substance graphique"
         className="bg-black"
         direction="right"
+        speed={450}
       />
       <SectionCitation
         text={datas.home.citation.text}

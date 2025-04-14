@@ -18,7 +18,7 @@ function contact() {
         textDefilant="contact"
       />
       <FormContact />
-      <ScrollingText text="le laboratoire créatif" className="bg-black" />
+      <ScrollingText text=" - le laboratoire créatif" className="bg-black" speed={450} />
     </>
   );
 }
