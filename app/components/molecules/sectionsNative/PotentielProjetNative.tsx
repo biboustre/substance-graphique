@@ -143,10 +143,10 @@ PotentielProjetNativeProps) {
 
   const bgSrc2 = "/images/illustration-paralax-2.webp";
   const bgSrc = "/images/illustration-paralax3.webp";
-  const imgSrc = "/images/illustration-paralax-1.5.webp";
+  const imgSrc = "/images/New-images-&-mobile/boule-substance.webp";
 
   const variants = {
-    initial: { opacity: 0, y: 500 },
+    initial: { opacity: 0, y: 200 },
     animate: { opacity: 1, y: 0 },
   };
 
@@ -243,7 +243,7 @@ PotentielProjetNativeProps) {
         initial="initial"
         animate={isImgInView ? "animate" : "initial"}
         variants={variants}
-        className="absolute -bottom-5 w-full flex justify-center z-20"
+        className="absolute bottom-10 w-full flex justify-center z-20"
         transition={{ type: "spring", stiffness: 50, damping: 20, delay: 1.0 }}
       >
         {/* il faut redecouper l'image correctement (rasé les bors car sinon le lien n'est pas cliquable) */}
@@ -254,7 +254,7 @@ PotentielProjetNativeProps) {
           loading="lazy"
           width={1000}
           height={1000}
-          className="h-[1000px] w-[1000px]"
+          className="h-[250px] w-[350px]"
         />
       </motion.figure>
     </section>

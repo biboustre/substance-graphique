@@ -351,7 +351,7 @@ const dataTextes = {
       title: "l'impression réinventée",
       bgSrc: "/images/native/impression-background.webp",
       bgSrcMobile:
-        "/images/New-images-&-mobile/baniere-mobile-page-imprim.webp",
+        "/images/New-images-&-mobile/bannieres-mobile/banier-mobile-impression.webp",
       imgSrc: "/images/native/eclaboussure-impression.webp",
     },
     citation: {
@@ -498,7 +498,7 @@ const dataTextes = {
       title: "CONTACT",
       bgSrc: "/images/contact/baniere contact.webp",
       bgSrcMobile:
-        "/images/New-images-&-mobile/baniere-mobile-page-contact.webp",
+        "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-contact.webp",
       imgSrc: "/images/native/contact.webp",
     },
     contactForm: {
@@ -535,7 +535,7 @@ const dataTextes = {
     banner: {
       title: "PROCESSUS",
       bgSrc: "/images/processus/baniere processus.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/baniere-mob-page-process.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-processus.webp",
     },
     nosEchanges: {
       bgSrc: "/images/wave ok.webp",
@@ -561,7 +561,7 @@ const dataTextes = {
     banner: {
       title: "QR CODE",
       bgSrc: "/images/QR/banniere qr.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/banier-mob-page-QR.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-QR.webp",
     },
     connectiviteInstantanee: {
       title: "découvrez la puissance de la connectivité instantanée",
@@ -958,7 +958,7 @@ const dataTextes = {
       title: "ÉCHANTILLON",
       bgSrc: "/images/native/banniere echantillons.webp",
       bgSrcMobile:
-        "/images/New-images-&-mobile/baniere-mobile-page-echantillons.webp",
+        "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-echantillons.webp",
     },
     title: "Découvrez notre portfolio",
     contentCards: [
@@ -1101,7 +1101,7 @@ const dataTextes = {
   formation: {
     banner: {
       bgSrc: "/images/baniere-formation.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/baier-mobile-page-forma.webp",
+      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-formation.webp",
       title: "Formations",
     },
     comingSoon: {
