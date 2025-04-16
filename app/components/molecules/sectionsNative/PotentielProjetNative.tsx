@@ -25,7 +25,7 @@ PotentielProjetNativeProps) {
 
   useScrollAnimation(sectionRef, controls);
 
-  const bgSrc2 = "/images/illustration-paralax-2.webp";
+  const bgSrc2 = "/images/background-immeuble.webp";
   const bgSrc = "/images/illustration-paralax3.webp";
   const imgSrc = "/images/New-images-&-mobile/boule-substance.webp";
 

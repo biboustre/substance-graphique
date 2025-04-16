@@ -11,13 +11,12 @@ interface FooterProps {
 
 export default function Footer({ className, classNameContent, classNameTexts }: FooterProps) {
   return (
-    <footer className={`${className} h-[400px] relative  bg-gradient-to-b from-black `}>
+    <footer className={`${className} h-[400px] relative  bg-gradient-to-b from-black`}>
       <Image
-        src="/images/background-footer.webp"
+        src="/images/background-footer-2.webp"
         alt="Logo"
-        width={100}
-        height={100}
-        className="size-full"
+       fill
+        className="object-cover -z-10"
         quality={100}
         loading="lazy"
       />
