@@ -623,7 +623,7 @@ const dataTextes = {
       {
         id: 2,
         title: "qr réseaux",
-        imgSrc: "/images/QR/qr reseux.webp",
+        imgSrc: "/images/QR/QR-reseaux.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Regroupez tous vos réseaux sociaux. ",
@@ -683,7 +683,7 @@ const dataTextes = {
       {
         id: 8,
         title: "wifi",
-        imgSrc: "/images/QR/qr wifi.webp",
+        imgSrc: "/images/QR/QR-wifi.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Connexion rapide et intuitive. ",
@@ -1111,7 +1111,7 @@ const dataTextes = {
       srcSubstance: "/images/logo SGste.webp",
       elementsEparpillés: {
         // src: "/images/forma-elements.webp",
-        src: "/images/formation/forma-elements.webp",
+        src: "/images/forma-elements.webp",
       },
     },
   },

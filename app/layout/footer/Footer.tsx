@@ -9,13 +9,19 @@ interface FooterProps {
   classNameTexts?: string;
 }
 
-export default function Footer({ className, classNameContent, classNameTexts }: FooterProps) {
+export default function Footer({
+  className,
+  classNameContent,
+  classNameTexts,
+}: FooterProps) {
   return (
-    <footer className={`${className} h-[400px] relative  bg-gradient-to-b from-black`}>
+    <footer
+      className={`${className} h-[400px] relative  bg-gradient-to-b from-black`}
+    >
       <Image
         src="/images/background-footer-2.webp"
         alt="Logo"
-       fill
+        fill
         className="object-cover -z-10"
         quality={100}
         loading="lazy"
@@ -23,7 +29,9 @@ export default function Footer({ className, classNameContent, classNameTexts }: 
       <section
         className={`absolute inset-0 w-full h-full flex flex-col justify-center gap-10 items-center text-white  ${classNameContent}`}
       >
-        <section className={`flex flex-col gap-10 items-center justify-center ${classNameTexts} `}>
+        <section
+          className={`flex flex-col gap-10 items-center justify-center ${classNameTexts} `}
+        >
           <h2 className="2xl:text-2xl">Copyright 2024 Subtance Graphique </h2>
           <Link href="" className="2xl:text-2xl">
             Mention Légales
@@ -38,4 +46,4 @@ export default function Footer({ className, classNameContent, classNameTexts }: 
       </section>
     </footer>
   );
-};
+}
