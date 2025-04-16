@@ -1,107 +1,3 @@
-// "use client";
-
-// import React, { useEffect, useRef } from "react";
-// import { motion, useAnimation } from "framer-motion";
-// import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
-// import Image from "next/image";
-// import ImageSection from "../sectionsNative/sectionBannerNative/ImageSection";
-// import ButtonCircle from "@/app/features/ButtonCircle";
-// import TitleBannerMain from "../../atoms/titles/TitleBannerMain";
-
-// interface BannerMainProps {
-//   bgSrc?: string;
-//   alt?: string
-//   imgSrc?: string;
-//   title?: string;
-//   text?: string;
-//   videoSrc?: string;
-//   classNameDescription?: string;
-//   classNameTitle?: string;
-//   classNameBgSrc?: string;
-//   setBannerRef?: (ref: HTMLDivElement | null) => void;
-// }
-
-// const BannerMain: React.FC<BannerMainProps> = ({
-//   bgSrc = "",
-//   alt = "",
-//   imgSrc = "",
-//   title,
-//   text = "",
-//   classNameDescription = "",
-//   classNameTitle = "",
-//   videoSrc = "",
-//   classNameBgSrc = "",
-//   setBannerRef,
-// }) => {
-
-//   const controls = useAnimation();
-//   const sectionRef = useRef<HTMLDivElement>(null);
-
-//   useEffect(() => {
-//     controls.start({
-//       y: 0,
-//       transition: {
-//         type: "spring",
-//         stiffness: 50,
-//         damping: 20,
-//       },
-//     });
-//   }, [controls]);
-
-//   useScrollAnimation(sectionRef, controls);
-
-//   useEffect(() => {
-//     if (setBannerRef) {
-//       setBannerRef(sectionRef.current);
-//     }
-//   }, [setBannerRef]);
-
-//   return (
-//       <section className="relative h-screen w-full bg-gradient-to-t from-black to-transparent">
-//         {videoSrc ? (
-//           <video
-//             autoPlay
-//             loop
-//             muted
-//             playsInline
-//             className="size-full sm:object-cover"
-//           >
-//             <source src={videoSrc} type="video/mp4" />
-//           </video>
-//         ) : (
-//           <figure>
-//             <Image
-//               src={bgSrc}
-//               alt={alt}
-//               fill
-//               quality={80}
-//               className={`z-0  w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
-//               priority
-//             />
-//           </figure>
-//         )}
-//         <figure className="absolute -bottom-72 -right-64 w-[900px] h-[900px] z-0 ">
-//           {imgSrc && <ImageSection imgSrc={imgSrc} altText="Image" />}
-//         </figure>
-//         <motion.section
-//           className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-white text-center`}
-//         >
-//           <TitleBannerMain title={title} className={classNameTitle} />
-//           {text && (
-//             <p className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
-//               {text}
-//             </p>
-//           )}
-//         </motion.section>
-//         <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>
-//         <ButtonCircle />
-//       </section>
-//   );
-// };
-
-// export default BannerMain;
-
-
 "use client";
 
 import React, { useEffect, useRef } from "react";
@@ -109,6 +5,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import ButtonCircle from "@/app/features/ButtonCircle";
 import TextAnimation from "@/app/features/TextAnimation";
+import { usePathname } from "next/navigation";
 
 interface BannerMainProps {
   bgSrc?: string;
@@ -122,6 +19,8 @@ interface BannerMainProps {
   classNameTitle?: string;
   classNameBgSrc?: string;
   textDefilant?: string;
+  children?: React.ReactNode;
+  classNameContainer?: string;
   setBannerRef?: (ref: HTMLDivElement | null) => void;
 }
 
@@ -137,7 +36,11 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameBgSrc = "",
   textDefilant = "",
   setBannerRef,
+  children,
+  classNameContainer = "",
 }) => {
+  const pathname = usePathname();
+  const isNative = pathname === "/"; // Vérification si le chemin est "/native"
   const sectionRef = useRef<HTMLDivElement>(null);
 
   // Utilisation de Framer Motion pour suivre le défilement
@@ -158,7 +61,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   return (
     <section
       ref={sectionRef}
-      className="relative h-screen w-full bg-gradient-to-t from-black to-transparent overflow-hidden"
+      className={`relative h-screen w-full bg-gradient-to-t from-black to-transparent overflow-hidden ${classNameContainer}`}
     >
       {/* Image ou vidéo de fond */}
       {videoSrc ? (
@@ -167,28 +70,34 @@ const BannerMain: React.FC<BannerMainProps> = ({
           loop
           muted
           playsInline
-          className="size-full sm:object-cover"
+          className="size-full object-cover"
         >
           <source src={videoSrc} type="video/mp4" />
         </video>
       ) : (
         <figure>
-          <Image
-            src={bgSrc}
-            alt={alt}
-            fill
-            quality={100}
-            className={`hidden sm:block z-0 w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
-            priority
-          />
-          <Image
-            src={bgSrcMobile}
-            alt={alt}
-            fill
-            quality={100}
-            className={`sm:hidden z-0 w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
-            priority
-          />
+          {/* Image de fond desktop */}
+          {bgSrc && (
+            <Image
+              src={bgSrc}
+              alt={alt}
+              fill
+              quality={100}
+              className={`hidden sm:block z-0 w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
+              priority
+            />
+          )}
+          {/* Image de fond mobile */}
+          {bgSrcMobile && (
+            <Image
+              src={bgSrcMobile}
+              alt={alt}
+              fill
+              quality={100}
+              className={`sm:hidden z-0 w-full h-[100vh] lg:object-right ${classNameBgSrc}`}
+              priority
+            />
+          )}
         </figure>
       )}
 
@@ -200,15 +109,26 @@ const BannerMain: React.FC<BannerMainProps> = ({
         {textDefilant}
       </motion.p>
 
-      {/* Contenu principal */}
+      {/* Titre principal */}
       <motion.section
-        className={`${classNameDescription} absolute inset-0 flex flex-col items-center justify-center z-10 text-black text-center`}
+        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col items-center justify-center text-center `}
       >
-        {title && <TextAnimation text={title}  />}
+        {title && (
+          <TextAnimation
+            text={title}
+            className={` sm:text-[60px] text-white break-words whitespace-normal ${
+              !isNative ? "text-5xl 2xl:text-9xl" : "text-4xl max-w-[700px] 2xl:text-7xl 2xl:max-w-[800px]"
+            }`}
+          />
+        )}
         {text && (
-          <p className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
-            {text}
-          </p>
+          // <p className="text-5xl 2xl:text-6xl mt-4 uppercase font-bigNoodle tracking-wider text-pink-300">
+          //   {text}
+          // </p>
+          <TextAnimation
+            text={text}
+            className="text-2xl md:text-[50px] mt-4 uppercase font-bigNoodle tracking-wider text-pink-300"
+          />
         )}
       </motion.section>
 
@@ -216,6 +136,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
       <div className="absolute bottom-0 left-0 w-full h-80 bg-gradient-to-t from-black to-transparent"></div>
 
       <ButtonCircle />
+      {children}
     </section>
   );
 };

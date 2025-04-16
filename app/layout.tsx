@@ -9,7 +9,7 @@ import { CursorProvider } from "./contexts/CursorContext";
 
 // const bigNoodleTitling = localFont({
 //   src: "../public/fonts/big_noodle_titling.ttf",
-//   display: "swap", 
+//   display: "swap",
 // });
 
 export const metadata: Metadata = {
@@ -26,15 +26,15 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body className="h-auto bg-black/90 relative">
-        {/* <GlobalLoading> */}
-        <CursorProvider>
-          <CursorCircle />
+          {/* <GlobalLoading> */}
+          <CursorProvider>
+            <CursorCircle />
             <Header />
             <main className={`overflow-hidden`}>{children}</main>
             <ClientFooter />
             <ScrollToTopButton />
-        </CursorProvider>
-        {/* </GlobalLoading> */}
+          </CursorProvider>
+          {/* </GlobalLoading> */}
       </body>
     </html>
   );

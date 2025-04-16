@@ -32,6 +32,7 @@ const CursorCircle: React.FC = () => {
           isHoveringLink: true,
           cursorImage: "/images/sssb.webp",
           size: 90,
+          
         }));
       } else if (target.closest(".hover-image")) {
         setCursorStyle((prev) => ({
@@ -39,6 +40,7 @@ const CursorCircle: React.FC = () => {
           isHoveringLink: true,
           cursorImage: "/images/contact-S.webp",
           size: 300,
+          // border: "none",
         }));
       } else if (target.closest(".hover-cards")) {
         setCursorStyle((prev) => ({
@@ -46,6 +48,7 @@ const CursorCircle: React.FC = () => {
           isHoveringLink: true,
           cursorImage: "/images/sssb.webp",
           size: 100,
+          
         }));
       }
     };
@@ -130,6 +133,7 @@ const CursorCircle: React.FC = () => {
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundColor: cursorStyle.cursorImage ? "transparent" : "",
+        // border: cursorStyle.border || "2px solid black", // Ajout d'une bordure par défaut
       }}
       onClick={handleClick} // Réinitialise le curseur au clic
     />

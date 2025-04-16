@@ -19,6 +19,9 @@ const ScrollToTopButton: React.FC = () => {
         width={64}
         height={64}
         className="mr-2 w-[64px] h-[70px]"
+        style={{ width: "auto", height: "auto" }} // Maintient le ratio d'aspect
+        loading="lazy"
+        quality={100}
       />
     </button>
   );

@@ -42,21 +42,23 @@ const Header: React.FC = () => {
         <Link href="/" onClick={closeMenu}>
           <figure className="flex items-center gap-3 h-auto w-auto">
             <Image
-              src="/images/logo/logo.webp"
+              src="/images/logo.webp"
               alt="logo"
               width={40}
               height={40}
               quality={100}
-              className="z-30"
+              className="z-30 h-40 w-40"
+              style={{ width: "auto", height: "auto" }}
               priority
             />
             {!isAptitudesPage && isImageVisible && (
               <Image
-                src="/images/logo/img-substance.webp"
+                src="/images/img-substance.webp"
                 alt="logo"
                 width={140}
                 height={90}
-                className="hidden md:block transition-opacity duration-300 h-auto w-auto"
+                className="hidden md:block transition-opacity duration-300"
+                style={{ width: "auto", height: "auto" }}
                 priority
               />
             )}

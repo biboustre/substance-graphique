@@ -1,7 +1,11 @@
+'use client';
+
 import React from "react";
 import ScrollingText from "../features/ScrollingText";
 import datas from "../data/datas";
 import BannerMain from "../components/molecules/banner/BannerMain";
+import Image from "next/image";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 interface SectionMentionProps {
   title: string;
@@ -39,15 +43,33 @@ function MentionLégale() {
     );
   };
 
+  // Utilisation de Framer Motion pour suivre le défilement
+  const { scrollYProgress } = useScroll(); // Suivre le défilement vertical
+  const yTransform = useTransform(scrollYProgress, [0, 1], ["-10%", "-300%"]); // Transformation verticale
+
   return (
     <>
       <BannerMain
         title="Mentions légales"
-        bgSrc={datas.mentionsLegales.bgSrc}
-        bgSrcMobile={datas.mentionsLegales.bgSrcMobile}
-        alt={datas.mentionsLegales.alt}
         textDefilant="mentions légales"
-      />
+        classNameBgSrc=""
+        classNameContainer="flex justify-center items-end"
+      >
+        {/* Image qui suit le scroll vertical */}
+        <motion.figure
+          className="absolute w-auto  top-1/2 md:left-1/2  opacity-80"
+          style={{ y: yTransform }} // Appliquer la transformation verticale
+        >
+          <Image
+            src="/images/mentions-legales.webp"
+            alt="Mentions légales"
+            width={300}
+            height={300}
+            className="w-[320px] md:w-[500px] md:h-[600px] 2xl:w-[700px] 2xl:h-[900px]"
+            priority
+          />
+        </motion.figure>
+      </BannerMain>
       <section className="bg-black/95 text-white px-4 ">
         <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (
