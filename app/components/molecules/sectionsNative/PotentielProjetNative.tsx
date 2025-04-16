@@ -217,7 +217,7 @@ PotentielProjetNativeProps) {
       )}
 
       {/* Texte et bouton */}
-      <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-50 font-bigNoodle pb-36">
+      <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-20 font-bigNoodle pb-36">
         <h1 className="uppercase text-white text-5xl xl:text-[70px] max-w-[800px] text-center">
           {text}
         </h1>

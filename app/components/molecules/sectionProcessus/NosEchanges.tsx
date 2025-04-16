@@ -1,24 +1,19 @@
-'use client';
+"use client";
 
 import React from "react";
 import Image from "next/image";
 import data from "@/app/data/datas";
 import SubtitleMain from "../../atoms/SubtitleMain";
-import Link from "next/link";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 import ScrollingText from "@/app/features/ScrollingText";
+import Btn from "../../atoms/buttons/Btn";
 
 function NosEchanges() {
   return (
-    <SlideUpReveal className="h-auto relative -z-20 py-32 parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
-      {/* <Image
-        src={data.processus.nosEchanges.bgSrc}
-        alt="Background Image"
-        fill
-        quality={80}
-        loading="lazy"
-        className="-z-10  object-cover"
-      /> */}
+    <SlideUpReveal
+      className="h-auto relative pt-32  parallaxe2"
+      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+    >
       <section className=" text-white flex flex-col items-center gap-32">
         <section className="md:px-20">
           <section className="py-10 border-t-2 w-[90%]">
@@ -62,29 +57,34 @@ function NosEchanges() {
           </section>
         </section>
 
-        <section className="flex flex-col items-center gap-10">
+        <section className="flex flex-col items-center gap-10 pb-20">
           <SubtitleMain
             subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la
             prise en charge de votre projet"
             className="text-center w-[65%]"
           />
 
-          <Link href="/PDF/Processus.pdf" download className="text-white border px-4 py-2 rounded-full text-4xl">
+          <Btn
+            href="/PDF/Processus.pdf"
+            className="px-4 py-3 border-2 cursor-pointer text-center text-white uppercase text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
+          >
             Download
-          </Link>
+          </Btn>
         </section>
       </section>
-      <Image
-        src={data.processus.nosEchanges.imgSrc}
-        alt="Background Image"
-        width={600}
-        height={600}
-        quality={80}
-        loading="lazy"
-        className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
-      />
-      <ScrollingText text=" - le laboratoire créatif" className="" />
+      <figure>
+        <Image
+          src={data.processus.nosEchanges.imgSrc}
+          alt="Background Image"
+          width={600}
+          height={600}
+          quality={80}
+          loading="lazy"
+          className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
+        />
+      </figure>
 
+      <ScrollingText text=" - le laboratoire créatif" className="" />
     </SlideUpReveal>
   );
 }

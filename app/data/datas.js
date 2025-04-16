@@ -1110,7 +1110,8 @@ const dataTextes = {
       alt: "image coming soon",
       srcSubstance: "/images/logo SGste.webp",
       elementsEparpillés: {
-        src: "/images/forma-elements.webp",
+        // src: "/images/forma-elements.webp",
+        src: "/images/formation/forma-elements.webp",
       },
     },
   },

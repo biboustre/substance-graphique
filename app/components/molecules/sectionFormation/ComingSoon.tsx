@@ -33,16 +33,16 @@ function ComingSoon() {
       <Image
         src={datas.formation.comingSoon.srcSubstance}
         alt=""
-        width={350}
+        width={200}
         height={350}
         className="mx-auto pb-20"
       />
       <SlideUpReveal
-        className="h-[950px] flex flex-col items-center justify-center"
+        className="h-[60vh] sm:h-[80vh] md:h-[1000px] flex flex-col items-center justify-center"
         classNameImg=""
         src={datas.formation.comingSoon.bgSrc}
         alt={datas.formation.comingSoon.alt}
-        classNameMain="-ml-9  w-[110%] flex justify-center items-center overflow-visible relative lg:-ml-5"
+        classNameMain="-ml-9 w-[140%]  md:w-[120%] flex justify-center items-center overflow-visible relative lg:-ml-5"
       >
         <figure ref={imageRef} className=" w-full h-full">
           <Image
