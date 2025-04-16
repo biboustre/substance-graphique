@@ -8,59 +8,58 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 import ScrollingText from "@/app/features/ScrollingText";
 import Btn from "../../atoms/buttons/Btn";
 
+export function SubtitleNosEchanges({ text }: { text: string }) {
+  return <h2 className="text-2xl 2xl:text-3xl font-bold">{text}</h2>;
+}
+
 function NosEchanges() {
+  // Tableau des données pour les étapes
+  const echanges = [
+    {
+      title: "1. La rencontre, l'échange, et l'assimilation du brief.",
+      description:
+        "C'est ici que l'analyse commence, où vos idées prennent vie dans notre laboratoire créatif.",
+    },
+    {
+      title: "2. La réflexion créative et l'élaboration du moodboard",
+      description:
+        "C'est à cette étape où nous façonnons un univers unique pour votre marque. Chaque élément est minutieusement choisi pour créer une expérience visuelle captivante.",
+    },
+    {
+      title: "3. Les propositions et les échanges s'intensifient.",
+      description:
+        "C'est une véritable collaboration humaine et professionnelle, où chaque aspect de votre projet est méticuleusement peaufiné pour répondre à vos attentes.",
+    },
+    {
+      title: "4. La validation de notre travail, la livraison du projet.",
+      description:
+        "Notre objectif ultime : votre satisfaction totale. Dans notre laboratoire créatif, votre succès est notre plus grande récompense.",
+    },
+  ];
+
   return (
     <SlideUpReveal
       className="h-auto relative pt-32  parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <section className=" text-white flex flex-col items-center gap-32 ">
-        <section className="md:px-20 text-center md:text-start flex flex-col items-center sm:items-start ">
-          <section className="py-10 border-t-2 w-[90%] mx-auto">
-            <h2 className="text-2xl font-bold">
-              1. La rencontre, l&apos;échange, et l&apos;assimilation du brief.
-            </h2>
-            <p>
-              C&apos;est ici que l&apos;analyse commence, où vos idées prennent
-              vie dans notre laboratoire créatif.
-            </p>
-          </section>
-          <section className="py-10 border-t-2 w-[90%] mx-auto">
-            <h2 className="text-2xl font-bold">
-              2. La réflexion créative et l&apos;élaboration du moodboard{" "}
-            </h2>
-            <p>
-              C&apos;est à cette étape où nous façonnons un univers unique pour
-              votre marque. Chaque élément est minutieusement choisi pour créer
-              une expérience visuelle captivante.
-            </p>
-          </section>
-          <section className="py-10 border-t-2 w-[90%] mx-auto">
-            <h2 className="text-2xl font-bold">
-              3. Les propositions et les échanges s&apos;intensifient.
-            </h2>
-            <p>
-              C&apos;est une véritable collaboration humaine et professionnelle,
-              où chaque aspect de votre projet est méticuleusement peaufiné pour
-              répondre à vos attentes.
-            </p>
-          </section>
-          <section className="py-10 border-t-2 w-[90%] mx-auto">
-            <h2 className="text-2xl font-bold">
-              4. La validation de notre travail, la livraison du projet.
-            </h2>
-            <p>
-              Notre objectif ultime : votre satisfaction totale. Dans notre
-              laboratoire créatif, votre succès est notre plus grande
-              récompense.
-            </p>
-          </section>
+      <section className="text-white flex flex-col items-center gap-32">
+        {/* Mapping sur les étapes */}
+        <section className="md:px-20 text-center md:text-start flex flex-col items-center sm:items-start">
+          {echanges.map((step, index) => (
+            <section
+              key={index}
+              className="py-10 border-t-2 w-[90%] mx-auto"
+            >
+              <SubtitleNosEchanges text={step.title} />
+              <p className="2xl:text-xl">{step.description}</p>
+            </section>
+          ))}
         </section>
 
+        {/* Section de téléchargement */}
         <section className="flex flex-col items-center gap-10 pb-20">
           <SubtitleMain
-            subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la
-            prise en charge de votre projet"
+            subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la prise en charge de votre projet"
             className="text-center w-[65%]"
           />
 
@@ -72,6 +71,8 @@ function NosEchanges() {
           </Btn>
         </section>
       </section>
+
+      {/* Image de fond */}
       <figure>
         <Image
           src={data.processus.nosEchanges.imgSrc}

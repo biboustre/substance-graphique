@@ -8,7 +8,7 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function ConnectiviteInstantanee() {
   return (
-    <section className="h-auto relative 2xl:h-[90vh]">
+    <section className="h-auto relative 2xl:h-auto">
       <video
         autoPlay
         loop
@@ -21,7 +21,7 @@ function ConnectiviteInstantanee() {
           type="video/mp4"
         />
       </video>
-      <SlideUpReveal className="md:w-3/5 h-auto py-32 px-2 md:px-0 md:mx-auto text-white flex flex-col items-center justify-center gap-10 ">
+      <SlideUpReveal className="md:w-3/5 h-auto py-32 px-2 md:px-0 md:mx-auto text-white flex flex-col items-center justify-center gap-10 2xl: py-60">
         <TitleMain
           title={data.qrCode.connectiviteInstantanee.title}
           className=""

@@ -20,11 +20,11 @@ const getClassNames = (index: number) => {
       index === 3
         ? "h-full items-end"
         : index === 4
-        ? "absolute z-0 -right-36 -bottom-36 sm:-right-60 sm:-bottom-60 md:-right-32 md:-bottom-32 lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100"
+        ? "opacity-90 md:opacity-100"
         : "",
-    classNameFigure: index === 4 ? "lg:pr-0" : "",
-    classNameContainertxtImg: index === 4 ? "items-start" : "",
-    classNameContainerText: index === 4 ? "xl:pl-40" : "",
+    classNameFigure: index === 4 ? " absolute z-0 -right-36 -bottom-36  lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100" : "",
+    classNameContainertxtImg: index === 4 ? "" : "",
+    classNameContainerText: index === 4 ? "" : "",
   };
 };
 
@@ -66,7 +66,7 @@ const Home: React.FC = () => {
       <SectionCitation
         text={datas.home.citation.text}
         classNameMain="bg-black"
-        classNameText="text-2xl md:text-3xl md:w-[55vw] sm:text-2xl md:text-3xl lg:w-[40vw] max-w-[900px] 2xl:text-5xl 2xl:py-10"
+        classNameText="text-2xl md:text-3xl md:w-[55vw] sm:text-2xl md:text-3xl lg:w-[40vw] max-w-[900px] 2xl:py-10"
       />
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />

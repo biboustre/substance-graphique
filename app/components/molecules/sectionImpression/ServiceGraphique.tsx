@@ -10,7 +10,7 @@ function ServiceGraphique() {
       text={data.impression.serviceGraphique.text}
       src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
-      classNameText="max-w-[1100px] md:text-3xl px-3 xl:text-2xl"
+      classNameText="max-w-[1100px] md:text-3xl px-3 "
       classNameMain="2xl:h-[50vh] flex justify-center items-center"
     >
       <section>

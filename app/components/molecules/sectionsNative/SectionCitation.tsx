@@ -59,13 +59,13 @@ function SectionCitation({
           text.map((line, index) => (
             <p
               key={index}
-              className={`text-white text-2xl font-semibold   ${classNameText}`}
+              className={`text-white text-2xl 2xl:4xl font-semibold   ${classNameText}`}
             >
               {line}
             </p>
           ))
         ) : (
-          <p className={`text-white text-2xl font-semibold   ${classNameText}`}>
+          <p className={`text-white text-2xl 2xl:4xl font-semibold   ${classNameText}`}>
             {text}
           </p>
         )}

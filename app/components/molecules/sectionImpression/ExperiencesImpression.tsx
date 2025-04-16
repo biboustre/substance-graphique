@@ -49,7 +49,7 @@ const InfoSection: React.FC<InfoProps> = ({ number, text, index }) => {
         {currentNumber}
         {index === 0 && <span className="text-white"> ans</span>}
       </motion.h1>
-      <p className="md:text-[18px] max-w-[180px] text-violet-300 tracking-widest font-semibold 2xl:text-[22px] text-center">
+      <p className="md:text-[18px] max-w-[250px] text-violet-300 tracking-widest font-semibold 2xl:text-[22px] text-center">
         {text}
       </p>
     </section>

@@ -27,11 +27,11 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       case 0:
       case 3:
       case 4:
-        return "h-[300px] w-full md:h-[30vw] md:w-[45vw] max-w-[800px] max-h-[511px]";
+        return "h-[300px] w-full md:h-[30vw] md:w-[45vw] max-w-[1240px] max-h-[5745px]";
       case 1:
       case 2:
       case 5:
-        return "h-[350px] w-full md:h-[20vw] md:w-[35vw]  md:mx-auto max-w-[550px] max-h-[337px]";
+        return "h-[350px] w-full md:h-[20vw] md:w-[35vw]  md:mx-auto max-w-[857px] max-h-[714px]";
       case 6:
         return "h-[300px] w-full max-w-[840px] max-h-[510px] md:h-[30vw] md:w-[45vw] md:col-span-2 md:justify-self-center";
       default:

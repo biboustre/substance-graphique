@@ -26,9 +26,9 @@ function TheSolution() {
             title={data.impression.solution.title}
             className="text-fuchsia-300 md:text-[75px] lg:text-[90px]"
           />
-          <p className="text-center py-20 font-bold text-xl px-2 md:px-0">
+          <h3 className="text-center py-20 font-bold text-xl px-2 md:px-0 2xl:text-4xl">
             {data.impression.solution.text}
-          </p>
+          </h3>
         </section>
 
         <section className="sm:px-10">
