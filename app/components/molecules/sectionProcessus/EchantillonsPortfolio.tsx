@@ -13,15 +13,6 @@ function EchantillonsPortfolio() {
           "url('/images/native/background echantillons portfolio.webp')",
       }}
     >
-      {/* <Image
-        src={data.processus.echantillonPortfolio.bgSrc}
-        alt="Liberez votre potentiel"
-        style={{ objectFit: "cover" }}
-        fill
-        quality={80}
-        loading="lazy"
-        className="-z-10 absolute"
-      /> */}
       <section className="flex flex-col items-center pt-20 pb-28 gap-14 h-full text-white md:px-32">
         <section className="flex flex-col items-center">
           <TitleMain
@@ -30,7 +21,7 @@ function EchantillonsPortfolio() {
           />
           <h2 className="font-bigNoodle text-5xl">PORTFOLIO</h2>
         </section>
-        <p className="text-xl md:text-3xl 2xl:text-4xl font-semibold text-center">
+        <p className="text-2xl md:text-3xl 2xl:text-4xl font-semibold text-center px-2 sm:px-0">
           {data.processus.echantillonPortfolio.text}
         </p>
         <Btn

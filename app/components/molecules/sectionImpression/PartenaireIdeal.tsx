@@ -11,7 +11,7 @@ function PartenaireIdeal() {
       // src={dataTextes.impression.partenaireIdeal.src}
       text={dataTextes.impression.partenaireIdeal.text}
       classNameMain="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent parallaxe2"
-      classNameText=" md:px-5 tracking-tight lg:text-2xl 2xl:text-2xl max-w-[900px] 2xl:max-w-[1100px] "
+      classNameText="px-2 md:px-5 tracking-tight md:text-3xl 2xl:text-2xl max-w-[900px] 2xl:max-w-[1100px] "
       classNameHr="hidden"
     >
       <Btn

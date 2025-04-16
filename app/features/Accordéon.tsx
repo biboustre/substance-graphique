@@ -34,7 +34,7 @@ const Accordéon: React.FC<AccordionProps> = ({
 
   return (
     <section className={`relative pl-2 ${className}`}>
-      <section className="flex justify-between items-center">
+      <section className="flex justify-between items-center pl-2 sm:pl-0">
         <h2 className={`text-2xl md:text-[27px] 2xl:text-[30px] font-bold w-[80%] ${classNameTitle}`}>{title}</h2>
         <button
         className=" px-4 sm:px-0 pt-4  text-xl font-bold text-white"
@@ -44,12 +44,12 @@ const Accordéon: React.FC<AccordionProps> = ({
       </button>
       </section>
       
-      {text && <p className="pb-8 text-white sm:px-0 md:text-[18px] w-[80%] 2xl:text-[20px]">{text}</p>}
+      {text && <p className="pb-8 pl-2  sm:pl-0 text-white sm:px-0 md:text-[18px] w-[80%] 2xl:text-[20px]">{text}</p>}
       <div
         ref={contentRef}
         className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"
       >
-        <aside className="px-2 py-5 text-white sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
+        <aside className="px-2 py-5 text-white text-center w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
           <p>{content}</p>
         </aside>
       </div>

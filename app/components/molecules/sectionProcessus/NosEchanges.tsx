@@ -14,9 +14,9 @@ function NosEchanges() {
       className="h-auto relative pt-32  parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <section className=" text-white flex flex-col items-center gap-32">
-        <section className="md:px-20">
-          <section className="py-10 border-t-2 w-[90%]">
+      <section className=" text-white flex flex-col items-center gap-32 ">
+        <section className="md:px-20 text-center md:text-start flex flex-col items-center sm:items-start ">
+          <section className="py-10 border-t-2 w-[90%] mx-auto">
             <h2 className="text-2xl font-bold">
               1. La rencontre, l&apos;échange, et l&apos;assimilation du brief.
             </h2>
@@ -25,7 +25,7 @@ function NosEchanges() {
               vie dans notre laboratoire créatif.
             </p>
           </section>
-          <section className="py-10 border-t-2 w-[90%]">
+          <section className="py-10 border-t-2 w-[90%] mx-auto">
             <h2 className="text-2xl font-bold">
               2. La réflexion créative et l&apos;élaboration du moodboard{" "}
             </h2>
@@ -35,7 +35,7 @@ function NosEchanges() {
               une expérience visuelle captivante.
             </p>
           </section>
-          <section className="py-10 border-t-2 w-[90%]">
+          <section className="py-10 border-t-2 w-[90%] mx-auto">
             <h2 className="text-2xl font-bold">
               3. Les propositions et les échanges s&apos;intensifient.
             </h2>
@@ -45,7 +45,7 @@ function NosEchanges() {
               répondre à vos attentes.
             </p>
           </section>
-          <section className="py-10 border-t-2 w-[90%]">
+          <section className="py-10 border-t-2 w-[90%] mx-auto">
             <h2 className="text-2xl font-bold">
               4. La validation de notre travail, la livraison du projet.
             </h2>

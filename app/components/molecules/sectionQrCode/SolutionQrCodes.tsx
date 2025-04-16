@@ -16,13 +16,13 @@ function SolutionQrCodes() {
       className="py-20 text-white parallaxe2 h-auto relative"
     >
       <section
-        className="flex flex-col items-center justify-center gap-2"
+        className="flex flex-col items-center justify-center gap-2 px-3 md:px-0"
       >
         <hr className="w-1/2 h-1" />
         <h1 className="text-3xl font-bold text-center pt-10 md:text-4xl">
           {datas.qrCode.solutionCompleteQrCode.title}
         </h1>
-        <p className="text-center px-2 font-bold text-xl pb-10 md:text-2xl sm:w-[560px]">
+        <p className="text-center px-2 font-bold text-xl pt-5 pb-10 md:text-2xl sm:pt-0 sm:w-[560px]">
           {datas.qrCode.solutionCompleteQrCode.text}
         </p>
         <hr className="w-1/2 h-1" />

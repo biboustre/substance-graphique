@@ -10,7 +10,7 @@ function PersonnalisationComplete() {
         // src={data.qrCode.personnalisationComplete.src}
         title={data.qrCode.personnalisationComplete.title}
         text={data.qrCode.personnalisationComplete.text}
-        classNameText="md:text-3xl max-w-[1000px]"
+        classNameText="sm:text-2xl md:text-3xl 2xl:text-5xl max-w-[1000px]"
         classNameMain="py-20"
       />
     </>

@@ -17,25 +17,16 @@ function TheSolution() {
       style={{ backgroundImage: 'url("/images/imprimerie/fond-sushi.webp")' }}
     >
       <section className="flex flex-col items-center justify-center w-full bg-gradient-to-r from-black/90 to-transparent pt-28 ">
-        {/* <Image
-          src="/images/imprimerie/fond-sushi.webp"
-          alt="Background Image"
-          width={900}
-          height={1080}
-          quality={80}
-          loading="lazy"
-          className=" object-cover opacity-50 absolute  right-0 top-[400px] w-[600px] sm:top-[230px]"
-        /> */}
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}
-            className="text-center font-bigNoodle font-normal tracking- md:text-[35px] lg:text-[50px]"
+            className="text-center font-bigNoodle font-normal px-3 md:px-0 md:text-[35px] lg:text-[50px]"
           />
           <TitleMain
             title={data.impression.solution.title}
             className="text-fuchsia-300 md:text-[75px] lg:text-[90px]"
           />
-          <p className="text-center py-20 font-bold text-xl">
+          <p className="text-center py-20 font-bold text-xl px-2 md:px-0">
             {data.impression.solution.text}
           </p>
         </section>

@@ -9,7 +9,7 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function SecuriteScanQr() {
   return (
     <section className="text-white parallaxe2" style={{ backgroundImage: 'url("/images/wave ok.webp")' }}>
-      <SlideUpReveal className="pt-20 sm:px-3">
+      <SlideUpReveal className="pt-20 px-3">
         <h1 className="text-3xl font-bold md:text-4xl text-center max-w-[1000px] mx-auto 2xl:text-5xl">
           {datas.qrCode.securitéScanQr.title}
         </h1>

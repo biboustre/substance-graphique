@@ -40,8 +40,8 @@ export default function ContactForm() {
 
   return (
     <section className="md:h-auto pt-20 bg-black lg:px-10">
-      <section className="flex flex-col md:flex-row  max-w-[1300px] mx-auto">
-        <section className={` text-white flex flex-col mx-auto lg:w-2/5 `}>
+      <section className="flex flex-col md:flex-row  max-w-[1300px] mx-auto md:px-5 lg:px-0">
+        <section className={` text-white flex flex-col mx-auto items-center text-center md:items-start md:text-start lg:w-2/5 `}>
           <p className="2xl:text-xl">{datas.contact.contactInfos.substance}</p>
           <TitleMain
             title={datas.contact.contactInfos.title}
@@ -124,7 +124,7 @@ export default function ContactForm() {
               onChange={handleChange}
               placeholder="Message"
             />
-            <SubmitButton text="Envoyer" />
+            <SubmitButton className="mx-auto md:mx-0 mb-20 md:mb-0" text="Envoyer" />
           </form>
           {successMessage && (
             <p className="mt-4 text-green-500">{successMessage}</p>

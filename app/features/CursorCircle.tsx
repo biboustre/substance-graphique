@@ -6,11 +6,13 @@ import { useCursor } from "@/app/contexts/CursorContext";
 const CursorCircle: React.FC = () => {
   const { resetCursor } = useCursor(); // Utilisation du contexte pour réinitialiser le curseur
 
-  const hoverImage = ".hover-image";
+  // const hoverImage = ".hover-image";
   const [cursorStyle, setCursorStyle] = useState({
     isHoveringLink: false,
     cursorImage: null as string | null,
     size: 40, // Taille par défaut du curseur
+    backgroundColor: "transparent", // Couleur de fond par défaut
+    text: null as string | null, // Texte par défaut (aucun texte)
   });
 
   const mousePosition = useRef({ x: 0, y: 0 }); // Position réelle de la souris
@@ -30,9 +32,10 @@ const CursorCircle: React.FC = () => {
         setCursorStyle((prev) => ({
           ...prev,
           isHoveringLink: true,
-          cursorImage: "/images/sssb.webp",
-          size: 90,
-          
+          cursorImage: null, // Pas d'image
+          size: 100, // Taille du curseur
+          backgroundColor: "white", // Fond blanc
+          text: "voir plus", // Texte à afficher
         }));
       } else if (target.closest(".hover-image")) {
         setCursorStyle((prev) => ({
@@ -46,9 +49,10 @@ const CursorCircle: React.FC = () => {
         setCursorStyle((prev) => ({
           ...prev,
           isHoveringLink: true,
-          cursorImage: "/images/sssb.webp",
-          size: 100,
-          
+          cursorImage: null, // Pas d'image
+          size: 100, // Taille du curseur
+          backgroundColor: "white", // Fond blanc
+          text: "voir plus", // Texte à afficher
         }));
       }
     };
@@ -66,6 +70,8 @@ const CursorCircle: React.FC = () => {
           isHoveringLink: false,
           cursorImage: null,
           size: 40,
+          backgroundColor: "transparent",
+          text: null, // Réinitialise le texte
         }));
       }
     };
@@ -119,9 +125,9 @@ const CursorCircle: React.FC = () => {
 
   return (
     <div
-      className={`cursor-circle ${
+      className={`cursor-circle flex justify-center items-center text-center ${
         cursorStyle.isHoveringLink ? "hovering-link" : ""
-      } ${hoverImage && "border-none"}`}
+      }`}
       style={{
         left: `${position.x}px`,
         top: `${position.y}px`,
@@ -132,12 +138,22 @@ const CursorCircle: React.FC = () => {
           : "none",
         backgroundSize: "cover",
         backgroundPosition: "center",
-        backgroundColor: cursorStyle.cursorImage ? "transparent" : "",
-        // border: cursorStyle.border || "2px solid black", // Ajout d'une bordure par défaut
+        backgroundColor: cursorStyle.backgroundColor || "transparent", // Fond blanc si défini
       }}
       onClick={handleClick} // Réinitialise le curseur au clic
-    />
+    >
+      {cursorStyle.text && (
+        <span
+          style={{
+            color: "black", // Couleur du texte
+            fontSize: "14px",
+            fontWeight: "bold",
+          }}
+        >
+          {cursorStyle.text}
+        </span>
+      )}
+    </div>
   );
-};
-
+}
 export default CursorCircle;

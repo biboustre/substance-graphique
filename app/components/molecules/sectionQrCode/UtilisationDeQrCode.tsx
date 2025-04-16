@@ -32,10 +32,10 @@ function UtilisationDeQrCode() {
   return (
     <section className="text-white bg-black py-28 border-y-2 px-3 md:px-10">
       <section className="max-w-[1500px] mx-auto md:px-5">
-        <h1 className="text-3xl font-bold pb-14">
+        <h1 className="text-3xl text-center md:text-start font-bold pb-14">
           Utilisations courantes de QR Codes
         </h1>
-        <p className="text-xl text-slate-400 pb-6">
+        <p className="text-xl text-center md:text-start text-slate-400 pb-6">
           Différentes solutions s&apos;offrent à vous, voici ici quelques
           exemples,
         </p>
@@ -95,12 +95,12 @@ function UtilisationDeQrCode() {
                     loading="lazy"
                   />
                 </section>
-                <h3 className="text-xl  mt-8 mb-6 font-bold sm:text-2xl">
+                <h3 className="text-xl text-center md:text-start mt-8 mb-6 font-bold sm:text-2xl">
                   {item.subtitle}
                 </h3>
-                <span className="text-base mt-4 text-slate-200 lg:text-[18px] 2xl:text-xl">
+                <p className="text-base text-center max-w-[400px] md:text-start mt-4 text-slate-200 lg:text-[18px] 2xl:text-xl md:max-w-[800px]">
                   {item.text}
-                </span>
+                </p>
               </aside>
             </section>
           ))}

@@ -20,7 +20,7 @@ function processus() {
       <SectionCitation
         text={datas.processus.citation.text}
         // src={datas.processus.citation.src}
-        classNameText="md:text-2xl lg:w-[75%] lg:text-2xl py-20 max-w-[900px]"
+        classNameText="md:text-3xl lg:w-[75%] py-20 max-w-[900px]"
         style={{ backgroundImage: `url(${datas.processus.citation.src})` }}
       />
       <LiberezPotentielProjet bgSrc={datas.processus.liberezPotentiel.bgSrc} />

@@ -11,7 +11,7 @@ function ImageVersQrCodes() {
         <h1 className="text-4xl font-bold md:text-5xl">
           {data.qrCode.imageVersQrCodes.title}
         </h1>
-        <p className="pt-10 text-xl md:text-2xl">
+        <p className="pt-10 text-xl px-3 md:px-0 md:text-2xl">
           {data.qrCode.imageVersQrCodes.text}
         </p>
         <section className="pt-20 flex flex-col justify-center sm:flex-row  items-center gap-10 md:flex-row md:justify-center">

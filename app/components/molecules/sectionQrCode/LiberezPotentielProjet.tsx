@@ -50,12 +50,12 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
           <section
             onMouseEnter={() => setShowScrollingText(true)}
             onMouseLeave={() => setShowScrollingText(false)}
-            className="relative w-[700px] h-[400px] overflow-hidden hover-image" // Ajout de la classe hover-image
+            className="relative max-w-[700px] h-[400px] overflow-hidden hover-image" // Ajout de la classe hover-image
           >
             <section className="text-center flex flex-col items-center justify-center h-full gap-7">
               <TitleMain
                 title={data.qrCode.liberezPotentielProjet.title}
-                className={`text-white max-w-[1000px]  duration-500 ease-in-out ${
+                className={`text-white px-2 sm:px-0 text-[40px] w-[310px] md:w-full  duration-500 ease-in-out ${
                   showScrollingText
                     ? "opacity-0 duration-300 mb-20"
                     : "opacity-100"

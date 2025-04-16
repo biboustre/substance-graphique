@@ -10,13 +10,13 @@ function ServiceGraphique() {
       text={data.impression.serviceGraphique.text}
       src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
-      classNameText="max-w-[1100px] xl:text-2xl"
+      classNameText="max-w-[1100px] md:text-3xl px-3 xl:text-2xl"
       classNameMain="2xl:h-[50vh] flex justify-center items-center"
     >
       <section>
         <Btn
         href="/contact"
-        className="px-4 py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
+        className=" py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
       >
         Contactez-nous
       </Btn>

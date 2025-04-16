@@ -30,7 +30,7 @@ function CardsPortfolioEchantillion({
 
   return (
     <motion.figure
-      className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] ${
+      className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] hover-cards ${
         isLeft ? "mr-auto" : "ml-auto"
       }`} // Aligne à gauche ou à droite
       initial={{ opacity: 0, y: 0 }}
@@ -62,8 +62,8 @@ function CardsPortfolioEchantillion({
       <figcaption
         className={`absolute overflow-hidden  inset-0  text-center rounded-xl hover:rounded-none flex items-center ${
           isLeft
-            ? "right-[-45%] justify-end text-right" // Position à gauche
-            : "left-[-40%] justify-start text-left" // Position à droite
+            ? "md:right-[-45%] md:justify-end md:text-right" // Position à gauche
+            : "md:left-[-40%] md:justify-start md:text-left" // Position à droite
         }`}
       >
         <div
