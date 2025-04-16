@@ -26,10 +26,10 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
       <hr className="w-full border-t-2 border-white" />
       <SubtitleMain
         subtitle={subtitle}
-        className="text-center md:text-start md:text-xl 2xl:text-[30px]"
+        className="text-center md:text-start md:text-xl lg:text-[25px] 2xl:text-[30px] tracking-wide"
       />
       <TextWithLineBreaks
-        className="text-center md:text-start mt-4 text-[14px] font-semibold lg:text-[15px] 2xl:text-[22px]"
+        className="text-center md:text-start mt-4 text-[14px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"
         text={text}
       />
       {href && (

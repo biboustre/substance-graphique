@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
-import React from 'react';
+import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import TitleMain from '../../atoms/titles/TitleMain';
+import TitleMain from "../../atoms/titles/TitleMain";
 
 interface CardsPortfolioEchantillionProps {
   src: string;
@@ -30,7 +30,7 @@ function CardsPortfolioEchantillion({
 
   return (
     <motion.figure
-      className={`relative group cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] ${
+      className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] ${
         isLeft ? "mr-auto" : "ml-auto"
       }`} // Aligne à gauche ou à droite
       initial={{ opacity: 0, y: 0 }}
@@ -42,8 +42,11 @@ function CardsPortfolioEchantillion({
         scale: { duration: 0.4 },
       }}
     >
-      <Link href={href} className="size-full inline-block hover-cards">
-        <figure>
+      <Link
+        href={href}
+        className="size-full inline-block hover-cards relative overflow-hidden"
+      >
+        <figure className="">
           <Image
             src={src}
             alt={alt}
@@ -55,27 +58,27 @@ function CardsPortfolioEchantillion({
         </figure>
 
         {/* Figcaption avec position alternée */}
-        <figcaption
-          className={`absolute  inset-0  text-center rounded-xl hover:rounded-none flex items-center ${
-            isLeft
-              ? "right-[-45%] justify-end" // Position à gauche
-              : "left-[-40%] justify-start" // Position à droite
+      </Link>
+      <figcaption
+        className={`absolute overflow-hidden  inset-0  text-center rounded-xl hover:rounded-none flex items-center ${
+          isLeft
+            ? "right-[-45%] justify-end text-right" // Position à gauche
+            : "left-[-40%] justify-start text-left" // Position à droite
+        }`}
+      >
+        <div
+          className={`p-5 text-white rounded-xl  ${
+            isLeft ? "text-right" : "text-left"
           }`}
         >
-          <div
-            className={`p-5 text-white rounded-xl ${
-              isLeft ? "text-right" : "text-left"
-            }`}
-          >
-            <span className="inline-block">{number}</span>
-            <TitleMain
-              className="text-2xl font-bold text-white"
-              title={title}
-            />
-            <p className="text-lg text-white">{text}</p>
-          </div>
-        </figcaption>
-      </Link>
+          <span className="inline-block text-3xl font-bold">{number}</span>
+          <TitleMain
+            className="text-2xl font-bold text-white tracking-wider"
+            title={title}
+          />
+          <p className="text-lg text-white">{text}</p>
+        </div>
+      </figcaption>
     </motion.figure>
   );
 }

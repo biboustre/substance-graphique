@@ -13,7 +13,7 @@ const TextDuCarrousel: React.FC<TextDuCarrouselProps> = ({ text, className, clas
   return (
     <section className={className}>
       <p
-        className={`text-white text-lg md:text-xl 2xl:text-2xl px-10 w-full text-center ${classNameText} ${
+        className={`text-white text-lg md:text-xl 2xl:text-2xl px-10 w-full text-center font-ubuntu ${classNameText} ${
           isExpanded ? "" : " line-clamp-5"
         }`}
       >

@@ -360,9 +360,9 @@ const dataTextes = {
       textMain: `"Bienvenue dans l’univers de l’impression sur-mesure où chaque détail compte et chaque création prend vie avec une précision inégalée. Nous sommes ravis de vous présenter notre solution d’imprimerie premium, où la créativité et l’expertise se rencontrent pour transformer vos idées en réalisations concrètes et abouties."`,
       src: "/images/wave ok.webp",
       ifnfos: [
-        { number: "+20", text: "l'impression réinventée" },
-        { number: "+900000", text: "l'impression réinventée" },
-        { number: "+250", text: "l'impression réinventée" },
+        { number: "20", text: "Imprimeurs expérimentés depuis" },
+        { number: "900000", text: "Clients satisfaits par nos imprimeurs" },
+        { number: "250", text: "Projets traités" },
       ],
     },
     infosImpression: {

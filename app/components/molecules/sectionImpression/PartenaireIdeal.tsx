@@ -5,19 +5,18 @@ import Btn from "../../atoms/buttons/Btn";
 
 function PartenaireIdeal() {
   return (
-   
-      <SectionCitation
-    style={{backgroundImage: 'url("/images/imprimerie/goutes.webp")'}}
+    <SectionCitation
+      style={{ backgroundImage: 'url("/images/imprimerie/goutes.webp")' }}
       title={dataTextes.impression.partenaireIdeal.title}
       // src={dataTextes.impression.partenaireIdeal.src}
       text={dataTextes.impression.partenaireIdeal.text}
       classNameMain="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent parallaxe2"
-      classNameText=" md:px-5 lg:text-2xl 2xl:text-3xl max-w-[1300px]"
+      classNameText=" md:px-5 tracking-tight lg:text-2xl 2xl:text-2xl max-w-[900px] 2xl:max-w-[1100px] "
       classNameHr="hidden"
     >
       <Btn
         href="/contact"
-        className=" mt-14 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
+        className=" mt-14 text-white py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
       >
         DEVIS GRATUIT
       </Btn>

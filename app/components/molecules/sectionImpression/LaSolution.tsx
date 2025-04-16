@@ -29,11 +29,11 @@ function TheSolution() {
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}
-            className="text-center font-bigNoodle tracking-wider"
+            className="text-center font-bigNoodle font-normal tracking- md:text-[35px] lg:text-[50px]"
           />
           <TitleMain
             title={data.impression.solution.title}
-            className="text-fuchsia-300"
+            className="text-fuchsia-300 md:text-[75px] lg:text-[90px]"
           />
           <p className="text-center py-20 font-bold text-xl">
             {data.impression.solution.text}

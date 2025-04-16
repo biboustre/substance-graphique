@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React, { useRef, useState, useEffect } from "react";
 import { motion, useInView } from "framer-motion";
@@ -7,9 +7,10 @@ import data from "@/app/data/datas";
 interface InfoProps {
   number: number;
   text: string;
+  index: number;
 }
 
-const InfoSection: React.FC<InfoProps> = ({ number, text }) => {
+const InfoSection: React.FC<InfoProps> = ({ number, text, index }) => {
   const ref = useRef(null); // Référence pour observer la section
   const isInView = useInView(ref, { amount: 0.9 }); // Utilisez 'amount' au lieu de 'threshold'
   const [currentNumber, setCurrentNumber] = useState(0); // État pour le compteur
@@ -35,10 +36,7 @@ const InfoSection: React.FC<InfoProps> = ({ number, text }) => {
   }, [isInView, number]);
 
   return (
-    <section
-      ref={ref}
-      className="flex flex-col items-center justify-center"
-    >
+    <section ref={ref} className="flex flex-col items-center justify-center">
       {/* Animation du compteur */}
       <motion.h1
         className="text-6xl"
@@ -47,9 +45,13 @@ const InfoSection: React.FC<InfoProps> = ({ number, text }) => {
           opacity: 1, // Pas d'animation d'opacité
         }}
       >
+        <span className="text-purple-300">+</span>
         {currentNumber}
+        {index === 0 && <span className="text-white"> ans</span>}
       </motion.h1>
-      <p className="text-lg">{text}</p>
+      <p className="md:text-[18px] max-w-[180px] text-violet-300 tracking-widest font-semibold 2xl:text-[22px] text-center">
+        {text}
+      </p>
     </section>
   );
 };
@@ -60,7 +62,12 @@ function ExperiencesImpression() {
   return (
     <section className="w-full uppercase flex flex-col items-center justify-center gap-20 text-white font-bigNoodle tracking-wider md:flex-row">
       {infos.map((info, index) => (
-        <InfoSection key={index} number={Number(info.number)} text={info.text} />
+        <InfoSection
+          key={index}
+          number={Number(info.number)}
+          text={info.text}
+          index={index} // Passer l'index pour le texte "ans"
+        />
       ))}
     </section>
   );
