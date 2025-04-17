@@ -83,10 +83,6 @@ const Skillz = () => {
     ["0%", "100%"] // Défile de la position initiale à droite
   );
 
-
-
-
-
   return (
     <section className="relative h-screen">
       {/* image de fond */}
@@ -137,9 +133,6 @@ const Skillz = () => {
         </section>
 
 
-
-
-
         {/* section contenant les cartes */}
         <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52">
           {datas.aptitudes.cardsSkills.map((card, index) => (
@@ -167,7 +160,7 @@ const Skillz = () => {
                 stiffness: 50,
                 damping: 20,
               }}
-              className="text-slate-300 md:text-[120px] 2xl:text-[200px] leading-none uppercase text-center font-extrabold w-[120vw]"
+              className="text-slate-300 md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[120vw]"
             >
               {text}
             </motion.p>
@@ -180,48 +173,3 @@ const Skillz = () => {
 };
 
 export default Skillz;
-
-
-
-
-  // // Transformer la position de défilement horizontal en mouvement pour le texte
-  // const xTransform = useTransform(
-  //   scrollPosition,
-  //   [0, scrollWidth],
-  //   ["0%", "100%"] // Défile de la position initiale à droite
-  // );
-
-  // <section
-  //         className="text-white uppercase pl-5 lg:pl-14 h-full"
-  //         ref={sectionRef}
-  //       >
-  //         {/*SECTION avec titre et sous-titre */}
-  //         <section className="pt-20">
-  //           <h1 className="text-6xl lg:text-[100px] font-bold leading-none tracking-wider">
-  //             {datas.aptitudes.skillz.title}
-  //           </h1>
-  //           <h2 className="text-2xl lg:text-[40px] font-extralight max-w-[550px] leading-none tracking-wider pt-8">
-  //             {datas.aptitudes.skillz.subtitle}
-  //           </h2>
-  //         </section>
-  //         {/*SECTION texte défilant en arrière-plan */}
-  //         <motion.h3
-  //           className="absolute top-44 left-44  w-full -z-10 tracking-wide uppercase  opacity-60 whitespace-nowrap text-[300px] md:text-[400px] md:top-20 md:left-56 lg:left-[440px] xl:text-[500px] xl:top-0"
-  //           style={{
-  //             x: xTransform, // Utilisation de la position de défilement horizontal
-  //           }}
-  //         >
-
-  //           <span
-  //             className="font-bigNoodle text-transparent stroke-white"
-  //             style={{
-  //               WebkitTextStroke: "7px #581c87",}}
-  //           >
-  //             {datas.aptitudes.skillz.grosText}
-  //           </span>
-  //         </motion.h3>
-  //       </section>
-
-
-  
-  // const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
