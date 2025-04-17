@@ -57,7 +57,7 @@ function MentionLégale() {
       >
         {/* Image qui suit le scroll vertical */}
         <motion.figure
-          className="absolute w-auto  top-1/2 md:left-1/2  opacity-80"
+          className="absolute w-auto  top- opacity-80"
           style={{ y: yTransform }} // Appliquer la transformation verticale
         >
           <Image
