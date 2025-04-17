@@ -54,6 +54,22 @@ body.hide-scrollbar::-webkit-scrollbar {
 } */
 
 
+/* ANIMATION D'OUVERTURE DES PAGES */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(100vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: slideUp 0.5s ease-in;
+}
+
 
 /********** ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {

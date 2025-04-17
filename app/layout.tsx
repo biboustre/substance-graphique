@@ -5,6 +5,7 @@ import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
+import PageTransition from "./features/PageTransition";
 // import localFont from "next/font/local";
 
 // const bigNoodleTitling = localFont({
@@ -25,16 +26,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className="h-auto bg-black/90 relative">
-          {/* <GlobalLoading> */}
-          <CursorProvider>
-            <CursorCircle />
-            <Header />
-            <main className={`overflow-hidden`}>{children}</main>
-            <ClientFooter />
-            <ScrollToTopButton />
-          </CursorProvider>
-          {/* </GlobalLoading> */}
+      <body className="h-auto bg-black/90 relative ">
+        {/* <GlobalLoading> */}
+        <CursorProvider>
+          <CursorCircle />
+          <Header />
+          <PageTransition>
+            <main className={`overflow-hidden page-transition`}>
+              {children}
+            </main>
+          </PageTransition>
+          <ClientFooter />
+          <ScrollToTopButton />
+        </CursorProvider>
+        {/* </GlobalLoading> */}
       </body>
     </html>
   );
