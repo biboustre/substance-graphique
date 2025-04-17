@@ -160,7 +160,7 @@ const Skillz = () => {
                 stiffness: 50,
                 damping: 20,
               }}
-              className="text-slate-300 md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[120vw]"
+              className="text-slate-300 text-4xl md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[120vw]"
             >
               {text}
             </motion.p>
