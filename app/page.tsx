@@ -22,7 +22,7 @@ const getClassNames = (index: number) => {
         : index === 4
         ? "opacity-90 md:opacity-100"
         : "",
-    classNameFigure: index === 4 ? " absolute z-0 -right-36 -bottom-36  lg:-right-44 lg:-bottom-44 opacity-40 md:opacity-100" : "",
+    classNameFigure: index === 4 ? " absolute z-0 -right-72 -bottom-72  lg:-right- lg:-bottom- opacity-60 lg:opacity-100" : "",
     classNameContainertxtImg: index === 4 ? "" : "",
     classNameContainerText: index === 4 ? "" : "",
   };

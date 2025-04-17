@@ -28,7 +28,7 @@ const TextAnimation: React.FC<TextAnimationProps> = ({ text, className }) => {
               animate={{ opacity: 1, y: "0%" }} // Monte à sa position normale
               transition={{
                 duration: 0.4, // Durée de l'animation
-                delay: wordIndex * 0.05 + letterIndex * 0.01, // Décalage pour créer l'effet de vague
+                delay: 1 + wordIndex * 0.05 + letterIndex * 0.01, // Ajout d'un délai global de 2 secondes
                 ease: "easeOut", // Type d'animation
               }}
             >

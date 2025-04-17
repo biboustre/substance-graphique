@@ -19,7 +19,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
   classNameContainerText = "",
 }) => {
   return (
-    <section className={`${classNameContainerText} w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-1 md:px-0  xl:justify-start  xl:pl-20`}>
+    <section className={`${classNameContainerText} w-full  md:w-1/2 gap-3 md:justify-center md:gap-5 flex flex-col justify-end pb-10 px-2 md:px-0  xl:justify-start  xl:pl-20`}>
       <h1 className="uppercase font-bigNoodle text-5xl text-center md:text-start md:text-6xl 2xl:text-[90px]">
         {title}
       </h1>
@@ -29,7 +29,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
         className="text-center md:text-start md:text-xl lg:text-[25px] 2xl:text-[30px] tracking-wide"
       />
       <TextWithLineBreaks
-        className="text-center md:text-start mt-4 text-[14px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"
+        className="text-center px-1 md:px-0 md:text-start mt-4 text-[15px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"
         text={text}
       />
       {href && (

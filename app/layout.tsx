@@ -6,6 +6,8 @@ import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
 import PageTransition from "./features/PageTransition";
+// import GlobalLoading from "./components/molecules/loading/GlobalLoading";
+// import SmoothScroll from "./features/SmoothScroll";
 // import localFont from "next/font/local";
 
 // const bigNoodleTitling = localFont({
@@ -28,6 +30,7 @@ export default function RootLayout({
     <html lang="fr">
       <body className="h-auto bg-black/90 relative ">
         {/* <GlobalLoading> */}
+      {/* <SmoothScroll /> */}
         <CursorProvider>
           <CursorCircle />
           <Header />

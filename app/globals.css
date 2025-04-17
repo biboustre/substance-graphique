@@ -44,6 +44,11 @@
   display: none; /* Chrome, Safari et Opera */
 }
 
+/* html, body {
+  overflow: hidden; 
+  height: 100%; 
+} */
+
 /* body.hide-scrollbar {
   scrollbar-width: none; 
   -ms-overflow-style: none; 
