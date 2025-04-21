@@ -111,7 +111,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
       {/* Titre principal */}
       <motion.section
-        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col items-center justify-center text-center `}
+        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col ${!isNative ? "md:items-start md:pl-20" : "items-center"} justify-center text-center `}
       >
         {title && (
           <TextAnimation

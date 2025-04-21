@@ -27,7 +27,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
     >
       <Btn
         onClick={closeMenu}
-        className="absolute top-4 right-4 text-white focus:outline-none"
+        className="absolute top-9 right-7 text-white focus:outline-none"
       >
         <svg
           className="w-6 h-6"

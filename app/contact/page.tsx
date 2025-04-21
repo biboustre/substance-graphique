@@ -13,7 +13,7 @@ function contact() {
         title={title}
         bgSrc={bgSrc || undefined}
         bgSrcMobile={bgSrcMobile || undefined}
-        classNameDescription="md:items-start md:pl-20"
+        classNameDescription=""
         classNameTitle="md:text-9xl"
         textDefilant="contact"
       />
