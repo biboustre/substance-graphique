@@ -39,12 +39,12 @@ function SectionCitation({
 
   return (
     <SlideUpReveal
-      className={`${classNameMain} parallaxe2`}
+      className={`${classNameMain}  parallaxe2`}
       src={src}
       style={style}
     >
       <section
-        className={`${classNameSection} h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
+        className={`${classNameSection}  h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
       >
         <hr
           className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
@@ -59,13 +59,13 @@ function SectionCitation({
           text.map((line, index) => (
             <p
               key={index}
-              className={`text-white text-2xl 2xl:4xl font-semibold   ${classNameText}`}
+              className={`text-white text-2xl 2xl:4xl    ${classNameText}`}
             >
               {line}
             </p>
           ))
         ) : (
-          <p className={`text-white text-2xl 2xl:4xl font-semibold   ${classNameText}`}>
+          <p className={`text-white text-2xl 2xl:4xl    ${classNameText}`}>
             {text}
           </p>
         )}

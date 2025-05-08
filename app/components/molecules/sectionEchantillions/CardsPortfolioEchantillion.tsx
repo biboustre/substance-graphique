@@ -33,12 +33,12 @@ function CardsPortfolioEchantillion({
       className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] hover-cards ${
         isLeft ? "mr-auto" : "ml-auto"
       }`} // Aligne à gauche ou à droite
-      initial={{ opacity: 0, y: 0 }}
+      initial={{ opacity: 0, y: -50 }}
       whileInView={{ opacity: 1, y: 0 }}
       whileHover={{ scale: 0.95 }}
-      viewport={{ once: true }}
+      viewport={{ once: true, amount: 0 }}
       transition={{
-        opacity: { duration: 2, delay: 0.5 },
+        opacity: { duration: 3, delay: 0.5 },
         scale: { duration: 0.4 },
       }}
     >

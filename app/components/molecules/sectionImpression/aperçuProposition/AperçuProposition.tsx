@@ -28,7 +28,7 @@ const AperçuProposition: React.FC = () => {
         ))}
       </section>
       <TitleMain
-        className="mt-28"
+        className="mt-28 max-w-[840px] mx-auto text-center"
         title="vous guider et s'assurer que le produit final correspond exactement à vos attentes"
       />
     </section>

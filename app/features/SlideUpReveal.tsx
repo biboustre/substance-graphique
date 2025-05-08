@@ -109,7 +109,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
   return (
     <section
       ref={ref}
-      className={`relative h-auto px- -z-90 ${className}`} // ici il y avait un px-2 à voir s'il faudra le remettre ou pas
+      className={`relative h-auto  -z-90 ${className}`} // ici il y avait un px-2 à voir s'il faudra le remettre ou pas
       style={style}
     >
       <figure>

@@ -41,7 +41,7 @@ const dataTextes = {
         bgSrcDesktop: "/images/native/backgroundIdentite.webp",
         bgSrcMobile: "/images/native/identité mobile.webp",
         imgSrc: "/images/native/id-native.webp",
-    imgSrcMobile: "/images/native/identité.webp",
+        imgSrcMobile: "/images/native/identité.webp",
         alt: "identité",
         title: "identité",
         subtitle:
@@ -64,7 +64,7 @@ const dataTextes = {
         id: 3,
         bgSrcDesktop: "/images/native/echantillons-background.webp",
         bgSrcMobile: "/images/native/echantillons mobile.webp",
-        imgSrc: "/images/native/goutte-echantillon.webp",
+        imgSrc: "/images/native/echantillon-nativ.webp",
         alt: "échantillons",
         title: "échantillons",
         subtitle:
@@ -481,8 +481,7 @@ const dataTextes = {
     },
     partenaireIdeal: {
       title: "Nous Sommes Votre Partenaire Idéal",
-      text: 
-        "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire? vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !",
+      text: "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire? vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !",
       src: "/images/imprimerie/goutes.webp",
     },
     serviceGraphique: {
@@ -533,7 +532,8 @@ const dataTextes = {
     banner: {
       title: "PROCESSUS",
       bgSrc: "/images/processus/baniere processus.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-processus.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-processus.webp",
     },
     nosEchanges: {
       bgSrc: "/images/wave ok.webp",
@@ -559,7 +559,8 @@ const dataTextes = {
     banner: {
       title: "QR CODE",
       bgSrc: "/images/QR/banniere qr.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-QR.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-QR.webp",
     },
     connectiviteInstantanee: {
       title: "découvrez la puissance de la connectivité instantanée",
@@ -990,7 +991,7 @@ const dataTextes = {
         src: "/images/imprimerie/brochure.webp",
         alt: "Brochure",
         href: "",
-        number: 4, 
+        number: 4,
       },
       {
         title: "Flyers 5",
@@ -998,7 +999,7 @@ const dataTextes = {
         src: "/images/imprimerie/adhesifs.webp",
         alt: "Adhésifs",
         href: "",
-        number: 5, 
+        number: 5,
       },
       {
         title: "Flyers 6",
@@ -1006,7 +1007,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-packaging.webp",
         alt: "Packaging",
         href: "",
-        number: 6, 
+        number: 6,
       },
       {
         title: "Flyers 7",
@@ -1014,7 +1015,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-materiel.webp",
         alt: "Matériel",
         href: "",
-        number: 7, 
+        number: 7,
       },
     ],
   },
@@ -1099,7 +1100,8 @@ const dataTextes = {
   formation: {
     banner: {
       bgSrc: "/images/baniere-formation.webp",
-      bgSrcMobile: "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-formation.webp",
+      bgSrcMobile:
+        "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-formation.webp",
       title: "Formations",
     },
     comingSoon: {

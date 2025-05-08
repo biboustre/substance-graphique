@@ -17,20 +17,20 @@ function PartenaireIdeal() {
       style={{ backgroundImage: 'url("/images/imprimerie/goutes.webp")' }}
     >
       <section className="flex flex-col items-center justify-center gap-20 w-full bg-gradient-to-r from-black/90 to-transparent text-center py-28 ">
-        <h1 className="text-center text-white font-bold text-xl px-2 md:px-0 2xl:text-4xl">
+        <h1 className="text-center text-white font-bold text-3xl sm:text-4xl md:text-5xl px-2 md:px-0 ">
           {datas.impression.partenaireIdeal.title}
         </h1>
         {/* Premier paragraphe */}
-        <p className="px-2 md:px-5 text-white text-semibold md:text-3xl tracking-wide max-w-[900px] 2xl:max-w-[1100px]">
+        <p className="px-2 md:px-5 text-white text-semibold sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl">
           {firstPart}.
         </p>
         {/* Deuxième paragraphe */}
-        <p className="px-2 md:px-5 text-white text-semibold md:text-3xl tracking-wide max-w-[900px] 2xl:max-w-[1100px]">
+        <p className="px-2 md:px-5 text-white text-semibold sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl">
           {secondPart}
         </p>
         <Btn
           href="/contact"
-          className=" text-white py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
+          className=" text-white py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
         >
           DEVIS GRATUIT
         </Btn>

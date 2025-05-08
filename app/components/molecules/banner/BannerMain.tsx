@@ -103,7 +103,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
       {/* Texte défilant en arrière-plan */}
       <motion.p
-        className="absolute top-40 left-64 w-full text-center z-0 text-[200px] font-bold font-bigNoodle tracking-wide uppercase text-white opacity-10 whitespace-nowrap sm:text-[250px] xl:text-[300px]"
+        className="absolute top-[25%] left-64 w-full text-center z-0 text-[200px] color-text-defilant font-bold font-bigNoodle tracking-wide uppercase text-white opacity-10 whitespace-nowrap sm:text-[250px]"
         style={{ x: xTransform }} // L'animation suit le défilement
       >
         {textDefilant}
@@ -111,13 +111,13 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
       {/* Titre principal */}
       <motion.section
-        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col ${!isNative ? "md:items-start md:pl-20" : "items-center"} justify-center text-center `}
+        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col  items-center justify-center text-center `}
       >
         {title && (
           <TextAnimation
             text={title}
-            className={` sm:text-[60px] text-white break-words whitespace-normal ${
-              !isNative ? "text-5xl 2xl:text-9xl" : "text-4xl max-w-[700px] 2xl:text-7xl 2xl:max-w-[800px]"
+            className={`  text-slate-200 break-words whitespace-normal ${
+              !isNative ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl" : "text-4xl max-w-[700px] sm:text-7xl font-extrabold tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
             }`}
           />
         )}

@@ -30,7 +30,7 @@ function UtilisationDeQrCode() {
   };
 
   return (
-    <section className="text-white bg-black py-28 border-y-2 px-3 md:px-10">
+    <section className="text-white bg-black py-28 px-3 md:px-">
       <section className="max-w-[1500px] mx-auto md:px-5">
         <h1 className="text-3xl text-center md:text-start font-bold pb-14">
           Utilisations courantes de QR Codes
@@ -69,21 +69,21 @@ function UtilisationDeQrCode() {
 
         <Slider ref={sliderRef} {...settings} className="">
           {data.qrCode.sliderQrCode.map((item) => (
-            <section key={item.id} className="sm:p-4 md:pt-0 h-auto lg:px-28">
-              <figure className="mx-auto md:w-1/2">
+            <section key={item.id} className="sm:py-4 md:pt-0 h-auto xl:px-16">
+              <figure className=" md:w-1/2">
                 <Image
                   src={item.imgSrc}
                   alt={item.alt}
                   width={500}
                   height={500}
-                  className="mx-auto"
+                  className="md:h-[550] lg:h-[600px] lg:w-[700px]"
                   loading="lazy"
                 />
               </figure>
 
               <aside className=" md:w-1/2 xl:pt-28">
                 <section className="flex items-center border-b-2 pb-4 mt-4 md:mt-0">
-                  <h2 className="text-3xl font-bold  uppercase font-bigNoodle tracking-wider md:text-4xl 2xl:text-5xl">
+                  <h2 className="text-3xl  uppercase font-bigNoodle tracking-wider md:text-6xl 2xl:text-7xl">
                     {item.title}
                   </h2>
                   <Image
@@ -95,10 +95,10 @@ function UtilisationDeQrCode() {
                     loading="lazy"
                   />
                 </section>
-                <h3 className="text-xl text-center md:text-start mt-8 mb-6 font-bold sm:text-2xl">
+                <h3 className="text-xl text-center md:text-start mt-8 mb-6 font-bold sm:text-2xl md:text-3xl 2xl:text-4xl">
                   {item.subtitle}
                 </h3>
-                <p className="text-base text-center max-w-[400px] md:text-start mt-4 text-slate-200 lg:text-[18px] 2xl:text-xl md:max-w-[800px]">
+                <p className="text-base text-center max-w-[400px] md:text-start mt-4 text-slate-200 lg:text-[16px] 2xl:text-xl md:max-w-[800px]">
                   {item.text}
                 </p>
               </aside>

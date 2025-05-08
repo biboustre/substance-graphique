@@ -5,7 +5,7 @@ import CursorCircle from "./features/CursorCircle";
 import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
-import PageTransition from "./features/PageTransition";
+// import PageTransition from "./features/PageTransition";
 // import GlobalLoading from "./components/molecules/loading/GlobalLoading";
 // import SmoothScroll from "./features/SmoothScroll";
 // import localFont from "next/font/local";
@@ -34,11 +34,11 @@ export default function RootLayout({
         <CursorProvider>
           <CursorCircle />
           <Header />
-          <PageTransition>
+          {/* <PageTransition> */}
             <main className={`overflow-hidden page-transition`}>
               {children}
             </main>
-          </PageTransition>
+          {/* </PageTransition> */}
           <ClientFooter />
           <ScrollToTopButton />
         </CursorProvider>

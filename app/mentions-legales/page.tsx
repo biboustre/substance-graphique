@@ -57,7 +57,7 @@ function MentionLégale() {
       >
         {/* Image qui suit le scroll vertical */}
         <motion.figure
-          className="absolute w-auto  top- opacity-80"
+          className="absolute w-auto  top-[30%] opacity-80"
           style={{ y: yTransform }} // Appliquer la transformation verticale
         >
           <Image
@@ -65,7 +65,7 @@ function MentionLégale() {
             alt="Mentions légales"
             width={300}
             height={300}
-            className="w-[320px] md:w-[500px] md:h-[600px] 2xl:w-[700px] 2xl:h-[900px]"
+            className="w-[320px] md:w-[450px] md:h-[550px] 2xl:w-[700px] 2xl:h-[900px]"
             priority
           />
         </motion.figure>
