@@ -15,14 +15,12 @@ function ServiceGraphique() {
       classNameMain="2xl:h-[50vh] flex justify-center items-center font-semibold"
       classNameSection="w-[100vw] bg-black/30"
     >
-      <section>
-        <Btn
+      <Btn
           href="/contact"
-          className=" p-3 border-2 text-center text-white text-xl duration-300 font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:scale-110 hover:bg-white hover:text-black"
+          className=" text-white py-3 px-5 rounded-full   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
         >
           Contactez-nous
         </Btn>
-      </section>
     </SectionCitation>
   );
 }

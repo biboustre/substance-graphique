@@ -13,8 +13,9 @@ function PartenaireIdeal() {
 
   return (
     <SlideUpReveal
-      className="relative h-auto bg-[#62033F] parallaxe2"
+      className="relative h-auto bg-[#62033F] parallaxe2  bg-gradient-to-r from-black/90 to-transparent"
       style={{ backgroundImage: 'url("/images/imprimerie/goutes.webp")' }}
+
     >
       <section className="flex flex-col items-center justify-center gap-20 w-full bg-gradient-to-r from-black/90 to-transparent text-center py-28 ">
         <h1 className="text-center text-white font-bold text-3xl sm:text-4xl md:text-5xl px-2 md:px-0 ">
@@ -30,9 +31,9 @@ function PartenaireIdeal() {
         </p>
         <Btn
           href="/contact"
-          className=" text-white py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+          className=" text-white py-3 px-5 rounded-full   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
         >
-          DEVIS GRATUIT
+          Devis gratuit
         </Btn>
       </section>
     </SlideUpReveal>

@@ -1,5 +1,4 @@
 import React from "react";
-import TitleMain from "../../atoms/titles/TitleMain";
 import CardsPortfolioEchantillion from "./CardsPortfolioEchantillion";
 import data from "@/app/data/datas";
 
@@ -11,10 +10,7 @@ function PortfolioEchantillions() {
         backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
       }}
     >
-      <TitleMain
-        className="mb-20"
-        title="un aperçu de ce que nous pouvons vous proposer"
-      />
+      <h1 className="text-5xl font-bigNoodle uppercase text-center bg-gradient-to-r from-pink-600 via-pink-300 to-purple-600 bg-clip-text text-transparent"><span>Découvrez notre</span> <br /> <span className="text-6xl">portfolio</span></h1>
       <section className="grid grid-cols-1 justify-center gap-4 md:gap-y-36 px-1  py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] mx-auto">
         {data.echantillions.contentCards.map((card, index) => (
           <CardsPortfolioEchantillion
@@ -29,10 +25,6 @@ function PortfolioEchantillions() {
           />
         ))}
       </section>
-      <TitleMain
-        className="mt-28"
-        title="vous guider et s'assurer que le produit final correspond exactement à vos attentes"
-      />
     </section>
   );
 }

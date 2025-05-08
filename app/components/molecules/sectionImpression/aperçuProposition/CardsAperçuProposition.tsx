@@ -54,16 +54,22 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       }}
     >
       <Link href={href} className="size-full inline-block hover-cards">
-        <figure className="">
+        <motion.figure
+          initial={{ scale: 1.2 }} // Zoom initial de l'image
+          whileInView={{ scale: 1 }} // Dézoom progressif
+          viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 50% de l'image est visible
+          transition={{ duration: 2 }} // Durée de l'animation
+          className="relative size-full "
+        >
           <Image
             src={src}
             alt={alt}
             fill
-            quality={80}
+            quality={100}
             loading="lazy"
-            className="rounded-xl object-cover duration-500 group-hover:scale-110 hover:rounded-none"
+            className="rounded-xl object-cover duration-500 group-hover:scale-110 hover:rounded-none "
           />
-        </figure>
+        </motion.figure>
 
         <figcaption className="absolute inset-0 w-[110%] flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20 rounded-xl hover:rounded-none">
           <TitleMain className="text-2xl font-bold text-white" title={title} />
