@@ -9,6 +9,17 @@ import { submitContactFormData } from "@/app/types/form/submitContactFormData";
 import Image from "next/image";
 import TitleMain from "../atoms/titles/TitleMain";
 import datas from "@/app/data/datas";
+import { FaMapMarkerAlt, FaPhone, FaEnvelope } from "react-icons/fa";
+
+// Définir un type pour les clés des icônes
+type IconKey = "FaMapMarkerAlt" | "FaPhone" | "FaEnvelope";
+
+// Associer les icônes aux clés
+const icons: Record<IconKey, React.JSX.Element> = {
+  FaMapMarkerAlt: <FaMapMarkerAlt className="text-xl" />,
+  FaPhone: <FaPhone className=" text-xl" />,
+  FaEnvelope: <FaEnvelope className=" text-xl" />,
+};
 
 export default function ContactForm() {
   const [formData, setFormData] = useState<submitContactFormData>({
@@ -40,16 +51,24 @@ export default function ContactForm() {
 
   return (
     <section className="md:h-auto pt-20 bg-black lg:px-10">
-      <section className="flex flex-col md:flex-row  max-w-[1300px] mx-auto md:px-5 lg:px-0">
-        <section className={` text-white flex flex-col mx-auto items-center text-center md:items-start md:text-start lg:w-2/5 `}>
-          <p className="2xl:text-xl">{datas.contact.contactInfos.substance}</p>
+      <section className="flex flex-col md:flex-row  max-w-[1500px] mx-auto md:px-5 lg:px-0">
+        <section
+          className={` text-white flex flex-col gap-y-10 mx-auto items-center text-center md:items-start md:text-start lg:w-2/5 `}
+        >
+          <p className="lg:text-xl 2xl:text-xl">
+            {datas.contact.contactInfos.substance}
+          </p>
           <TitleMain
             title={datas.contact.contactInfos.title}
-            className="text-start"
+            className="text-start lg:text-7xl"
           />
-          <section>
+          <section className="flex flex-col gap-4">
             {datas.contact.contactInfos.infos.map((info, index) => (
-              <p className="2xl:text-xl" key={index}>{info}</p>
+              <div key={index} className="flex items-center gap-3">
+                {/* Affiche l'icône correspondante */}
+                {icons[info.icon as IconKey]}
+                <p className="2xl:text-xl">{info.text}</p>
+              </div>
             ))}
           </section>
           <Image
@@ -68,9 +87,8 @@ export default function ContactForm() {
             <section className="flex gap-4">
               <div className="w-1/2">
                 <Input
-                  placeholder="Nom"
                   type="text"
-                  name="lastName"
+                  name="Nom"
                   value={formData.lastName}
                   onChange={handleChange}
                   className="bg-transparent"
@@ -78,7 +96,6 @@ export default function ContactForm() {
               </div>
               <div className="w-1/2">
                 <Input
-                  placeholder="Email"
                   type="email"
                   name="email"
                   value={formData.email}
@@ -88,7 +105,6 @@ export default function ContactForm() {
               </div>
             </section>
             <Input
-              placeholder="Objet"
               type="text"
               name="objet"
               value={formData.objet}
@@ -97,18 +113,18 @@ export default function ContactForm() {
             />
 
             <section className="flex flex-col">
-              <label htmlFor="options" className="text-slate-400">
-                Sélectionnez une option <span className="text-white">*</span>
+              <label htmlFor="options" className="text-white">
+                Sélectionnez une option <span className="">*</span>
               </label>
               <select
                 name="option"
                 value={formData.option}
                 onChange={handleChange}
-                className="bg-black border-b border-b-slate-50 text-white p-2"
+                className="bg-black border-b border-b-slate-500/40 text-gray-500 p-2"
                 required
               >
                 <option value="" disabled>
-                  -- Sélectionnez une option --
+                  Sur quel sujet voulez-vous échanger ?
                 </option>
                 {datas.contact.contactForm.options.map((option, index) => (
                   <option key={index} value={option}>
@@ -124,14 +140,15 @@ export default function ContactForm() {
               onChange={handleChange}
               placeholder="Message"
             />
-            <SubmitButton className="mx-auto md:mx-0 mb-20 md:mb-0" text="Envoyer" />
+            <SubmitButton
+              className=" mb-20 md:mb-0"
+              text="Envoyer"
+            />
           </form>
           {successMessage && (
             <p className="mt-4 text-green-500">{successMessage}</p>
           )}
-          {errorMessage && (
-            <p className="mt-4 text-red-500">{errorMessage}</p>
-          )}
+          {errorMessage && <p className="mt-4 text-red-500">{errorMessage}</p>}
         </section>
       </section>
     </section>

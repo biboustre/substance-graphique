@@ -522,9 +522,9 @@ const dataTextes = {
       substance: "Substance graphique",
       title: "Contactez-nous",
       infos: [
-        "Laboratoire créatif",
-        "+212 7 70 09 10 84",
-        "contact@substancegraphique.com",
+        { text: "Laboratoire créatif", icon: "FaMapMarkerAlt" },
+        { text: "+212 7 70 09 10 84", icon: "FaPhone" },
+        { text: "contact@substancegraphique.com", icon: "FaEnvelope" },
       ],
     },
   },

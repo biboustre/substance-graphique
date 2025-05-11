@@ -111,13 +111,17 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
       {/* Titre principal */}
       <motion.section
-        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col  items-center justify-center text-center `}
+        className={`${classNameDescription} absolute inset-0 z-10 flex flex-col justify-center ${
+          isNative ? "items-center" : "md:items-start md:ml-[5%]"
+        } text-center sm:text-left px-4`}
       >
         {title && (
           <TextAnimation
             text={title}
             className={`  text-slate-200 break-words whitespace-normal ${
-              !isNative ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl" : "text-4xl max-w-[700px] sm:text-7xl font-extrabold tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
+              !isNative
+                ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl"
+                : "text-4xl max-w-[700px] sm:text-7xl font-extrabold tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
             }`}
           />
         )}
