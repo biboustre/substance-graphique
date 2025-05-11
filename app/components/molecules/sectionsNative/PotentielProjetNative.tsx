@@ -3,7 +3,7 @@
 import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
 import { motion, useAnimation, useInView } from "framer-motion"; // Importation des outils d'animation de Framer Motion
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+// import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "../../atoms/buttons/Btn";
 
 interface PotentielProjetNativeProps {
@@ -15,10 +15,10 @@ interface PotentielProjetNativeProps {
 function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
   const sectionRef = useRef<HTMLDivElement>(null); // Référence à la section principale pour détecter sa position dans le viewport
   const [translateY, setTranslateY] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
-  const controls = useAnimation(); // Contrôleur pour démarrer ou arrêter les animations
+  // const controls = useAnimation(); // Contrôleur pour démarrer ou arrêter les animations
   const imgRef = useRef<HTMLDivElement>(null); // Référence à l'image de la boule de peinture
 
-  useScrollAnimation(sectionRef, controls); // Hook personnalisé pour synchroniser les animations avec le défilement
+  // useScrollAnimation(sectionRef, controls); // Hook personnalisé pour synchroniser les animations avec le défilement
 
   const bgSrc2 = "/images/background-immeuble.webp"; // Image d'arrière-plan au premier plan
   const bgSrc = "/images/illustration-paralax3.webp"; // Image d'arrière-plan principal
@@ -83,7 +83,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
             transform: `translateY(${translateY}%)`, // Applique une translation verticale en fonction du défilement
             willChange: "transform", // Optimisation des performances pour les transformations
           }}
-          className="absolute inset-0 w-full h-full z-20"
+          className="absolute inset-0 w-full h-full z-20 "
         >
           <Image
             src={bgSrc2}
@@ -91,7 +91,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
             fill
             quality={100}
             loading="lazy"
-            className="object-left object-cover"
+            className=" object-cover scale-125"
           />
         </figure>
       )}

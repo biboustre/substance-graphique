@@ -6,6 +6,7 @@ import Image from "next/image";
 import CardsSkills from "./CardsSkills";
 import { motion, useTransform, useMotionValue } from "framer-motion";
 import Footer from "@/app/layout/footer/Footer";
+import { LiberezPotentielProjet } from "../sectionQrCode";
 
 const Skillz = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -13,6 +14,7 @@ const Skillz = () => {
   const [scrollPosition, setScrollPosition] = useState(0); // État pour suivre la position de défilement horizontal
   const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
   const scrollPositionTextDefilant = useMotionValue(0); // État pour suivre la position de défilement horizontal
+  const [translateX, setTranslateX] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
 
   useEffect(() => {
     const handleWheel = (event: WheelEvent) => {
@@ -29,29 +31,19 @@ const Skillz = () => {
       }
     };
 
-    // const handleScrollTextDefilant = () => {
-    //   if (scrollContainerRef.current) {
-    //     const scrollLeft = scrollContainerRef.current.scrollLeft;
-    //     scrollPositionTextDefilant.set(scrollLeft); // Met à jour la valeur de scrollPosition
-    //   }
-    // };
-
     const scrollContainer = scrollContainerRef.current;
     if (scrollContainer) {
       scrollContainer.addEventListener("wheel", handleWheel);
       scrollContainer.addEventListener("scroll", handleScroll);
-      // scrollContainer.addEventListener("scroll", handleScrollTextDefilant); 
     }
 
     return () => {
       if (scrollContainer) {
         scrollContainer.removeEventListener("wheel", handleWheel);
         scrollContainer.removeEventListener("scroll", handleScroll);
-        // scrollContainer.removeEventListener("scroll", handleScrollTextDefilant); 
       }
     };
-  }, [ scrollPositionTextDefilant ]); // Ajout de scrollPositionTextDefilant comme dépendance
-
+  }, [scrollPositionTextDefilant]); // Ajout de scrollPositionTextDefilant comme dépendance
 
   useEffect(() => {
     const updateScrollWidth = () => {
@@ -62,19 +54,18 @@ const Skillz = () => {
         );
       }
     };
-  
+
     const scrollContainer = scrollContainerRef.current;
     if (scrollContainer) {
       updateScrollWidth(); // Met à jour la largeur scrollable
     }
-  
+
     window.addEventListener("resize", updateScrollWidth);
-  
+
     return () => {
       window.removeEventListener("resize", updateScrollWidth);
     };
   }, []);
-
 
   // // Transformer la position de défilement horizontal en mouvement pour le texte
   const xTransform = useTransform(
@@ -98,11 +89,11 @@ const Skillz = () => {
       {/* section avec titre et texte */}
       <section
         ref={scrollContainerRef}
-        className="h-screen pt-40  flex overflow-y-hidden items-center hide-scrollbar w-auto gap-40 "
+        className="h-screen pt-40  flex overflow-y-hidden items-center hide-scrollbar w-auto "
         style={{ transition: "0.5s ease-out" }}
       >
         <section
-          className="text-white uppercase pl-5 lg:pl-14 h-full"
+          className="text-white uppercase pl-5 lg:pl-14 h-full mr-40"
           ref={sectionRef}
         >
           {/*SECTION avec titre et sous-titre */}
@@ -132,9 +123,8 @@ const Skillz = () => {
           </motion.h3>
         </section>
 
-
         {/* section contenant les cartes */}
-        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52">
+        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-40">
           {datas.aptitudes.cardsSkills.map((card, index) => (
             <CardsSkills
               key={index}
@@ -147,7 +137,14 @@ const Skillz = () => {
         </section>
 
         {/* texte de fin animé avant le footer */}
-        <section ref={sectionRef} className="flex flex-col">
+        <section
+          ref={sectionRef}
+          className="flex flex-col"
+          style={{
+            transform: `translateX(${translateX}%)`, // Applique une translation verticale en fonction du défilement
+            willChange: "transform", // Optimisation des performances pour les transformations
+          }}
+        >
           {datas.aptitudes.textEndSkills.map((text, index) => (
             <motion.p
               key={index}
@@ -160,12 +157,17 @@ const Skillz = () => {
                 stiffness: 50,
                 damping: 20,
               }}
-              className="text-slate-300 text-4xl md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[120vw]"
+              className="text-slate-300 text-4xl md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[100vw]"
             >
               {text}
             </motion.p>
           ))}
         </section>
+        <LiberezPotentielProjet
+          bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
+          classContent="w-[100vw] mr-64"
+        
+        />
         <Footer className="-rotate-90 fixed mr-32" classNameTexts="w-[400px]" />
       </section>
     </section>

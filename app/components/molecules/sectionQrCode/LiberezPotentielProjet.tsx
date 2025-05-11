@@ -9,12 +9,15 @@ import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Link from "next/link";
 import ScrollingText from "@/app/features/ScrollingText";
+import { usePathname } from "next/navigation";
 
 interface LiberezPotentielProjetProps {
   bgSrc: string;
+  className?: string;
+  classContent?: string;
 }
 
-function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
+function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPotentielProjetProps) {
   const [showScrollingText, setShowScrollingText] = useState(false);
   const { resetCursor } = useCursor(); // Utilisation du contexte
 
@@ -23,11 +26,16 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
 
   useScrollAnimation(sectionRef, controls);
 
+  const pathname = usePathname();
+  const isAptitudePage = pathname === "/aptitudes";
+
   return (
     <section
       ref={sectionRef}
-      className="relative h-auto bg-black parallaxe2"
-      style={{ backgroundImage: `url('${bgSrc}')` }}
+      className={isAptitudePage ? "bg-none" : `relative h-auto bg-black parallaxe2 ${className}`}
+      style={{
+        backgroundImage: isAptitudePage ? "none" : `url('${bgSrc}')`, 
+      }}
     >
       <motion.section
         ref={sectionRef}
@@ -50,7 +58,7 @@ function LiberezPotentielProjet({ bgSrc }: LiberezPotentielProjetProps) {
           <section
             onMouseEnter={() => setShowScrollingText(true)}
             onMouseLeave={() => setShowScrollingText(false)}
-            className="relative max-w-[700px] h-[400px] overflow-hidden hover-image" // Ajout de la classe hover-image
+            className={`relative max-w-[700px] h-[400px] overflow-hidden hover-image ${classContent}`} // Ajout de la classe hover-image
           >
             <section className="text-center flex flex-col items-center justify-center h-full gap-7">
               <TitleMain

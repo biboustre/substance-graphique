@@ -31,9 +31,9 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       case 1:
       case 2:
       case 5:
-        return "h-[350px] w-full md:h-[20vw] md:w-[35vw]  md:mx-auto max-w-[857px] max-h-[714px]";
+        return "h-[350px] w-full md:h-[18vw] md:w-[33vw]  max-w-[857px] max-h-[714px]";
       case 6:
-        return "h-[300px] w-full max-w-[840px] max-h-[510px] md:h-[30vw] md:w-[45vw] md:col-span-2 md:justify-self-center";
+        return "h-[300px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[30vw] md:w-[45vw] md:col-span-2 md:justify-self-center";
       default:
         return "h-[150px] w-full";
     }
@@ -41,7 +41,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
 
   return (
     <motion.figure
-      className={`relative group inline-block cursor-pointer overflow-hidden rounded-xl hover:rounded-none ${getFigureClass(
+      className={`relative group inline-block cursor-pointer overflow-hidden rounded-xl hover:rounded-none  ${getFigureClass(
         index
       )}`}
       initial={{ opacity: 0, y: 0 }}
@@ -71,7 +71,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
           />
         </motion.figure>
 
-        <figcaption className="absolute inset-0 w-[110%] flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20 rounded-xl hover:rounded-none">
+        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/20 rounded-xl hover:rounded-none">
           <TitleMain className="text-2xl font-bold text-white" title={title} />
           <p className="text-lg text-white">{text}</p>
         </figcaption>

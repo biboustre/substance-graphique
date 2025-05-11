@@ -6,16 +6,17 @@ import data from "@/app/data/datas";
 
 const AperçuProposition: React.FC = () => {
   return (
-    <section className="relative bg-pink-800 bg-gradient-to-r from-black/90 to-transparent text-white py-32 parallaxe2" style={
-      {
-        backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
-      }
-    }>
+    <section
+      className="relative bg-gradient-to-r from-black via-[#4a0d2e] to-[#581c34]  text-white py-32 parallaxe2"
+     style={{
+        backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), url('${data.impression.aperçuProposition.bgSrc}')`,
+      }}
+    >
       <TitleMain
         className="mb-20"
         title="un aperçu de ce que nous pouvons vous proposer"
       />
-      <section className="grid grid-cols-1 gap-4 md:gap-y-36 md:grid-cols-2 px-5 items-center py-20 max-w-[2300px] mx-auto">
+      <section className="flex flex-wrap justify- items-center px-0 py-20 gap-28 max-w-[2300px] md:px-20 mx-auto">
         {data.impression.aperçuProposition.contentCards.map((card, index) => (
           <CardsAperçuProposition
             key={index}

@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useRef } from "react";
-import { /*motion*/ useAnimation } from "framer-motion";
-import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
+// import React, { useRef } from "react";
+// import { /*motion*/ useAnimation } from "framer-motion";
+// import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 // import Image from "next/image";
 import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
@@ -32,10 +32,10 @@ function SectionCitation({
   classNameSection,
   style,
 }: SectionCitationProps) {
-  const controls = useAnimation();
-  const sectionRef = useRef<HTMLDivElement>(null);
+  // const controls = useAnimation();
+  // const sectionRef = useRef<HTMLDivElement>(null);
 
-  useScrollAnimation(sectionRef, controls);
+  // useScrollAnimation(sectionRef, controls);
 
   return (
     <SlideUpReveal
