@@ -63,8 +63,8 @@ const dataTextes = {
       {
         id: 3,
         bgSrcDesktop: "/images/native/echantillons-background.webp",
-        bgSrcMobile: "/images/native/echantillons mobile.webp",
-        imgSrc: "/images/native/echantillon-nativ.webp",
+        bgSrcMobile: "/images/native/echantillons-mobile.webp",
+        imgSrc: "/images/goutte-echantillon.webp",
         alt: "échantillons",
         title: "échantillons",
         subtitle:
