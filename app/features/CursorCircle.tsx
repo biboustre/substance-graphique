@@ -12,6 +12,7 @@ const CursorCircle: React.FC = () => {
     cursorImage: null as string | null,
     size: 40, // Taille par défaut du curseur
     backgroundColor: "transparent", // Couleur de fond par défaut
+    border: "gray", // Bordure par défaut
     text: null as string | null, // Texte par défaut (aucun texte)
   });
 
@@ -35,6 +36,7 @@ const CursorCircle: React.FC = () => {
           cursorImage: null, // Pas d'image
           size: 100, // Taille du curseur
           backgroundColor: "white", // Fond blanc
+          border:'transparent',
           text: "voir plus", // Texte à afficher
         }));
       } else if (target.closest(".hover-image")) {
@@ -52,6 +54,7 @@ const CursorCircle: React.FC = () => {
           cursorImage: null, // Pas d'image
           size: 100, // Taille du curseur
           backgroundColor: "white", // Fond blanc
+          border:'transparent',
           text: "voir plus", // Texte à afficher
         }));
       }
@@ -71,6 +74,7 @@ const CursorCircle: React.FC = () => {
           cursorImage: null,
           size: 40,
           backgroundColor: "transparent",
+          border: "gray",
           text: null, // Réinitialise le texte
         }));
       }
@@ -139,6 +143,7 @@ const CursorCircle: React.FC = () => {
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundColor: cursorStyle.backgroundColor || "transparent", // Fond blanc si défini
+         border: `2px solid ${cursorStyle.border}`, // Applique la bordure rouge
       }}
       onClick={handleClick} // Réinitialise le curseur au clic
     >

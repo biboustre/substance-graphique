@@ -8,8 +8,8 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function InfosImpression() {
   return (
     <SlideUpReveal
-      className="relative h-auto flex items-center justify-center py-20 px-1 md:px-0 xl:py-32 parallaxe2"
-      style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")'}}
+      className="relative h-auto flex items-center justify-center py-20 px-1 md:px-0  parallaxe2"
+      style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")', filter: "brightness(0.8)",}}
     >
       <section className="flex flex-wrap lg:flex-nowrap lg:flex-row gap-20 sm:gap-40 md:gap-16 lg:gap-5 ">
         {data.impression.infosImpression.icons.map((icon, index) => (
@@ -27,13 +27,13 @@ function InfosImpression() {
                 loading="lazy"
                 className="w-20 h-20 xl:w-28 xl:h-28 2xl:w-24 2xl:h-24"
               />
-              <figcaption className=" xl:max-w-[240px]">
-                <h2 className="font-bold text-[16px] lg:text-[16px]  xl:text-[20px] 2xl:text-[24px] ">
+              <figcaption className=" ">
+                <h2 className="font-bold text-[16px] lg:text-[13px]  xl:text-[18px] 2xl:text-[24px] font-montserrat max-w-[200px]">
                   {icon.title}
                 </h2>
               </figcaption>
             </figure>
-            <p className="text-center text-[14px] md:text-[15px] xl:w-auto 2xl:text-[20px] 2xl:font-medium">
+            <p className="text-center text-[14px] text-zinc-100  md:text-[13px] xl:w-auto 2xl:text-[180px] 2xl:font-medium font-montserrat max-w-[160px]">
               {icon.text}
             </p>
           </section>

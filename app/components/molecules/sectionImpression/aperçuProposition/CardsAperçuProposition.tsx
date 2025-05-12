@@ -44,8 +44,8 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       className={`relative group inline-block cursor-pointer overflow-hidden rounded-xl hover:rounded-none  ${getFigureClass(
         index
       )}`}
-      initial={{ opacity: 0, y: 0 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y: 0,  }}
+      whileInView={{ opacity: 1, y: 0,  }}
       whileHover={{ scale: 0.95 }}
       viewport={{ once: true }}
       transition={{

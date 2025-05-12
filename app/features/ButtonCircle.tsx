@@ -40,8 +40,12 @@ function ButtonCircle() {
       initial={{ opacity: 1, x: 0 }}
       animate={isButtonHidden ? { opacity: 0, x: -200 } : { opacity: 1, x: 0 }}
       transition={{ duration: 1, ease: "easeInOut" }}
-      className={`absolute z-10 left-16 -bottom-16 bg-transparent cursor-pointer 
-         ${isButtonHidden ? "transform -translate-x-[290px] opacity-0" : "opacity-100"}
+      className={`absolute z-50 left-16 -bottom-16 bg-transparent cursor-pointer 
+         ${
+           isButtonHidden
+             ? "transform -translate-x-[290px] opacity-0"
+             : "opacity-100"
+         }
          `}
       onClick={handleScrollButtonClick}
     >
@@ -55,7 +59,7 @@ function ButtonCircle() {
           width={192}
           height={192}
           loading="lazy"
-          className="w-[192px] h-[192px]"
+          className="w-[192px] h-[192px] filter grayscale"
         />
       </motion.figure>
       <svg
@@ -69,7 +73,7 @@ function ButtonCircle() {
           strokeLinecap="round"
           strokeLinejoin="round"
           strokeWidth="2"
-          d="M19 14l-7 7m0 0l-7-7m7 7V3"
+          d="M5 10l7 7 7-7"
         />
       </svg>
     </motion.button>

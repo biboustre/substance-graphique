@@ -61,7 +61,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   return (
     <section
       ref={sectionRef}
-      className={`relative h-screen w-full bg-gradient-to-t from-black to-transparent overflow-hidden ${classNameContainer}`}
+      className={`relative h-screen z-20 w-full bg-gradient-to-t from-black to-transparent  ${classNameContainer}`}
     >
       {/* Image ou vidéo de fond */}
       {videoSrc ? (

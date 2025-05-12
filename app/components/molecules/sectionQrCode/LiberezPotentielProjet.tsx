@@ -69,7 +69,7 @@ function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPoten
                     : "opacity-100"
                 } `}
               />
-              <p className="text-white text-xl xl:text-2xl">
+              <p className="text-white text-xl xl:text-2xl font-montserrat">
                 {data.qrCode.liberezPotentielProjet.text}
               </p>
             </section>

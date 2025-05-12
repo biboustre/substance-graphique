@@ -8,8 +8,8 @@ const AperçuProposition: React.FC = () => {
   return (
     <section
       className="relative bg-gradient-to-r from-black via-[#4a0d2e] to-[#581c34]  text-white py-32 parallaxe2"
-     style={{
-        backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), url('${data.impression.aperçuProposition.bgSrc}')`,
+      style={{
+        backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), url('${data.impression.aperçuProposition.bgSrc}')`,
       }}
     >
       <TitleMain

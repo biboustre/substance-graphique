@@ -2,18 +2,18 @@ import React from "react";
 
 interface HamburgerButtonProps {
   isOpen: boolean;
-  onMouseEnter: () => void;
+  onclick: () => void;
   className?: string;
 }
 
 const HamburgerBtn: React.FC<HamburgerButtonProps> = ({
-  onMouseEnter,
+  onclick,
   className,
   isOpen,
 }) => {
   return (
     <button
-      onMouseEnter={onMouseEnter}
+      onClick={onclick}
       className={`focus:outline-none ${className}`}
     >
       {isOpen ? (

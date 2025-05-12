@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
@@ -11,22 +11,25 @@ interface NavHeaderProps {
 
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   const [hoveredLink, setHoveredLink] = useState<string | null>(null);
-  const [animationComplete, setAnimationComplete] = useState(false); // État pour suivre la fin de l'animation
+  const [isClosing, setIsClosing] = useState(false); // État pour gérer la fermeture différée du fond noir
 
-  useEffect(() => {
-    if (isOpen) {
-      setAnimationComplete(false); // Réinitialise l'état lorsque le menu s'ouvre
-    }
-  }, [isOpen]);
+  const handleCloseMenu = () => {
+    setIsClosing(true); // Démarre la fermeture différée pour le fond noir
+    setTimeout(() => {
+      closeMenu(); // Ferme réellement le menu après un délai
+      setIsClosing(false); // Réinitialise l'état
+    }, 1000); // Délai pour la disparition du fond noir
+  };
 
   return (
     <nav
-      className={`fixed inset-0 bg-black flex flex-col items-center justify-center z-90 navHeader ${
-        isOpen ? "nav-open" : "nav-close"
+      className={`fixed inset-0 flex flex-col items-center justify-center z-90 navHeader ${
+        isOpen || isClosing ? "bg-black nav-open" : "bg-transparent nav-close"
       }`}
     >
+      {/* Bouton de fermeture */}
       <Btn
-        onClick={closeMenu}
+        onClick={handleCloseMenu}
         className="absolute top-9 right-7 text-white focus:outline-none"
       >
         <svg
@@ -45,37 +48,32 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
         </svg>
       </Btn>
 
+      {/* Liste des liens */}
       <ul className="text-white text-6xl uppercase flex flex-col gap-4">
         <AnimatePresence>
-          {isOpen &&
+          {isOpen && !isClosing && // Les liens disparaissent immédiatement
             datas.linksHearder.map((link) => (
               <motion.li
                 key={link.number}
                 className={`relative flex items-center justify-center font-bigNoodle ${
                   hoveredLink && hoveredLink !== link.number
-                    ? "text-zinc-600/50 duration-200"
-                    : animationComplete
-                    ? "duration-200"
+                    ? "text-zinc-700 duration-200"
                     : ""
                 }`}
-                initial={{ opacity: 0, y: 50 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -50 }}
+                initial={{ opacity: 0, y: 50 }} // Animation d'apparition
+                animate={{ opacity: 1, y: 0 }} // Animation d'état visible
+                exit={{ opacity: 0, y: -50,  }} // Animation de fermeture (disparaît vers le haut)
                 transition={{
-                  duration: 0.5,
-                  delay: parseInt(link.number) * 0.1,
-                }}
-                onAnimationComplete={() => {
-                  if (link.number === datas.linksHearder[datas.linksHearder.length - 1].number) {
-                    setAnimationComplete(true); // Marque l'animation comme terminée après le dernier lien
-                  }
+                  duration: 0.6,
+                  ease: [0.25, 0.1, 0.25, 1],
+                  delay: parseInt(link.number) * 0.08,
                 }}
                 onMouseEnter={() => setHoveredLink(link.number)}
                 onMouseLeave={() => setHoveredLink(null)}
               >
                 <Link
                   href={link.href}
-                  onClick={closeMenu}
+                  onClick={handleCloseMenu}
                   className="flex items-center"
                 >
                   <span className="text-2xl transform -translate-y-1/2">

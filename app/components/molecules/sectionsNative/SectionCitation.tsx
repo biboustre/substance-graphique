@@ -44,33 +44,33 @@ function SectionCitation({
       style={style}
     >
       <section
-        className={`${classNameSection}  h-auto py-28  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
+        className={`${classNameSection}  h-auto py-20  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
       >
         <hr
-          className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
+          className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
         />
         {title && (
           <TitleMain
             title={title}
-            className={`text-white tracking-wide md:text-[50px] 2xl:text-[70px]  ${classNameTitle}`}
+            className={`text-white tracking-wide 2xl:text-[70px]  ${classNameTitle}`}
           />
         )}
         {Array.isArray(text) ? (
           text.map((line, index) => (
             <p
               key={index}
-              className={`text-white text-2xl 2xl:4xl    ${classNameText}`}
+              className={`text-white text-2xl font-montserrat 2xl:4xl   ${classNameText}`}
             >
               {line}
             </p>
           ))
         ) : (
-          <p className={`text-white text-2xl 2xl:4xl    ${classNameText}`}>
+          <p className={`text-white text-2xl 2xl:4xl font-montserrat  ${classNameText}`}>
             {text}
           </p>
         )}
         <hr
-          className={`w-[80%] md:w-[50vw] border-pink-500/50 border-[1.4px] ${classNameHr}`}
+          className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
         />
         {children}
       </section>

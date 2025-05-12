@@ -8,6 +8,7 @@ import Btn from "@/app/components/atoms/buttons/Btn";
 import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 import { useInView } from "react-intersection-observer";
+import SubtitleMain from "../../atoms/SubtitleMain";
 
 const ComportementSubstance: React.FC = () => {
   const controls = useAnimation();
@@ -48,9 +49,8 @@ const ComportementSubstance: React.FC = () => {
       <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32">
         <section className="text-white flex flex-col gap-4">
           <TitleMain title="comportement de la substance" />
-          <h2 className="text-center text-xl font-bold">
-            Du concept à la création, nous maîtrisons la formule
-          </h2>
+          <SubtitleMain className="text-center text-xl font-bold" subtitle="Du concept à la création, nous maîtrisons la formule" />
+            
         </section>
         <figure className="flex flex-col items-center h-auto relative">
           {isMobile ? (

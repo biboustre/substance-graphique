@@ -21,6 +21,12 @@
 }
 
 @font-face {
+  font-family: "Montserrat";
+  font-weight: 600;
+  src: url("/fonts/Montserrat-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
   font-family: "Ubuntu";
   font-style: italic;
   font-weight: 400;
@@ -31,6 +37,7 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  /* background-color: #723e56; */
 }
 
 

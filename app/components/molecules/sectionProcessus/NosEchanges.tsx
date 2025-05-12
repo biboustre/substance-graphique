@@ -51,7 +51,7 @@ function NosEchanges() {
               className="py-10 border-t-2 w-[90%] mx-auto"
             >
               <SubtitleNosEchanges text={step.title} />
-              <p className="2xl:text-xl">{step.description}</p>
+              <p className="2xl:text-xl font-montserrat">{step.description}</p>
             </section>
           ))}
         </section>

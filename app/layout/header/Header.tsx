@@ -11,7 +11,7 @@ const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isImageVisible, setIsImageVisible] = useState(true);
 
-  const handleMouseEnter = () => {
+  const handleClickEnter = () => {
     setIsOpen(true);
   };
 
@@ -80,10 +80,10 @@ const Header: React.FC = () => {
           />
           contact !
         </Link>
-        <section className="rounded-full p-2 border-2">
+        <section className=" p-2 ">
           <HamburgerBtn
             isOpen={isOpen}
-            onMouseEnter={handleMouseEnter}
+            onclick={handleClickEnter}
             className="text-white h-full"
           />
           <NavHeader isOpen={isOpen} closeMenu={closeMenu} />

@@ -13,10 +13,13 @@ import ScrollingText from "@/app/features/ScrollingText";
 function TheSolution() {
   return (
     <SlideUpReveal
-      className="relative h-auto bg-pink-800 text-white parallaxe2"
-      style={{ backgroundImage: 'url("/images/imprimerie/fond-sushi.webp")' }}
+      className="relative h-auto  text-white parallaxe2 "
+      style={{
+        backgroundImage:
+          'linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), url("/images/imprimerie/fond-sushi.webp")',
+      }}
     >
-      <section className="flex flex-col items-center justify-center w-full bg-gradient-to-r from-black/90 to-transparent pt-28 ">
+      <section className="flex flex-col items-center justify-center w-full pt-28 ">
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}
@@ -37,14 +40,14 @@ function TheSolution() {
               key={index}
               title={accordéon.title}
               content={accordéon.content}
-              className="w-[90%] md:w-full mx-auto py-4"
+              className="w-[90%] md:w-full mx-auto py-"
               classNameTitle="text-base text-center sm:text-start sm:text-lg md:text-xl"
             />
           ))}
         </section>
         <Btn
           href="/contact"
-          className=" mt-24 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl bg-gradient-to-r from-purple-700 via-pink-200 to-purple-700 tracking-wider"
+          className=" mt-24 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl tracking-wider border-2 hover:text-black hover:bg-white transition duration-300"
         >
           DEVIS GRATUIT
         </Btn>
