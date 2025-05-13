@@ -38,7 +38,7 @@ function ComingSoon() {
         className="mx-auto pb-20"
       />
       <SlideUpReveal
-        className="h-[60vh] sm:h-[80vh] md:h-screen  flex flex-col items-center justify-center"
+        className="h-[60vh] sm:h-[80vh] md:h-auto  flex flex-col items-center justify-center"
         classNameImg=""
         src={datas.formation.comingSoon.bgSrc}
         alt={datas.formation.comingSoon.alt}
