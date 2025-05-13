@@ -85,7 +85,7 @@ function NosEchanges() {
         />
       </figure>
 
-      <ScrollingText text=" - le laboratoire créatif" className="" />
+      <ScrollingText text=" - le laboratoire créatif substance graphique" />
     </SlideUpReveal>
   );
 }

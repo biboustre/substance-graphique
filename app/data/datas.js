@@ -405,24 +405,28 @@ const dataTextes = {
       text: "Pourquoi Choisir Notre Service d'imprimerie ?",
       accordéons: [
         {
-          title: "1. Qualité d'impression supérieure",
+          title: "1. Expertise Graphique Inégalée ",
+          subtitle: "En tant que graphistes expérimentés, nous avons consacré des années à perfectionner notre art et notre savoir-faire.",
           content:
-            "Nous utilisons les dernières technologies d'impression pour garantir une qualité d'impression supérieure.",
+            "Nous comprenons les nuances de chaque projet et savons comment traduire vos visions en créations imprimées exceptionnelles. Que vous ayez besoin de brochures élégantes, , de flyers dynamiques d’affiches ou de vitrophanies percutantes, nous avons l'expertise nécessaire pour répondre à vos attentes ",
         },
         {
-          title: "2. Délais de livraison rapides",
+          title: "2. Une Collaboration avec les Meilleurs Fournisseurs",
+          subtitle: "Nous collaborons depuis plusieurs années avec des fournisseurs de confiance, ce qui nous permet de vous offrir une gamme exceptionnelle de produits et supports pour tous vos besoins en communication d’entreprise et publicité.",
           content:
-            "Nous respectons les délais de livraison pour que vous puissiez recevoir vos impressions à temps.",
+            "Nous mettons un point d'honneur à la rapidité et à la qualité, en utilisant les meilleurs papiers couchés et les techniques de façonnage les plus raffinées,. Des machines d’impression numérique et offset à la pointe de la technologie pour un rendu des couleurs et des détails en haute définition. Nous allions innovation et technologie pour vous offrir des solutions d'impression à la pointeL’optimisation des procédures de production de nos imprimeurs permet de baisser les coûts d'impression pour pouvoir proposer des prix compétitifs, tout en offrant un service de haute qualité aux professionnels pour la réalisation de leurs projets d’impression.",
         },
         {
-          title: "3. Service client exceptionnel",
+          title: "3. Une Solution Unique pour Votre Problème",
+          subtitle: "Vous cherchez à marquer les esprits avec des supports imprimés qui se distinguent ? Vous êtes au bon endroit !",
           content:
-            "Notre équipe de service client est là pour vous aider à chaque étape du processus d'impression.",
+            "Notre approche personnalisée garantit que chaque projet est conçu pour réponde spécifiquement à vos besoins, qu’il s’agisse de renforcer votre image de marque, de promouvoir un événement ou d’attirer de nouveaux clients. Nous ne nous contentons pas de suivre les tendances ; nous les créons. Nous offrons une solution globale, du concept initial à la livraison finale, pour assurer un résultat à la hauteur de vos ambitions.",
         },
         {
-          title: "4. Prix compétitifs",
+          title: "4. Un Service Personnalisé et Unique",
+          subtitle: " Vous bénéficiez d’une attention particulière et d’une approche individualisée à chaque étape de votre projet",
           content:
-            "Nous proposons des prix compétitifs pour que vous puissiez obtenir les meilleurs résultats sans vous ruiner.",
+            "Contrairement aux services d’impression standardisés, nous nous engageons à vous offrir une expérience sur-mesure. Vous bénéficiez d’une attention particulière et d’une approche individualisée à chaque étape de votre projet.",
         },
       ],
     },
@@ -573,25 +577,25 @@ const dataTextes = {
       accordéons: [
         {
           title: "Qu'est-ce qu'un QR Code  ? ",
-          text: "Un outil digital super intuitif pour stocker des données .",
+          subtitle: "Un outil digital super intuitif pour stocker des données .",
           content:
             "Les QR Codes sont bien plus que de simples images. Ils représentent une version bidimensionnelle évoluée du code-barre. Ils constituent des ponts numériques entre le monde physique et le monde en ligne, permettant un large éventail d'interactions. Il a la capacité de transmettre une vaste gamme d'informations presque instantanément grâce au scan d'un appareil mobile. Même si les QR Codes sont endommagés, ils conservent des clés de données structurales répétitives. Ces redondances permettent à près de 30 % de la structure du code de subir des dommages sans affecter sa lisibilité sur les scanners.Avec nos solutions, vous pouvez créer des QR Codes qui dirigent vos clients vers des sites web, des vidéos, des formulaires de contact, des cartes de visites ,des coupons promotionnels, des liens de paiement et bien plus encore.",
         },
         {
           title: "Quels sont les avantages de l'utilisation des QR Codes ?",
-          text: "Les QR codes offrent une méthode rapide et efficace de transfert d'informations numériques via des appareils mobiles.",
+          subtitle: "Les QR codes offrent une méthode rapide et efficace de transfert d'informations numériques via des appareils mobiles.",
           content:
             "Ils gagnent en popularité en raison de leur polyvalence. Esthétiques et très intuitifs , ils offrent une expérience à vos clients qui va permettre de leur faciliter leurs interactions avec votre activité et votre entreprise. Vous pouvez les utiliser pour recueillir des commentaires afin d'améliorer vos produits ou services, accroître l'engagement des clients avec des images ou des vidéos, ou même promouvoir votre entreprise via des événements , leur faciliter les paiements . Tout cela peut être fait avec un seul scan !",
         },
         {
           title: "QR Code Statique VS QR Code Dynamique",
-          text: "Les QR codes statiques conservent les données de manière fixe tandis que les QR codes dynamiques permettent une mise à jour et une gestion flexibles des informations contenues.",
+          subtitle: "Les QR codes statiques conservent les données de manière fixe tandis que les QR codes dynamiques permettent une mise à jour et une gestion flexibles des informations contenues.",
           content:
             "QR Code Statique : Les QR codes statiques contiennent des données codées directement dans le code lui-même. Une fois créés, les informations qu'ils contiennent ne peuvent pas être modifiées. Ils sont généralement utilisés pour des informations permanentes comme des liens vers une URL, les numéros de téléphone, les adresses e-mail, etc. Ils sont souvent utilisés lorsque les informations qu'ils représentent ne changent pas fréquemment. Pour cette raison, les QR Codes statiques ne sont pas idéaux pour les entreprises ou les campagnes marketing. Ils ne permettent pas de suivre les métriques et ne peuvent pas être modifiés une fois créés, ce qui limite leur utilité pour l'adaptation aux besoins changeants d'une entreprise ou d'une campagne marketing. QR Code Dynamique : Les QR codes dynamiques sont créés via une plateforme qui permet de modifier les données qu'ils contiennent, même après qu'ils aient étés crées et imprimés. Les informations qu'ils contiennent ne sont pas stockées directement dans le code, mais plutôt sur un serveur distant.Cela permet de modifier les informations contenues dans le QR code sans avoir besoin de créer un nouveau code. Ils sont utiles dans des situations où les informations peuvent changer fréquemment, comme dans le cas de campagnes publicitaires, de menus de restaurants, de billets d'événements, etc. Les QR Codes dynamiques offrent la possibilité de mettre à jour, modifier et changer le type de QR Code autant de fois que nécessaire, ce qui en fait la solution idéale pour les besoins commerciaux et marketing. En résumé, les QR codes statiques sont utilisés pour des informations permanentes et ne peuvent pas être modifiés une fois créés, tandis que les QR codes dynamiques offrent la flexibilité de modifier les données qu'ils contiennent à tout moment.",
         },
         {
           title: "D'autres avantages des QR Codes Dynamiques ?",
-          text: " Ils permettent une flexibilité et une adaptation en temps réel des informations qu'ils contiennent, offrant ainsi une meilleure gestion.",
+          subtitle: " Ils permettent une flexibilité et une adaptation en temps réel des informations qu'ils contiennent, offrant ainsi une meilleure gestion.",
           content:
             "Aussi, plus vous incluez d'informations dans un QR Code statique, plus sa structure devient grande et complexe ce qui peut etre un probleme si l'on doit l'integrer en taille reduite. En revanche, pour un code dynamique, le contenu destiné aux scanners n'est pas directement intégré dans le code lui-même, mais il est associé à une courte URL de redirection. Ainsi, le code reste compact plus esthétique et plus facile à intégrer dans vos supports d'impression et vos designs d'emballage. Une des fonctionnalités les plus puissantes des codes dynamiques réside dans leur capacité à capturer et à mesurer les statistiques publicitaires à chaque fois qu'ils sont scannés. Vous pouvez obtenir des informations détaillées sur le moment, le lieu et l'appareil utilisé lors de chaque analyse. De plus, vous pouvez ajouter des données sur la campagne, telles que le support utilisé, la période de diffusion, le tirage, et même réinitialiser les analyses pour générer des rapports au format CSV. Cela vous permet d'optimiser efficacement vos campagnes marketing en comprenant mieux l'engagement de votre public.",
         },

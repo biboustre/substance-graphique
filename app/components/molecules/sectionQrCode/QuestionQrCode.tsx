@@ -26,9 +26,11 @@ function QuestionQrCode() {
           <Accordéon
             key={index}
             title={question.title}
-            text={question.text}
+            subtitle={question.subtitle}
             content={question.content}
-            className=""
+            classContainerTitle="gap-0 "
+            classSubtitle="max-w-[800px]"
+            classNameTitle="text-[22px] md:text-3xl 2xl:text-3xl"
           />
         ))}
       </SlideUpReveal>

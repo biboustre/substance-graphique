@@ -8,6 +8,9 @@ interface AccordionProps {
   className?: string;
   text?: string;
   classNameTitle?: string;
+  subtitle?: string;
+  classContainerTitle?: string;
+  classSubtitle?: string;
 }
 
 const Accordéon: React.FC<AccordionProps> = ({
@@ -16,6 +19,9 @@ const Accordéon: React.FC<AccordionProps> = ({
   className,
   text,
   classNameTitle,
+  subtitle,
+  classContainerTitle,
+  classSubtitle,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -33,15 +39,22 @@ const Accordéon: React.FC<AccordionProps> = ({
   }, [isOpen]);
 
   return (
-    <section className={`relative pl-2 md:pl-0 ${className}`}>
-      <section className="flex justify-between items-center pl-2 sm:pl-0">
-        <h2
-          className={`text-2xl md:text-[27px] 2xl:text-[30px] font-bold w-[80%] ${classNameTitle}`}
+    <section className={`relative h-auto pl-2 md:pl-0 ${className}`}>
+      <section className="flex justify-between h-auto items-center pl-2 sm:pl-0">
+        <section className={`flex flex-col  py-6 max-w-[900px] ${classContainerTitle}`}>
+          <h2
+          className={`text-base sm:text-start  font-bold ${classNameTitle}`}
         >
           {title}
         </h2>
+        
+        {subtitle && (
+        <p style={{lineHeight: 1.1}} className={`text-zinc-300 md:text-[20px] 2xl:text-[20px]  ${classSubtitle}`}>{subtitle}</p>
+        )}
+        </section>
+        
         <button
-          className=" px-4 sm:px-0 pt-4  text-xl font-bold text-white"
+          className=" px-4 sm:px-0 pt-  text-xl font-bold text-white"
           onClick={toggleAccordion}
         >
           <span className="text-6xl font-normal">{isOpen ? "-" : "+"}</span>
@@ -55,10 +68,10 @@ const Accordéon: React.FC<AccordionProps> = ({
       )}
       <div
         ref={contentRef}
-        className="overflow-hidden transition-[max-height] duration-500 ease-in-out max-h-0"
+        className="overflow-hidden duration-500 ease-in-out max-w-[1100px]"
       >
-        <aside className="px-2 text-zinc-300 text-center w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
-          <p>{content}</p>
+        <aside className="  text-zinc-300 pl-2 w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
+          <p className="pb-6">{content}</p>
         </aside>
       </div>
       <style jsx>{`

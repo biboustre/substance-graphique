@@ -52,7 +52,7 @@ function SectionCitation({
         {title && (
           <TitleMain
             title={title}
-            className={`text-white tracking-wide 2xl:text-[70px]  ${classNameTitle}`}
+            className={`text-white tracking-wide  ${classNameTitle}`}
           />
         )}
         {Array.isArray(text) ? (
@@ -65,7 +65,10 @@ function SectionCitation({
             </p>
           ))
         ) : (
-          <p className={`text-white text-2xl 2xl:4xl font-montserrat  ${classNameText}`}>
+          <p
+            style={{ lineHeight: "1.2" }}
+            className={`text-white text-2xl 2xl:4xl font-montserrat ${classNameText}`}
+          >
             {text}
           </p>
         )}

@@ -29,7 +29,7 @@ function TheSolution() {
             title={data.impression.solution.title}
             className="text-fuchsia-300 md:text-[75px] lg:text-[130px]"
           />
-          <h3 className="text-center py-20 font-bold text-xl px-2 md:px-0 lg:text-3xl 2xl:text-4xl">
+          <h3 className="text-center py-20 font-bold text-xl px-2 md:px-0 lg:text-4xl 2xl:text-5xl">
             {data.impression.solution.text}
           </h3>
         </section>
@@ -41,13 +41,15 @@ function TheSolution() {
               title={accordéon.title}
               content={accordéon.content}
               className="w-[90%] md:w-full mx-auto py-"
-              classNameTitle="text-base text-center sm:text-start sm:text-lg md:text-xl"
+              classContainerTitle="gap-3"
+              classNameTitle="sm:text-lg md:text-2xl 2xl:text-3xl"
+              subtitle={accordéon.subtitle}
             />
           ))}
         </section>
         <Btn
           href="/contact"
-          className=" mt-24 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl tracking-wider border-2 hover:text-black hover:bg-white transition duration-300"
+          className=" mt-24 py-3 px-5 rounded-full font-bold font-bigNoodle text-3xl tracking-wider border-2 hover:text-black hover:bg-white transition duration-300 hover:scale-110"
         >
           DEVIS GRATUIT
         </Btn>

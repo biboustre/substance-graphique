@@ -18,7 +18,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   className,
   classNameText,
   direction = "left",
-  speed = 250, // Vitesse par défaut
+  speed = 450, // Vitesse par défaut
 }) => {
   const controls = useAnimation();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -38,7 +38,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
   return (
     <section
       ref={containerRef}
-      className={`relative overflow-hidden w-full h-[90px] sm:h-[150px] lg:h-[180px] max-w-full text-white flex items-center ${className}`}
+      className={`relative overflow-hidden w-full h-[100px] sm:h-[160px] lg:h-[195px] max-w-full text-white flex items-center ${className}`}
     >
       <motion.section
         className={`absolute whitespace-nowrap text-[90px] sm:text-[150px] lg:text-[180px] uppercase flex  ${classNameText}`}

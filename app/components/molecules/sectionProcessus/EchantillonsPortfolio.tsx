@@ -13,20 +13,20 @@ function EchantillonsPortfolio() {
           "url('/images/native/background echantillons portfolio.webp')",
       }}
     >
-      <section className="flex flex-col items-center pt-20 pb-28 gap-14 h-full text-white md:px-32">
+      <section className="flex flex-col items-center pt-20 pb-28 gap-14 h-full text-white ">
         <section className="flex flex-col items-center">
           <TitleMain
             title={data.processus.echantillonPortfolio.title}
             className="md:text-9xl"
           />
-          <h2 className="font-bigNoodle text-5xl">PORTFOLIO</h2>
+          <h2 className="font-bigNoodle text-5xl md:text-7xl">PORTFOLIO</h2>
         </section>
-        <p className="text-2xl md:text-3xl 2xl:text-4xl font-montserrat font-semibold text-center px-2 sm:px-0 max-w-[900px]">
+        <p className="text-2xl md:text-3xl 2xl:text-4xl max-w-[600px] md:max-w-[700px] font-montserrat font-semibold text-center px-2 sm:px-0 2xl:max-w-[900px]">
           {data.processus.echantillonPortfolio.text}
         </p>
         <Btn
           href="/echantillions"
-          className="px-4 py-3 border-2 text-center text-white text-3xl font-bold rounded-full  mt-10 2xl:mt-20 hover:bg-white hover:text-black"
+          className="px-4 pb-3 pt-2 border-2 text-center text-white text-2xl font-montserra tracking-wider font-semibold rounded-full  hover:bg-white hover:text-black"
         >
           Analyser
         </Btn>

@@ -81,7 +81,7 @@ function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPoten
                   : "opacity-0 scale-90"
               }`}
             >
-              <ScrollingText text="- le laboratoire substance graphique" />
+              <ScrollingText text="- le laboratoire créatif substance graphique" />
             </section>
           </section>
         </Link>

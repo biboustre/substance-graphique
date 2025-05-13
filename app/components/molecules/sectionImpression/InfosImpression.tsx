@@ -11,7 +11,7 @@ function InfosImpression() {
       className="relative h-auto flex items-center justify-center py-20 px-1 md:px-0  parallaxe2"
       style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")', filter: "brightness(0.8)",}}
     >
-      <section className="flex flex-wrap lg:flex-nowrap lg:flex-row gap-20 sm:gap-40 md:gap-16 lg:gap-5 ">
+      <section className="flex flex-wrap lg:flex-nowrap lg:flex-row gap-20 sm:gap-40 md:gap-16 lg:gap-5 2xl:gap-20">
         {data.impression.infosImpression.icons.map((icon, index) => (
           <section key={index} className="flex flex-col items-center w-[200px] lg:w-auto mx-auto  lg:gap-10 text-white ">
             <figure
@@ -33,7 +33,7 @@ function InfosImpression() {
                 </h2>
               </figcaption>
             </figure>
-            <p className="text-center text-[14px] text-zinc-100  md:text-[13px] xl:w-auto 2xl:text-[180px] 2xl:font-medium font-montserrat max-w-[160px]">
+            <p className="text-center text-[14px] text-zinc-100  md:text-[13px] xl:w-auto 2xl:text-base 2xl:max-w-[220px] 2xl:font-medium font-montserrat max-w-[160px]">
               {icon.text}
             </p>
           </section>
