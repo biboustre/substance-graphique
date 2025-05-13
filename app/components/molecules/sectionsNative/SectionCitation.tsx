@@ -39,10 +39,11 @@ function SectionCitation({
 
   return (
     <SlideUpReveal
-      className={`${classNameMain}  parallaxe2`}
+      className={`${classNameMain}   parallaxe2`}
       src={src}
       style={style}
     >
+      
       <section
         className={`${classNameSection}  h-auto py-20  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
       >

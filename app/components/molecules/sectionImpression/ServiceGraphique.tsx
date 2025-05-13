@@ -11,10 +11,12 @@ function ServiceGraphique() {
       src={data.impression.serviceGraphique.src}
       classNameHr="hidden"
       classNameTitle="lg:text-6xl"
-      classNameText="max-w-[1050px] md:text-xl px-3 font-semibold  "
-      classNameMain="2xl:h-[50vh] flex justify-center items-center "
-      classNameSection="w-[100vw] bg-black/30"
+      classNameText="max-w-[1050px] md:text-xl px-3 font-semibold"
+      classNameMain="2xl:h-[50vh] flex justify-center items-center"
+      classNameSection="w-[100vw] "
+    
     >
+      
       <Btn
           href="/contact"
           className=" text-white py-3 px-5 rounded-full font-semibold  text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
