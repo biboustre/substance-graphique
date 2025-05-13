@@ -1106,7 +1106,7 @@ const dataTextes = {
       bgSrc: "/images/baniere-formation.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-formation.webp",
-      title: "Formations",
+      title: "Formation",
     },
     comingSoon: {
       bgSrc: "/images/coming-soon.webp",

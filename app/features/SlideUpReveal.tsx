@@ -120,7 +120,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
             fill
             quality={80}
             loading="lazy"
-            className={`object-cover ${classNameImg}`}
+            className={`object-cover ${classNameImg}`} /*mettre contain au lieu de cover si 'issa enleve les bordure de limage coming soon*/ 
           />
         )}
       </figure>
