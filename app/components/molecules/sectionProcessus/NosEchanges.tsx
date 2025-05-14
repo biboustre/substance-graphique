@@ -9,7 +9,7 @@ import ScrollingText from "@/app/features/ScrollingText";
 import Btn from "../../atoms/buttons/Btn";
 
 export function SubtitleNosEchanges({ text }: { text: string }) {
-  return <h2 className="text-2xl 2xl:text-3xl font-bold">{text}</h2>;
+  return <h2 className="text-2xl md:text-3xl xl:text-4xl 2xl:text-4xl font-bold">{text}</h2>;
 }
 
 function NosEchanges() {
@@ -23,17 +23,17 @@ function NosEchanges() {
     {
       title: "2. La réflexion créative et l'élaboration du moodboard",
       description:
-        "C'est à cette étape où nous façonnons un univers unique pour votre marque. Chaque élément est minutieusement choisi pour créer une expérience visuelle captivante.",
+        "C'est à cette étape où nous façonnons un univers unique pour votre marque. \nChaque élément est minutieusement choisi pour créer une expérience visuelle captivante.",
     },
     {
       title: "3. Les propositions et les échanges s'intensifient.",
       description:
-        "C'est une véritable collaboration humaine et professionnelle, où chaque aspect de votre projet est méticuleusement peaufiné pour répondre à vos attentes.",
+        "C'est une véritable collaboration humaine et professionnelle, où chaque aspect de votre projet est \nméticuleusement peaufiné pour répondre à vos attentes.",
     },
     {
       title: "4. La validation de notre travail, la livraison du projet.",
       description:
-        "Notre objectif ultime : votre satisfaction totale. Dans notre laboratoire créatif, votre succès est notre plus grande récompense.",
+        "Notre objectif ultime : votre satisfaction totale. \nDans notre laboratoire créatif, votre succès est notre plus grande récompense.",
     },
   ];
 
@@ -44,14 +44,23 @@ function NosEchanges() {
     >
       <section className="text-white flex flex-col items-center gap-32">
         {/* Mapping sur les étapes */}
-        <section className="md:px-20 text-center md:text-start flex flex-col items-center sm:items-start">
+        <section className="md:px-20  flex flex-col items-center sm:items-start">
           {echanges.map((step, index) => (
             <section
               key={index}
-              className="py-10 border-t-2 w-[90%] mx-auto"
+              className={`py-10 border-t-2 border-pink-400/40 w-[90%] md:w-full mx-auto ${
+                index === 3 ? "border-b-2" : ""
+              }`}
             >
               <SubtitleNosEchanges text={step.title} />
-              <p className="2xl:text-xl font-montserrat">{step.description}</p>
+                <p className="md:text-xl font-montserrat text-zinc-400">
+                  {step.description.split("\n").map((line, i) => (
+                    <React.Fragment key={i}>
+                      {line}
+                      <br />
+                    </React.Fragment>
+                  ))}
+                </p>
             </section>
           ))}
         </section>

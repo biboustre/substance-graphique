@@ -71,7 +71,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
             fill
             quality={100}
             loading="lazy"
-            className="object-cover absolute inset-0 -z-10 object-[33%] lg:object-[7%] xl:object-[-90%] scale-125"
+            className="object-cover absolute inset-0 -z-10 object-[26%] xl:object-[0%]   scale-125 "
           />
         )}
       </figure>

@@ -49,8 +49,10 @@ const ComportementSubstance: React.FC = () => {
       <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32">
         <section className="text-white flex flex-col gap-4">
           <TitleMain title="comportement de la substance" />
-          <SubtitleMain className="text-center text-xl font-bold" subtitle="Du concept à la création, nous maîtrisons la formule" />
-            
+          <SubtitleMain
+            className="text-center text-xl font-bold"
+            subtitle="Du concept à la création, nous maîtrisons la formule"
+          />
         </section>
         <figure className="flex flex-col items-center h-auto relative">
           {isMobile ? (
@@ -76,16 +78,15 @@ const ComportementSubstance: React.FC = () => {
           )}
           <motion.figcaption
             ref={ref}
-            initial="hidden" // État initial pour tous les enfants
-            animate={inView ? "visible" : "hidden"} // Contrôle l'animation en fonction de la visibilité
             className="absolute bottom-5 md:bottom-14 w-full sm:flex text-white justify-between text-center md:gap-20 mt-4 md:mr-12 text-2xl px-14 uppercase tracking-widest font-bigNoodle"
           >
             {texts.map((text, index) => (
               <motion.p
                 key={index}
-                initial={{ opacity: 0, x: -50 }} // État initial : invisible et décalé vers la gauche
-                animate={{ opacity: 1, x: 0 }} // État final : visible et à sa position normale
-                transition={{ duration: 0.5, delay: index * 0.2 }} // Ajoute un délai pour chaque élément
+                initial={{ opacity: 0, x: -100 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.5 }} // Animation quand 50% du texte est visible
+                transition={{ duration: 1, delay: index * 0.2 }}
               >
                 {text}
               </motion.p>
@@ -94,7 +95,7 @@ const ComportementSubstance: React.FC = () => {
         </figure>
         <Btn
           href="/processus"
-          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold hover:bg-white hover:text-black "
+          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold "
         >
           Le processus
         </Btn>
