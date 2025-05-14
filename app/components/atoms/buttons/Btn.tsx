@@ -15,7 +15,7 @@ const Btn: React.FC<ButtonProps> = ({
   children,
   className,
 }) => {
-  const classBtnLink = " transition duration-300 ease-in-out hover:bg-white hover:text-black hover:scale-110";
+  const classBtnLink = " transition duration-300 ease-in-out border-2 hover:bg-white hover:text-black hover:scale-110 rounded-full";
   return href ? (
     <Link href={href} className={`${className} ${classBtnLink} `}>
       {children}

@@ -6,6 +6,7 @@ import HamburgerBtn from "@/app/features/HamburgerBtn";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Btn from "@/app/components/atoms/buttons/Btn";
 
 const Header: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -67,9 +68,9 @@ const Header: React.FC = () => {
       </section>
 
       <section className="flex items-center gap-5">
-        <Link
+        <Btn
           href="/contact"
-          className="btn-gradient text-[17px] uppercase bg-white border-2 h-12 rounded-full px-5 font-bold gap-3 hidden md:flex md:items-center border-none scale-90 hover:scale-100 duration-300"
+          className="btn-gradient text-[17px] uppercase bg-white  h-12  px-5 font-bold gap-3 hidden md:flex md:items-center border-none scale-90 hover:text-white"
         >
           <Image
             src="/images/logo/logo.webp"
@@ -79,7 +80,7 @@ const Header: React.FC = () => {
             className="invert"
           />
           contact !
-        </Link>
+        </Btn>
         <section className=" p-2 ">
           <HamburgerBtn
             isOpen={isOpen}

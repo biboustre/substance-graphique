@@ -103,7 +103,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
         </h1>
         <Btn
           href="contact"
-          className="text-3xl tracking-widest border-2 rounded-full px-7 py-2 text-white hover:bg-white hover:text-black "
+          className="text-3xl tracking-widest  px-7 py-2 text-white  "
         >
           CONTACT
         </Btn>
