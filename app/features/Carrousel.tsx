@@ -77,12 +77,12 @@ const Carousel: React.FC<CarouselProps> = ({
                     />
                   </Link>
                 ) : (
-                  <figure className=" h-[400px] w-full flex justify-center items-center">
+                  <figure className=" h-auto w-full flex justify-center items-center">
                     <Image
                       src={image.src}
                       alt={image.alt}
-                      width={300}
-                      height={300}
+                      width={150}
+                      height={150}
                       className="object-cover hover:scale-150 duration-300 ease-in-out"
                     />
                   </figure>

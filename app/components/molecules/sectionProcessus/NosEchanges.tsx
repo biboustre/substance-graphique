@@ -10,7 +10,7 @@ import Btn from "../../atoms/buttons/Btn";
 
 export function SubtitleNosEchanges({ text }: { text: string }) {
   return (
-    <h2 className="text-2xl md:text-3xl xl:text-4xl 2xl:text-4xl font-bold">
+    <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-bold">
       {text}
     </h2>
   );
@@ -58,7 +58,7 @@ function NosEchanges() {
             >
               <section className="py-10">
                 <SubtitleNosEchanges text={step.title} />
-                <p className="md:text-xl font-montserrat text-zinc-400">
+                <p className="md:text-lg font-montserrat text-zinc-400">
                   {step.description.split("\n").map((line, i) => (
                     <React.Fragment key={i}>
                       {line}
@@ -98,7 +98,7 @@ function NosEchanges() {
         <section className="flex flex-col items-center gap-10 pb-20">
           <SubtitleMain
             subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la prise en charge de votre projet"
-            className="text-center w-[65%]"
+            className="text-center md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px]"
           />
 
           <Btn
@@ -119,7 +119,7 @@ function NosEchanges() {
           height={600}
           quality={80}
           loading="lazy"
-          className="-z-10 absolute left-1/2 bottom-16 transform -translate-x-1/2"
+          className="-z-10 absolute left-1/2 bottom-56 transform -translate-x-1/2"
         />
       </figure>
 
