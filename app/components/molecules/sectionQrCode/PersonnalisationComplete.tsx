@@ -16,7 +16,7 @@ function PersonnalisationComplete() {
           <h1 className="font-montserrat font-bold text-2xl sm:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl">
             {data.qrCode.personnalisationComplete.title}
           </h1>
-          <p className="font-montserrat font-semibold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl lg:text-2xl xl:text-4xl lg:max-w-[650px] xl:max-w-[850px] 2xl:text-5xl 2xl:max-w-[1100px]">
+          <p className="font-montserrat font-semibold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl lg:text-2xl xl:text-4xl lg:max-w-[650px] xl:max-w-[865px] 2xl:text-5xl 2xl:max-w-[1100px]">
             {data.qrCode.marketing.text}
           </p>
         </section>

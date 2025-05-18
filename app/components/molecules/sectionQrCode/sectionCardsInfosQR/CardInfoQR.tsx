@@ -21,7 +21,7 @@ const CardInfoQR: React.FC<CardInfoQRProps> = ({
 
   return (
     <section
-      className={`w-[90%] md:w-auto md:min-w-[390px] max-w-[390px] h-auto min-h-[350px] max-h-[600px] py-10 sm:px-10 rounded-3xl text-white shadow-[0px_0px_5px_0px_rgba(255,255,255,0.5)] flex flex-col justify-center items-center gap-6 bg-white/10  md:h-auto hover:scale-95 duration-300 ease-in-out ${className}`}
+      className={`w-[90%] md:w-auto md:min-w-[390px] max-w-[390px] h-auto min-h-[350px] max-h-[600px] py-10 sm:px-10 rounded-3xl text-white shadow-[0px_0px_5px_0px_rgba(255,255,255,0.5)] flex flex-col justify-center items-center gap-6 bg-white/10  md:h-auto hover:scale-95 duration-300 ease-in-out font-montserrat ${className}`}
     >
       <figure>
         <Image

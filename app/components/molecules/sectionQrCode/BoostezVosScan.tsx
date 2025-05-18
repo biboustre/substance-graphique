@@ -18,7 +18,7 @@ function BoostezVosScan() {
       <h1 className="text-4xl font-bold md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
         {data.qrCode.boostezVosScan.title}
       </h1>
-      <section className="flex flex-col gap-14 items-center justify-center md:flex-row md:items-start">
+      <section className="flex flex-col gap-14 items-center justify-center md:gap-5 md:flex-row md:items-start lg:gap-10">
         {data.qrCode.boostezVosScan.images.map((img, index) => (
           <section
             key={index}
@@ -38,16 +38,16 @@ function BoostezVosScan() {
                 quality={80}
                 className={`${
                   index === 2
-                    ? "md:w-[150px] md:h-[150px] md:hover:scale-125 lg:hover:scale-150 duration-300 ease-in-out"
+                    ? "md:w-[150px] md:h-[150px] md:hover:scale-125 duration-300 ease-in-out lg:size-[200px]"
                     : index === 0 || index === 4
-                    ? "md:w-[100px] md:h-[100px]"
+                    ? "md:size-[100px] lg:size-[150px] "
                     : ""
                 }`}
               />
             </figure>
             {text ? (
               <figcaption>
-                <p className="uppercase font-bigNoodle text-3xl lg:text-2xl tracking-wider max-w-[180px]">
+                <p className="uppercase font-bigNoodle text-2xl md:text-xl lg:text-2xl tracking-wider max-w-[250px]">
                   {img.text}
                 </p>
               </figcaption>

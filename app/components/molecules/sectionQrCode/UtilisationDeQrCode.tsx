@@ -30,7 +30,7 @@ function UtilisationDeQrCode() {
   };
 
   return (
-    <section className="text-white bg-black py-28 px-3 md:px-">
+    <section className="text-white bg-black py-28 px-3 md:px- font-montserrat">
       <section className="max-w-[1500px] mx-auto md:px-5">
         <h1 className="text-3xl text-center md:text-start font-bold pb-14">
           Utilisations courantes de QR Codes

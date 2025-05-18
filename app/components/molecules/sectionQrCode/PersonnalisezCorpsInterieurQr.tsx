@@ -11,7 +11,7 @@ function PersonnalisezCorpsInterieurQr() {
       className="py-20 md:px-5 md:py-36 parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <h1 className="text-3xl pb-20 font-bold md:text-4xl text-white text-center ">
+      <h1 className="text-3xl pb-20 font-bold md:text-4xl text-white text-center font-montserrat">
         {datas.qrCode.personnalisezQrCodes.title}
       </h1>
       <section className="flex items-center gap-2 md:gap-5 justify-center md:flex-row ">

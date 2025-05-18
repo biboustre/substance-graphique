@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React from "react";
 import datas from "../../../../data/datas";
@@ -8,13 +8,16 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function SecuriteScanQr() {
   return (
-    <section className="text-white parallaxe2" style={{ backgroundImage: 'url("/images/wave ok.webp")' }}>
+    <section
+      className="text-white parallaxe2"
+      style={{ backgroundImage: 'url("/images/wave ok.webp")' }}
+    >
       <SlideUpReveal className="pt-20 px-3">
-        <h1 className="text-3xl font-bold md:text-4xl text-center max-w-[1000px] mx-auto 2xl:text-5xl">
+        <h1 className="text-3xl font-bold md:text-4xl font-montserrat text-center max-w-[1000px] mx-auto 2xl:text-5xl">
           {datas.qrCode.securitéScanQr.title}
         </h1>
         <section className="flex flex-col items-center gap-20 pt-20 md:flex-row md:justify-center md:px-10 max-w-[1700px] mx-auto">
-          <p className="sm:text-xl md:w-1/2 text-center md:text-start lg:text-2xl">
+          <p className="sm:text-xl md:w-1/2 text-center md:text-start lg:text-2xl font-montserrat">
             {datas.qrCode.securitéScanQr.text}
           </p>
           <section className="md:w:1/2">
@@ -43,7 +46,6 @@ function SecuriteScanQr() {
           </figure>
         </section>
       </SlideUpReveal>
-      
       <SectionJaugeSecurite />
     </section>
   );

@@ -7,7 +7,7 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function ImageVersQrCodes() {
   return (
-      <SlideUpReveal className="bg-img-qr text-white text-center py-28">
+      <SlideUpReveal className="bg-img-qr text-white text-center py-28 font-montserrat">
         <h1 className="text-4xl font-bold md:text-5xl">
           {data.qrCode.imageVersQrCodes.title}
         </h1>

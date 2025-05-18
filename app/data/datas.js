@@ -722,7 +722,7 @@ const dataTextes = {
       imgSrc: "/images/QR/zz.webp",
       cards: [
         {
-          title: "Créatiion illimitée:",
+          title: "Création illimitée:",
           text: "Notre équipe de designers talentueux travaille en étroite collaboration avec vous pour créer des QR Codes qui incarnent l'essence même de votre marque. Chaque code est une œuvre d'art numérique, captivant instantanément l'attention de votre public cible.",
           iconSrc: "/images/QR/blur 2 icon.webp",
           altIcon: "icon Création illimité",

@@ -8,7 +8,7 @@ function Tableau() {
         {dataTableau.qrCode.tableau.map((text, index) => (
           <p
             key={index}
-            className={`text-slate-300 text-center py-2 ${
+            className={`text-slate-300 text-center py-2 font-montserrat ${
               index % 2 === 0 ? "bg-zinc-900" : "bg-slate-700"
             }`}
           >

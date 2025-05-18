@@ -11,7 +11,7 @@ function QrCodesOptimiserFiable() {
       className=" h-auto py-28 parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <section className="max-w- mx-auto flex flex-col items-center justify-center ">
+      <section className="max-w- mx-auto flex flex-col items-center justify-center font-montserrat">
         <section className="flex flex-col gap-8">
           <h1 className="text-[25px] text-center text-white font-bold px-1 md:text-4xl">
             {datas.qrCode.qrCodesOptimiserFiable.title}
