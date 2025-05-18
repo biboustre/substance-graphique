@@ -9,7 +9,11 @@ import ScrollingText from "@/app/features/ScrollingText";
 import Btn from "../../atoms/buttons/Btn";
 
 export function SubtitleNosEchanges({ text }: { text: string }) {
-  return <h2 className="text-2xl md:text-3xl xl:text-4xl 2xl:text-4xl font-bold">{text}</h2>;
+  return (
+    <h2 className="text-2xl md:text-3xl xl:text-4xl 2xl:text-4xl font-bold">
+      {text}
+    </h2>
+  );
 }
 
 function NosEchanges() {
@@ -48,11 +52,12 @@ function NosEchanges() {
           {echanges.map((step, index) => (
             <section
               key={index}
-              className={`py-10 border-t-2 border-pink-400/40 w-[90%] md:w-full mx-auto ${
-                index === 3 ? "border-b-2" : ""
-              }`}
+              className={`relative sep-step w-[90%] md:w-full mx-auto
+     
+    `}
             >
-              <SubtitleNosEchanges text={step.title} />
+              <section className="py-10">
+                <SubtitleNosEchanges text={step.title} />
                 <p className="md:text-xl font-montserrat text-zinc-400">
                   {step.description.split("\n").map((line, i) => (
                     <React.Fragment key={i}>
@@ -61,6 +66,30 @@ function NosEchanges() {
                     </React.Fragment>
                   ))}
                 </p>
+              </section>
+              <style jsx>{`
+                .sep-step::before,
+                .sep-step::after {
+                  content: "";
+                  position: absolute;
+                  left: 0%;
+                  width: 90%;
+                  height: 1px;
+                  background: #e879f9;
+                }
+                .sep-step::before {
+                  top: 0;
+                }
+                .sep-step::after {
+                  bottom: 0;
+                }
+                .sep-step-no-top::before {
+                  display: none;
+                }
+                .sep-step-no-bottom::after {
+                  display: none;
+                }
+              `}</style>
             </section>
           ))}
         </section>
