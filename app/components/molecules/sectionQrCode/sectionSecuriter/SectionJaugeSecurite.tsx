@@ -4,6 +4,7 @@ import JaugeSecurite from "@/app/components/atoms/JaugeSecurite";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 function SectionJaugeSecurite() {
+  
   return (
     <section className="relative z-10 lg:py- parallaxe2">
       {/* <figure>
@@ -39,6 +40,7 @@ function SectionJaugeSecurite() {
                   key={index}
                   index={index}
                   pourcentageNum={parseInt(jauge.pourcentage)}
+                  
                   className={`${index % 2 === 0 ? "lg:mr-64" : "lg:mr-20"} ${
                     index !== 5 ? "lg:w-[350px]" : "lg:w-auto"
                   }`}

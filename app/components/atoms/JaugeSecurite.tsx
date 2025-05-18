@@ -80,30 +80,27 @@ const JaugeSecurite: React.FC<JaugeSecuriteProps> = ({
 }) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { amount: 0.7 });
-
   const controls = useAnimation();
 
   useEffect(() => {
     if (isInView) {
-      // 1. Vide à 50%
-      controls.start({ width: "70%" }).then(() => {
-        // 2. Puis remplit à la valeur cible
-        controls.start({ width: `${pourcentageNum}%` });
-      });
+      const delay = (index ?? 0) * 0.02; // 0 pour la première, progressif pour les autres
+      controls.start({ width: "70%", transition: { duration: 0.3, delay } })
+        .then(() => {
+          controls.start({ width: `${pourcentageNum}%`, transition: { duration: 0.7, delay: 0 } });
+        });
     }
-  }, [isInView, controls, pourcentageNum]);
+  }, [isInView, controls, pourcentageNum, index]);
 
   return (
     <section
       ref={ref}
       className={`flex relative justify-between items-center bg-violet-600/5 rounded-full w-[90%] sm:w-1/2 px-4 py-2 overflow-hidden ${className}`}
     >
-      {/* Barre de remplissage animée */}
       <motion.div
         className="absolute left-0 top-1/2 -translate-y-1/2 h-full w-full rounded-full bg-purple-700/50 z-0"
         initial={{ width: "70%" }}
         animate={controls}
-        transition={{ duration: 0.8, ease: [0.25, 0.1, 0.25, 1],   }}
         style={{ maxWidth: "100%" }}
       />
       <section className="relative w-full">
