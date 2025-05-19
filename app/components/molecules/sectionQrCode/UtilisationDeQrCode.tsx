@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useRef, useState } from "react";
-import Btn from "../../atoms/buttons/Btn";
 import Image from "next/image";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
@@ -44,7 +43,7 @@ function UtilisationDeQrCode() {
           className="hidden lg:flex lg:justify-start flex-wrap gap-5 mb-10"
         >
           {data.qrCode.sliderQrCode.map((btn, index) => (
-            <Btn
+            <button
               key={btn.id}
               className={`rounded-full w-44 border py-3 px-5 text-xl font-bigNoodle flex items-center justify-center gap-3 md:w-auto ${
                 activeButton === index
@@ -63,7 +62,7 @@ function UtilisationDeQrCode() {
                 height={25}
               />
               <span>{btn.title}</span>
-            </Btn>
+            </button>
           ))}
         </section>
 

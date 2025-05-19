@@ -378,7 +378,7 @@ const dataTextes = {
           text: "Les meilleurs matériaux et technologies d’impression.",
         },
         {
-          src: "/images/imprimerie/icone/Rapid.png",
+          src: "/images/imprimerie/icone/Rapid.webp",
           title: "Rapidité et fiabilité",
           text: " Livraison ponctuelle pour tous vos projets.",
         },
@@ -621,7 +621,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "V Card ou carte de visite numérique",
         text: "Une vCard + ou QR Code Business Card agit comme votre carte de visite numérique. Vous pouvez y associer vos informations de contact, telles que votre nom, votre adresse, votre adresse e-mail, votre numéro de téléphone portable, vos réseaux sociaux, etc. Les gens peuvent scanner votre code QR vCard Plus pour obtenir vos coordonnées, enregistrer votre contact et vous contacter.",
-        iconSrc: "/images/imprimerie/icone/vcard.png",
+        iconSrc: "/images/imprimerie/icone/vcard.webp",
       },
       {
         id: 2,
@@ -631,7 +631,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Regroupez tous vos réseaux sociaux. ",
         text: "Un code QR de lien dans la biographie redirige vers une page web regroupant tous vos canaux de médias sociaux et ressources numériques. Scanné avec un smartphone, il facilite l'accès pour vos abonnés et aide à augmenter votre nombre d'abonnés en ligne et hors ligne",
-        iconSrc: "/images/imprimerie/icone/reseaux.png",
+        iconSrc: "/images/imprimerie/icone/reseaux.webp",
       },
       {
         id: 3,
@@ -641,7 +641,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Redirection vers votre page de paiement. ",
         text: "Simplifiez les transactions avec nos QR codes pour paiements : Recevez des paiements rapidement et en toute sécurité.Optimisez vos encaissements et offrez une expérience sans friction !",
-        iconSrc: "/images/imprimerie/icone/paiement.png",
+        iconSrc: "/images/imprimerie/icone/paiement.webp",
       },
       {
         id: 4,
@@ -651,7 +651,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Indiquez un emplacement rapidement en un scan. ",
         text: "Facilitez la navigation avec nos QR codes : localisez votre adresse ou celle de votre choix sur Google Maps en un instant. Offrez à vos clients un accès direct et sans effort à  l'emplacement  que vous désirer.",
-        iconSrc: "/images/imprimerie/icone/maps.png",
+        iconSrc: "/images/imprimerie/icone/maps.webp",
       },
       {
         id: 5,
@@ -661,7 +661,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Simplifiez l'accès à vos menus. ",
         text: "Offrez à vos clients une consultation rapide et sans contact directement depuis leur smartphone.Touche un plus large public, permet un partage entre clients et fous fait gagner du temps .",
-        iconSrc: "/images/imprimerie/icone/menu.png",
+        iconSrc: "/images/imprimerie/icone/menu.webp",
       },
       {
         id: 6,
@@ -671,7 +671,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Scanner pour immédiatement rediriger vers votre page.",
         text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
-        iconSrc: "/images/imprimerie/icone/url.png",
+        iconSrc: "/images/imprimerie/icone/url.webp",
       },
       {
         id: 7,
@@ -681,7 +681,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Redirigez vos prospects vers vos coupons de réduction .",
         text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
-        iconSrc: "/images/imprimerie/icone/coupons.png",
+        iconSrc: "/images/imprimerie/icone/coupons.webp",
       },
       {
         id: 8,
@@ -691,7 +691,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle: "Connexion rapide et intuitive. ",
         text: "Connectez vos invités à votre réseau Wi-Fi en un scan avec nos QR codes ! Simplifiez l'accès à votre connexion sans entrer de mot de passe.",
-        iconSrc: "/images/imprimerie/icone/wifi.png",
+        iconSrc: "/images/imprimerie/icone/wifi.webp",
       },
       {
         id: 9,
@@ -702,7 +702,7 @@ const dataTextes = {
         subtitle:
           "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
         text: "Centralisez toutes vos informations en un seul endroit avec nos QR codes : stockez et accédez facilement à plusieurs URLs, telles que celles de votre entreprise et de vos réseaux sociaux. Simplifiez le partage et l'accès en un scan !.",
-        iconSrc: "/images/imprimerie/icone/multilink.png",
+        iconSrc: "/images/imprimerie/icone/multilink.webp",
       },
     ],
     qrCodesOptimiserFiable: {
