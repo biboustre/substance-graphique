@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
-import { motion, useAnimation, useInView } from "framer-motion"; // Importation des outils d'animation de Framer Motion
+import { motion, useInView } from "framer-motion"; // Importation des outils d'animation de Framer Motion
 // import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "../../atoms/buttons/Btn";
 

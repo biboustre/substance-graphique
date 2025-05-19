@@ -14,7 +14,7 @@ const Skillz = () => {
   const [scrollPosition, setScrollPosition] = useState(0); // État pour suivre la position de défilement horizontal
   const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
   const scrollPositionTextDefilant = useMotionValue(0); // État pour suivre la position de défilement horizontal
-  const [translateX, setTranslateX] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
+  const [translateX] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
 
   useEffect(() => {
     const handleWheel = (event: WheelEvent) => {
