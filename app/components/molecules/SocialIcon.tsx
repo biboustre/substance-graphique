@@ -32,7 +32,7 @@ const SocialIcon: React.FC<SocialIconProps> = ({ icon, href }) => {
       rel="noopener noreferrer"
       className={isAptitudesPage ? "rotate-90" : ""}
     >
-      <figure className="cursor-pointer text-white hover:text-pink-500/50 transition duration-300">
+      <figure className="cursor-pointer text-white footer-icon transition duration-300">
         {renderIcon()}
       </figure>
     </Link>

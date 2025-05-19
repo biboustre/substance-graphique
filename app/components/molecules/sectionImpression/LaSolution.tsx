@@ -19,7 +19,8 @@ function TheSolution() {
           'linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), url("/images/imprimerie/fond-sushi.webp")',
       }}
     >
-      <section className="flex flex-col items-center justify-center w-full pt-28 ">
+      <section className="flex flex-col items-center justify-center w-full pt-28"
+      >
         <section>
           <SubtitleMain
             subtitle={data.impression.solution.subtitle}

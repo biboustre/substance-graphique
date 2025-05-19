@@ -7,7 +7,7 @@ interface SubtitleMainProps {
 
 function SubtitleMain({ subtitle, className }: SubtitleMainProps) {
   return (
-    <h2 className={`text-2xl font-bold ${className}`}>{subtitle}</h2>
+    <h2 className={`text-2xl   ${className}`}>{subtitle}</h2>
   )
 }
 

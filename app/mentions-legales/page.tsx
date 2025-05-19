@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React from "react";
 import ScrollingText from "../features/ScrollingText";
@@ -27,12 +27,18 @@ function MentionLégale() {
   }) => {
     return (
       <section className="flex flex-col gap-10">
-        <h2 className="text-xl">{cat}</h2>
-        <h1 className="text-xl md:text-3xl font-bold">{title}</h1>
-        {text && <p className="sm:text-base md:text-lg">{text}</p>}
+        <h2 className="text-xl font-bold text-slate-100">{cat}</h2>
+        <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-slate-100">
+          {title}
+        </h1>
+        {text && (
+          <p className="sm:text-base md:text-lg lg:text-xl text-zinc-400">
+            {text}
+          </p>
+        )}
         <section>
           {siret && name && email && (
-            <p className="md:text-xl">
+            <p className="md:text-xl text-slate-100">
               {name} <br />
               {email} <br />
               {siret}
@@ -70,7 +76,7 @@ function MentionLégale() {
           />
         </motion.figure>
       </BannerMain>
-      <section className="bg-black/95 text-white px-4 ">
+      <section className="bg-black/95 text-white px-4 font-ubuntu">
         <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (
             <SectionMention

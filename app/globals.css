@@ -243,3 +243,10 @@ body.hide-scrollbar::-webkit-scrollbar {
             transform: scale(1);
   }
 }
+
+
+
+/* color des icons du footer au survol */
+.footer-icon:hover {
+  color: #C3B1EE ;
+}

@@ -76,7 +76,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                   onClick={handleCloseMenu}
                   className="flex items-center"
                 >
-                  <span className="text-2xl transform -translate-y-1/2">
+                  <span className="text-2xl transform -translate-y-1/2 text-zinc-600">
                     {link.number}
                   </span>
                   <span className="ml-6 text-center text-4xl sm:text-5xl 2xl:text-7xl">

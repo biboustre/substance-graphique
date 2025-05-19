@@ -48,9 +48,9 @@ const ComportementSubstance: React.FC = () => {
     >
       <SlideUpReveal classNameMain="flex flex-col items-center z-10 gap-36 md:gap-0 py-20 2xl:py-32">
         <section className="text-white flex flex-col gap-4">
-          <TitleMain title="comportement de la substance" />
+          <TitleMain title="comportement de la substance" className="lg:text-7xl" />
           <SubtitleMain
-            className="text-center text-xl font-bold"
+            className="text-center text-xl tracking-wider lg:text-2xl font-montserrat font-semibold"
             subtitle="Du concept à la création, nous maîtrisons la formule"
           />
         </section>

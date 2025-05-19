@@ -13,7 +13,7 @@ function EchantillonsPortfolio() {
           "url('/images/native/background echantillons portfolio.webp')",
       }}
     >
-      <section className="flex flex-col items-center pt-20 pb-28 gap-14 h-full text-white ">
+      <section className="flex flex-col items-center pt-16 pb-28 gap-14 h-full text-white ">
         <section className="flex flex-col items-center">
           <TitleMain
             title={data.processus.echantillonPortfolio.title}

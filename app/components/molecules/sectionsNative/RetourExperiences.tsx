@@ -13,6 +13,8 @@ interface RetourExperiencesProps {
 const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className }) => {
   const texts = data.home.retourExperiences.textes.map((item) => item.text);
 
+ 
+
   return (
     <SlideUpReveal className="bg-black">
       <section
