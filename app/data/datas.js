@@ -368,12 +368,12 @@ const dataTextes = {
     infosImpression: {
       icons: [
         {
-          src: "/images/imprimerie/icone/large gamme.png",
+          src: "/images/imprimerie/icone/large-gamme.webp",
           title: "Large gamme de supports imprimés",
           text: "Papier, carton, plastique, tissu, goodies et bien plus encore.",
         },
         {
-          src: "/images/imprimerie/icone/UE.png",
+          src: "/images/imprimerie/icone/UE.webp",
           title: "Qualité d'impression européenne",
           text: "Les meilleurs matériaux et technologies d’impression.",
         },
@@ -383,17 +383,17 @@ const dataTextes = {
           text: " Livraison ponctuelle pour tous vos projets.",
         },
         {
-          src: "/images/imprimerie/icone/Devis gratuit.png",
+          src: "/images/imprimerie/icone/devis-gratuit.webp",
           title: "Devis gratuits sur mesure",
           text: "Étude de vos projets pour vous proposer des devis justes.",
         },
         {
-          src: "/images/imprimerie/icone/rapport qualit.png",
+          src: "/images/imprimerie/icone/rapport-qualit.webp",
           title: "Rapport qualité prix optimal",
           text: "Des prix ultra compétitifs et dégressifs .",
         },
         {
-          src: "/images/imprimerie/icone/conseils pro.png",
+          src: "/images/imprimerie/icone/conseils-pro.webp",
           title: "Conseils professionnels ",
           text: "Graphiste expérimenté pour vous orienter .",
         },
@@ -616,7 +616,7 @@ const dataTextes = {
       {
         id: 1,
         title: "carte de visite",
-        imgSrc: "/images/QR/qr v card.webp",
+        imgSrc: "/images/QR/qr-v-card.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "V Card ou carte de visite numérique",
@@ -636,7 +636,7 @@ const dataTextes = {
       {
         id: 3,
         title: "qr paiement",
-        imgSrc: "/images/QR/qr paiement.webp",
+        imgSrc: "/images/QR/qr-paiement.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Redirection vers votre page de paiement. ",
@@ -646,7 +646,7 @@ const dataTextes = {
       {
         id: 4,
         title: "maps",
-        imgSrc: "/images/QR/qr map.webp",
+        imgSrc: "/images/QR/qr-map.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Indiquez un emplacement rapidement en un scan. ",
@@ -656,7 +656,7 @@ const dataTextes = {
       {
         id: 5,
         title: "menu",
-        imgSrc: "/images/QR/qr menu.webp",
+        imgSrc: "/images/QR/qr-menu.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Simplifiez l'accès à vos menus. ",
@@ -666,7 +666,7 @@ const dataTextes = {
       {
         id: 6,
         title: "url",
-        imgSrc: "/images/QR/qr url.webp",
+        imgSrc: "/images/QR/qr-url.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Scanner pour immédiatement rediriger vers votre page.",
@@ -676,7 +676,7 @@ const dataTextes = {
       {
         id: 7,
         title: "coupons",
-        imgSrc: "/images/QR/qr coupon.webp",
+        imgSrc: "/images/QR/qr-coupon.webp",
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Redirigez vos prospects vers vos coupons de réduction .",
@@ -696,7 +696,7 @@ const dataTextes = {
       {
         id: 9,
         title: "multi URL",
-        imgSrc: "/images/QR/qr multi.webp",
+        imgSrc: "/images/QR/qr-multi.webp",
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle:
