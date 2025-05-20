@@ -10,9 +10,10 @@ interface PotentielProjetNativeProps {
   text: string;
   href?: string;
   textLien?: string;
+  classTitle?: string;
 }
 
-function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
+function PotentielProjetNative({ text, classTitle }: PotentielProjetNativeProps) {
   const sectionRef = useRef<HTMLDivElement>(null); // Référence à la section principale pour détecter sa position dans le viewport
   const [translateY, setTranslateY] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
   // const controls = useAnimation(); // Contrôleur pour démarrer ou arrêter les animations
@@ -57,7 +58,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
   return (
     <section
       ref={sectionRef} // Référence pour détecter la position de la section
-      className="relative h-screen w-full overflow-hidden"
+      className="relative h-[80vh] sm:h-screen w-full overflow-hidden"
     >
       {/* Image de fond */}
       <figure
@@ -98,7 +99,7 @@ function PotentielProjetNative({ text }: PotentielProjetNativeProps) {
 
       {/* Texte et bouton */}
       <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-20 font-bigNoodle pb-36">
-        <h1 className="uppercase text-white text-5xl xl:text-[70px] max-w-[800px] text-center">
+        <h1 className={`uppercase text-white text-5xl xl:text-[70px]  text-center ${classTitle}`}> 
           {text}
         </h1>
         <Btn

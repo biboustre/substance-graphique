@@ -43,6 +43,8 @@ function SectionCitation({
       src={src}
       style={style}
     >
+      <div className="absolute inset-0 bg-black/30 -z-10 pointer-events-none" />
+      
       
       <section
         className={`${classNameSection}  h-auto py-20  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}

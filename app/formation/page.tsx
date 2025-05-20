@@ -22,6 +22,7 @@ function Formation() {
         text="contactez nous pour en savoir plus sur la formation"
         href="contact"
         textLien="Contact"
+        classTitle="max-w-[550px] xl:max-w-[800px]"
       />
     </>
   );
