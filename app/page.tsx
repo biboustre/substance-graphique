@@ -76,7 +76,7 @@ const Home: React.FC = () => {
         text="libérez le potentiel de votre projet"
         href="contact"
         textLien="CONTACT"
-        classNameTitle="max-w-[800px]"
+        classTitle="max-w-[800px]"
       />
     </>
   );
