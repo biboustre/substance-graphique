@@ -36,7 +36,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
         <section className="mt-auto md:mt-0 flex justify-center md:justify-start">
           <Btn
             href={href}
-            className="px-4 py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black "
+            className="px-4 py-3 text-center text-white text-xl font-montserrat font-semibold  w-40 mt-10 2xl:mt-20  "
           >
             <span>Voir plus</span>
           </Btn>

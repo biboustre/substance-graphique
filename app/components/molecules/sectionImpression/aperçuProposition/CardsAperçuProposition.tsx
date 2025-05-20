@@ -58,7 +58,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif
           viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 50% de l'image est visible
-          transition={{ duration: 2 }} // Durée de l'animation
+          transition={{ duration: 1.5 }} // Durée de l'animation
           className="relative size-full "
         >
           <Image

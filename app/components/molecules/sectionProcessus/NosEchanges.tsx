@@ -58,7 +58,7 @@ function NosEchanges() {
             >
               <section className="py-10">
                 <SubtitleNosEchanges text={step.title} />
-                <p className="md:text-lg font-montserrat text-zinc-400">
+                <p className="md:text-lg font-montserrat text-zinc-300">
                   {step.description.split("\n").map((line, i) => (
                     <React.Fragment key={i}>
                       {line}
@@ -95,10 +95,10 @@ function NosEchanges() {
         </section>
 
         {/* Section de téléchargement */}
-        <section className="flex flex-col items-center gap-10 pb-20">
+        <section className="relative flex flex-col items-center gap-10 pb-20 px-1">
           <SubtitleMain
             subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la prise en charge de votre projet"
-            className="text-center md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px]"
+            className="text-center text-lg sm:text-xl md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px]"
           />
 
           <Btn
@@ -107,9 +107,6 @@ function NosEchanges() {
           >
             Download
           </Btn>
-        </section>
-      </section>
-
       {/* Image de fond */}
       <figure>
         <Image
@@ -119,9 +116,12 @@ function NosEchanges() {
           height={600}
           quality={80}
           loading="lazy"
-          className="-z-10 absolute left-1/2 bottom-56 transform -translate-x-1/2"
+          className="-z-10 absolute left-1/2 bottom-[230px] w-[300px] sm:bottom-[200px] md:w-[600px]  md:bottom-24 transform -translate-x-1/2"
         />
       </figure>
+        </section>
+      </section>
+
 
       <ScrollingText text=" - le laboratoire créatif substance graphique" />
     </SlideUpReveal>

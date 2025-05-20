@@ -9,7 +9,7 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function QuestionQrCode() {
   return (
     <section
-      className=" h-auto relative text-white parallaxe2"
+      className=" h-auto relative text-white parallaxe2 pl-3 md:pl-0"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
       {/* <Image

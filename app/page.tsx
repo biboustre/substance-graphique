@@ -66,8 +66,8 @@ const Home: React.FC = () => {
       <SectionCitation
         text={datas.home.citation.text}
         classNameMain="bg-black py-10 2xl:py-20"
-        classNameText="text-2xl max-w-[500px] font-bold md:text-4xl  lg:text-4xl  md:max-w-[750px] 2xl:py-10"
-        classNameHr="lg:w-[44vw] border-fuchsia-950"
+        classNameText="text-2xl max-w-[500px] font-bold md:text-4xl  lg:text-5xl lg:max-w-[990px]  md:max-w-[750px] 2xl:py-10"
+        classNameHr="lg:w-[60vw] border-pink-950"
       />
       <ComportementSubstance />
       <RetourExperiences className="bg-black" />

@@ -43,15 +43,16 @@ const Carousel: React.FC<CarouselProps> = ({
     arrows: false,
     centerMode: true,
     centerPadding: "30%",
-    responsive: [
-      {
-        breakpoint: 950,
-        settings: {
-          slidesToShow: 1,
-          centerPadding: "0",
-        },
-      },
-    ],
+    // responsive: [
+    //   {
+    //     breakpoint: 950,
+    //     settings: {
+    //       slidesToShow: 1,
+    //       centerPadding: "0",
+    //       centerMode: false,
+    //     },
+    //   },
+    // ],
   };
 
   const mergedSettings = { ...defaultSettings, ...settings };
@@ -128,8 +129,8 @@ const Carousel: React.FC<CarouselProps> = ({
             transform: scale(1) !important;
           }
           .slick-slide:not(.slick-center) figure {
-            display: none;
-            opacity: 0.5;
+            // display: none;
+            // opacity: 0.5;
             transform: scale(0.8);
           }
         }

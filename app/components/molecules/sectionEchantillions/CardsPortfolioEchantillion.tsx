@@ -38,7 +38,7 @@ function CardsPortfolioEchantillion({
       whileHover={{ scale: 0.95 }}
       viewport={{ once: true, amount: 0 }}
       transition={{
-        opacity: { duration: 3, delay: 0.5 },
+        opacity: { duration: 2, delay: 0.5 },
         scale: { duration: 0.4 },
       }}
     >
@@ -50,7 +50,7 @@ function CardsPortfolioEchantillion({
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif
           viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 50% de l'image est visible
-          transition={{ duration: 2 }} // Durée de l'animation
+          transition={{ duration: 1.5 }} // Durée de l'animation
           className="relative size-full "
         >
           <Image
@@ -84,7 +84,7 @@ function CardsPortfolioEchantillion({
             staggerChildren: 0.1, // Animation en cascade pour les enfants
           }}
           className={`p-5 text-white rounded-xl ${
-            isLeft ? "text-right flex flex-col gap-20 justify-start" : "text-left flex flex-col gap-20 justify-start "
+            isLeft ? "text-right flex flex-col gap-20 justify-start" : "text-left flex flex-col gap-20 justify-start"
           }`}
         >
           <motion.span

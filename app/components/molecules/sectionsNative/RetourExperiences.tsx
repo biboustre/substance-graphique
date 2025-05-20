@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React from "react";
 import Carousel from "@/app/features/Carrousel";
@@ -13,15 +13,26 @@ interface RetourExperiencesProps {
 const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className }) => {
   const texts = data.home.retourExperiences.textes.map((item) => item.text);
 
- 
+  const customSettings = {
+    responsive: [
+      {
+        breakpoint: 950,
+        settings: {
+          slidesToShow: 1,
+          centerPadding: "0",
+          centerMode: true,
+        },
+      },
+    ],  
+  };
 
   return (
     <SlideUpReveal className="bg-black">
       <section
         className={`overflow-hidden h-auto flex flex-col gap-20 py-20  ${className}`}
       >
-        <TitleMain title='retour d&apos;expériences' className="text-white" />
-        <Carousel texts={texts} />
+        <TitleMain title="retour d'expériences" className="text-white" />
+        <Carousel texts={texts} settings={customSettings} />
       </section>
     </SlideUpReveal>
   );

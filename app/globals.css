@@ -260,3 +260,12 @@ body.hide-scrollbar::-webkit-scrollbar {
 .footer-icon:hover {
   color: #C3B1EE ;
 }
+
+/* color subtitle banner Main */
+.subtitle-banner {
+  color: #C3B1EE ;
+}
+
+.border-citation {
+  border: 2px solid #CBAEFF ;
+}

@@ -118,10 +118,10 @@ const BannerMain: React.FC<BannerMainProps> = ({
         {title && (
           <TextAnimation
             text={title}
-            className={`  text-slate-200 break-words whitespace-normal ${
+            className={`text-slate-200 break-words whitespace-normal ${
               !isNative
                 ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl"
-                : "text-4xl max-w-[700px] sm:text-7xl  tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
+                : "text-5xl max-w-[400px] sm:text-7xl sm:max-w-[600px] lg:max-w-[900px] lg:text-[100px]  tracking-"
             }`}
           />
         )}
@@ -131,7 +131,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
           // </p>
           <TextAnimation
             text={text}
-            className="text-2xl md:text-[50px] mt-4 uppercase font-bigNoodle tracking-wider text-pink-300"
+            className="text-3xl sm:text-5xl lg:text-[50px] mt-4 uppercase font-bigNoodle tracking-wider subtitle-banner"
           />
         )}
       </motion.section>

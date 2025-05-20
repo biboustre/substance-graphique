@@ -12,15 +12,18 @@ const ReferencesSection: React.FC = () => {
     slidesToShow: 7,
     centerPadding: "10%",
     autoplaySpeed: 0,
+    slidesToScroll: 1,
     speed: 2000,
     cssEase: "linear",
-    infinite: true,
+    centerMode: false,
     responsive: [
       {
         breakpoint: 2000,
         settings: {
           slidesToShow: 5,
           centerPadding: "0",
+          // centerMode: false,
+
         },
       },
       {
@@ -28,6 +31,8 @@ const ReferencesSection: React.FC = () => {
         settings: {
           slidesToShow: 5,
           centerPadding: "0",
+          // centerMode: false,
+
         },
       },
       {
@@ -35,6 +40,7 @@ const ReferencesSection: React.FC = () => {
         settings: {
           slidesToShow: 3,
           centerPadding: "0",
+          centerMode: false,
         },
       },
     ],
