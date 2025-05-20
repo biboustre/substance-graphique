@@ -244,6 +244,16 @@ body.hide-scrollbar::-webkit-scrollbar {
   }
 }
 
+.opacity-pulse {
+  animation: opacity-pulse 1.5s infinite;
+}
+
+@keyframes opacity-pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.1; }
+  100% { opacity: 1; }
+}
+
 
 
 /* color des icons du footer au survol */

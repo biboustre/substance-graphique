@@ -103,7 +103,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
 
       {/* Texte défilant en arrière-plan */}
       <motion.p
-        className="absolute top-[25%] left-64 w-full text-center z-0 text-[200px] color-text-defilant font-bold font-bigNoodle tracking-wide uppercase text-white opacity-10 whitespace-nowrap sm:text-[250px]"
+        className="absolute top-[25%] left-64 w-full text-center z-0 text-[200px] color-text-defilant  font-bigNoodle tracking-wide uppercase text-white opacity-10 whitespace-nowrap sm:text-[250px]"
         style={{ x: xTransform }} // L'animation suit le défilement
       >
         {textDefilant}
@@ -121,7 +121,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
             className={`  text-slate-200 break-words whitespace-normal ${
               !isNative
                 ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl"
-                : "text-4xl max-w-[700px] sm:text-7xl font-extrabold tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
+                : "text-4xl max-w-[700px] sm:text-7xl  tracking-wider 2xl:text-7xl 2xl:max-w-[800px]"
             }`}
           />
         )}
