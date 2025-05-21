@@ -16,7 +16,7 @@ const AperçuProposition: React.FC = () => {
         className="mb-20"
         title="un aperçu de ce que nous pouvons vous proposer"
       />
-      <section className="flex flex-wrap justify- items-center px-0 py-20 gap-28 max-w-[2300px] md:px-20 mx-auto">
+      <section className="grid grid-cols-1 md:grid-cols-2 justify- items-center px-[5%] py-20 gap-y-28 md:gap-y-[7vw] max-w-[2400px] md:px-20 xl:px-28 lg:flex flex-wrap mx-auto">
         {data.impression.aperçuProposition.contentCards.map((card, index) => (
           <CardsAperçuProposition
             key={index}

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
@@ -12,13 +12,23 @@ interface NavHeaderProps {
 const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   const [hoveredLink, setHoveredLink] = useState<string | null>(null);
   const [isClosing, setIsClosing] = useState(false); // État pour gérer la fermeture différée du fond noir
+  const [showLinks, setShowLinks] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      const timeout = setTimeout(() => setShowLinks(true), 700); // délai avant apparition des liens
+      return () => clearTimeout(timeout);
+    } else {
+      setShowLinks(false);
+    }
+  }, [isOpen]);
 
   const handleCloseMenu = () => {
     setIsClosing(true); // Démarre la fermeture différée pour le fond noir
     setTimeout(() => {
       closeMenu(); // Ferme réellement le menu après un délai
       setIsClosing(false); // Réinitialise l'état
-    }, 1000); // Délai pour la disparition du fond noir
+    }, 1500); // Délai pour la disparition du fond noir
   };
 
   return (
@@ -51,7 +61,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
       {/* Liste des liens */}
       <ul className="text-white text-6xl uppercase flex flex-col gap-4">
         <AnimatePresence>
-          {isOpen && !isClosing && // Les liens disparaissent immédiatement
+          {isOpen && !isClosing && showLinks && // Les liens disparaissent immédiatement
             datas.linksHearder.map((link) => (
               <motion.li
                 key={link.number}
@@ -60,13 +70,13 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                     ? "text-zinc-700 duration-200"
                     : ""
                 }`}
-                initial={{ opacity: 0, y: 50 }} // Animation d'apparition
+                initial={{ opacity: 0, y: 150 }} // Animation d'apparition
                 animate={{ opacity: 1, y: 0 }} // Animation d'état visible
-                exit={{ opacity: 0, y: -50,  }} // Animation de fermeture (disparaît vers le haut)
+                exit={{ opacity: 0, y: -150,  }} // Animation de fermeture (disparaît vers le haut)
                 transition={{
-                  duration: 0.6,
+                  duration: 0.7,
                   ease: [0.25, 0.1, 0.25, 1],
-                  delay: parseInt(link.number) * 0.08,
+                  delay: parseInt(link.number) * 0.05,
                 }}
                 onMouseEnter={() => setHoveredLink(link.number)}
                 onMouseLeave={() => setHoveredLink(null)}

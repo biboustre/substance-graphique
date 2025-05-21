@@ -12,13 +12,13 @@ interface InfoProps {
 
 const InfoSection: React.FC<InfoProps> = ({ number, text, index }) => {
   const ref = useRef(null); // Référence pour observer la section
-  const isInView = useInView(ref, { amount: 0.9 }); // Utilisez 'amount' au lieu de 'threshold'
-  const [currentNumber, setCurrentNumber] = useState(0); // État pour le compteur
+  const isInView = useInView(ref, { amount: 0.9 }); //'amount' au lieu de 'threshold'
+  const [currentNumber, setCurrentNumber] = useState(0); 
 
   useEffect(() => {
     if (isInView) {
       let start = 0;
-      const duration = 500; // Durée totale de l'animation en millisecondes
+      const duration = 500; 
       const increment = Math.ceil(number / (duration / 16)); // Incrément basé sur 60 FPS
 
       const interval = setInterval(() => {
@@ -49,7 +49,7 @@ const InfoSection: React.FC<InfoProps> = ({ number, text, index }) => {
         {currentNumber}
         {index === 0 && <span className="text-white"> ans</span>}
       </motion.h1>
-      <p className="md:text-[18px] max-w-[250px] text-violet-300 tracking-widest font-semibold 2xl:text-[22px] text-center">
+      <p className="md:text-[18px] max-w-[250px] text-violet-300 tracking-widest lg:max-w-[160px]  2xl:text-[22px] text-center">
         {text}
       </p>
     </section>
