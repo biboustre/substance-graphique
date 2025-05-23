@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
-import { motion, useInView } from "framer-motion"; // Importation des outils d'animation de Framer Motion
 // import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "../../atoms/buttons/Btn";
 
@@ -13,38 +12,55 @@ interface PotentielProjetNativeProps {
   classTitle?: string;
 }
 
-function PotentielProjetNative({ text, classTitle }: PotentielProjetNativeProps) {
+function PotentielProjetNative({
+  text,
+  classTitle,
+}: PotentielProjetNativeProps) {
   const sectionRef = useRef<HTMLDivElement>(null); // Référence à la section principale pour détecter sa position dans le viewport
   const [translateY, setTranslateY] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
-  // const controls = useAnimation(); // Contrôleur pour démarrer ou arrêter les animations
-  const imgRef = useRef<HTMLDivElement>(null); // Référence à l'image de la boule de peinture
-
+  const [bouleY, setBouleY] = useState(0);
+  const bouleStart = 1000; // Plus la valeur est grande, plus la boule part de bas
   // useScrollAnimation(sectionRef, controls); // Hook personnalisé pour synchroniser les animations avec le défilement
 
   const bgSrc2 = "/images/background-immeuble.webp"; // Image d'arrière-plan au premier plan
   const bgSrc = "/images/illustration-paralax3.webp"; // Image d'arrière-plan principal
   const imgSrc = "/images/New-images-&-mobile/boule-substance.webp"; // Image de la boule de peinture
 
-  // Variantes d'animation pour la boule de peinture
-  const variantsBouleDePeinture = {
-    initial: { opacity: 0, y: 250 }, // État initial : invisible et décalée de 250px vers le bas
-    animate: { opacity: 1, y: 190 }, // État final : visible et remontée à 150px
-  };
-
-  const isImgInView = useInView(imgRef, { once: false }); // Détecte si la boule de peinture est visible dans le viewport
-
   // Gestionnaire de défilement pour ajuster la position de l'image d'arrière-plan
   useEffect(() => {
+    // const handleScroll = () => {
+    //   if (sectionRef.current) {
+    //     const rect = sectionRef.current.getBoundingClientRect(); // Récupère la position de la section par rapport au viewport
+    //     const windowHeight = window.innerHeight; // Hauteur de la fenêtre visible
+
+    //     // Si la section est visible dans la fenêtre
+    //     if (rect.top < windowHeight && rect.bottom > 0) {
+    //       const progress =
+    //         1 - Math.min(Math.max(rect.top / windowHeight, 0), 1); // Calcule la progression de la section dans le viewport (entre 0 et 1)
+    //       setTranslateY((1 - progress) * 30); // Ajuste la position verticale de l'image en fonction de la progression
+
+    //       // Parallax pour la boule de peinture (ajuste le facteur pour l'effet)
+    //       setBouleY((1 - progress) * 100); // 100 = amplitude, ajuste selon besoin
+    //     }
+    //   }
+    // };
+
     const handleScroll = () => {
       if (sectionRef.current) {
-        const rect = sectionRef.current.getBoundingClientRect(); // Récupère la position de la section par rapport au viewport
-        const windowHeight = window.innerHeight; // Hauteur de la fenêtre visible
+        const rect = sectionRef.current.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
 
-        // Si la section est visible dans la fenêtre
-        if (rect.top < windowHeight && rect.bottom > 0) {
-          const progress =
-            1 - Math.min(Math.max(rect.top / windowHeight, 0), 1); // Calcule la progression de la section dans le viewport (entre 0 et 1)
-          setTranslateY((1 - progress) * 30); // Ajuste la position verticale de l'image en fonction de la progression
+        // Progression de la section dans le viewport (0 = en bas, 1 = en haut)
+        const progress = 1 - Math.min(Math.max(rect.top / windowHeight, 0), 1);
+
+        setTranslateY((1 - progress) * 30);
+
+        // La boule commence à 90% de visibilité
+        if (progress > 0.1) {
+          const bouleProgress = (progress - 0.1) / 0.9;
+          setBouleY(bouleStart - bouleProgress * bouleStart); // Utilise bouleStart ici
+        } else {
+          setBouleY(bouleStart); // Et ici
         }
       }
     };
@@ -99,7 +115,9 @@ function PotentielProjetNative({ text, classTitle }: PotentielProjetNativeProps)
 
       {/* Texte et bouton */}
       <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-20 font-bigNoodle pb-36">
-        <h1 className={`uppercase text-white text-5xl xl:text-[70px]  text-center ${classTitle}`}> 
+        <h1
+          className={`uppercase text-white text-5xl xl:text-[70px]  text-center ${classTitle}`}
+        >
           {text}
         </h1>
         <Btn
@@ -108,32 +126,33 @@ function PotentielProjetNative({ text, classTitle }: PotentielProjetNativeProps)
         >
           CONTACT
         </Btn>
+        {/* Image de la boule de peinture */}
+        <figure
+          style={{
+            position: "relative",
+            top: bouleY, // géré par le scroll
+            willChange: "top, opacity",
+            zIndex: 30,
+            width: "100%",
+            display: "flex",
+            justifyContent: "center",
+          }}
+        >
+          <Image
+            style={{
+              transform: `translateY(-100%%)`, // Applique une translation verticale en fonction du défilement
+              willChange: "transform", // Optimisation des performances pour les transformations
+            }}
+            src={imgSrc}
+            alt="Image"
+            quality={100}
+            loading="lazy"
+            width={1000}
+            height={1000}
+            className="h-[250px] absolute -bottom-[570px] w-[350px] lg:h-[400px] lg:w-[580px] object-cover"
+          />
+        </figure>
       </section>
-
-      {/* Image de la boule de peinture */}
-      <motion.figure
-        ref={imgRef} // Référence pour détecter si l'image est visible dans le viewport
-        initial="initial" // Définit l'état initial de l'animation
-        animate={isImgInView ? "animate" : "initial"} // Passe à l'état "animate" si l'image est visible, sinon revient à "initial"
-        variants={variantsBouleDePeinture} // Utilise les variantes définies pour contrôler les états d'animation
-        className="absolute bottom-10 w-full flex justify-center z-20"
-        transition={{
-          type: "spring", // Animation de type ressort
-          stiffness: 50, // Rigidité du ressort (plus élevé = plus rapide)
-          damping: 20, // Amortissement pour réduire les oscillations
-          delay: 1.0, // Délai avant le début de l'animation
-        }}
-      >
-        <Image
-          src={imgSrc}
-          alt="Image"
-          quality={100}
-          loading="lazy"
-          width={1000}
-          height={1000}
-          className="h-[250px] w-[350px] lg:h-[350px] lg:w-[450px] object-cover"
-        />
-      </motion.figure>
     </section>
   );
 }

@@ -54,7 +54,7 @@ const ReferencesSection: React.FC = () => {
         title={data.home.references.title}
         className="2xl:py-10 text-white"
       />
-      <Marquee speed={50} gradient={false} pauseOnHover={true} className="py-8">
+      <Marquee speed={80} gradient={false} pauseOnHover={true} className="py-8">
         {data.home.references.images.map((img, index) => (
           <figure key={index} className="mx-8 flex items-center 2xl:gap-10">
             <Image
