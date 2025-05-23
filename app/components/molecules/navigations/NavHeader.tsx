@@ -25,6 +25,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
 
   const handleCloseMenu = () => {
     setIsClosing(true); // Démarre la fermeture différée pour le fond noir
+    setHoveredLink(null);
     setTimeout(() => {
       closeMenu(); // Ferme réellement le menu après un délai
       setIsClosing(false); // Réinitialise l'état

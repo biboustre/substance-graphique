@@ -62,7 +62,7 @@ export default function ContactForm() {
             title={datas.contact.contactInfos.title}
             className="text-start lg:text-7xl"
           />
-          <section className="flex flex-col gap-4">
+          <section className="flex flex-col items-center md:items-start gap-4">
             {datas.contact.contactInfos.infos.map((info, index) => (
               <div key={index} className="flex items-center gap-3">
                 {/* Affiche l'icône correspondante */}
@@ -82,7 +82,7 @@ export default function ContactForm() {
         <section className="relative lg:w-3/5 lg:px-">
           <form
             onSubmit={onSubmit}
-            className="flex flex-col gap-10 md:w-full 2xl:gap-14"
+            className="flex flex-col gap-10 pl-4 md:w-full 2xl:gap-14"
           >
             <section className="flex gap-4">
               <div className="w-1/2">
@@ -141,7 +141,7 @@ export default function ContactForm() {
               placeholder="Message"
             />
             <SubmitButton
-              className=" mb-20 md:mb-0"
+              className=" mx-auto md:mx-0 mb-20 md:mb-0"
               text="Envoyer"
             />
           </form>
