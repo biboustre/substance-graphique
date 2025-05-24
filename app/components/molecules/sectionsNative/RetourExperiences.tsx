@@ -8,9 +8,10 @@ import TitleMain from "../../atoms/titles/TitleMain";
 
 interface RetourExperiencesProps {
   className?: string;
+  classContainer?: string;
 }
 
-const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className }) => {
+const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className, classContainer }) => {
   const texts = data.home.retourExperiences.textes.map((item) => item.text);
 
   const customSettings = {
@@ -23,18 +24,20 @@ const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className }) => {
           centerMode: true,
         },
       },
-    ],  
+    ],
   };
 
   return (
-    <SlideUpReveal className="bg-black">
-      <section
-        className={`overflow-hidden h-auto flex flex-col gap-20 py-20  ${className}`}
-      >
-        <TitleMain title="retour d'expériences" className="text-white" />
-        <Carousel texts={texts} settings={customSettings} />
-      </section>
-    </SlideUpReveal>
+    <section className={`${classContainer} bg-black`}>
+      <SlideUpReveal>
+        <section
+          className={`overflow-hidden h-auto flex flex-col gap-20 py-20  ${className}`}
+        >
+          <TitleMain title="retour d'expériences" className="text-white" />
+          <Carousel texts={texts} settings={customSettings} />
+        </section>
+      </SlideUpReveal>
+    </section>
   );
 };
 

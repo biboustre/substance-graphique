@@ -1112,7 +1112,7 @@ const dataTextes = {
       bgSrc: "/images/coming-soon.webp",
       bgSrcMobile: "/images/New-images-&-mobile/forma-elements.webp",
       alt: "image coming soon",
-      srcSubstance: "/images/logo SGste.webp",
+      srcSubstance: "/images/logo-SGste.webp",
       elementsEparpillés: {
         // src: "/images/forma-elements.webp",
         src: "/images/forma-elements.webp",

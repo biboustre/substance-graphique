@@ -49,7 +49,7 @@ const ReferencesSection: React.FC = () => {
   // };
 
   return (
-    <SlideUpReveal className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10 relative z-hear">
+    <SlideUpReveal className="overflow-hidden h-auto bg-ref flex flex-col justify-center  pt-10 relative ">
       <TitleMain
         title={data.home.references.title}
         className="2xl:py-10 text-white"

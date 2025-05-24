@@ -43,8 +43,8 @@ const Header: React.FC = () => {
         <Link href="/" onClick={closeMenu}>
           <figure className="flex items-center gap-3 h-auto w-auto">
             <Image
-              src="/images/logo.webp"
-              alt="logo"
+              src="/images/logo/logo.webp"
+              alt="logo Substance"
               width={40}
               height={40}
               quality={100}

@@ -38,49 +38,49 @@ function SectionCitation({
   // useScrollAnimation(sectionRef, controls);
 
   return (
-    <SlideUpReveal
-      className={`${classNameMain}   parallaxe2`}
-      src={src}
-      style={style}
-    >
-      <div className="absolute inset-0 bg-black/30 -z-10 pointer-events-none" />
-      
-      
-      <section
-        className={`${classNameSection}  h-auto py-20  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
+    <section className="relative ">
+      <div className="absolute inset-0 bg-black/30 z-20 pointer-events-none" />
+      <SlideUpReveal
+        className={`${classNameMain}   parallaxe2`}
+        src={src}
+        style={style}
       >
-        <hr
-          className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
-        />
-        {title && (
-          <TitleMain
-            title={title}
-            className={`text-white tracking-wide  ${classNameTitle}`}
+        <section
+          className={`${classNameSection} relative z-30  h-auto py-20  px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}
+        >
+          <hr
+            className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
           />
-        )}
-        {Array.isArray(text) ? (
-          text.map((line, index) => (
+          {title && (
+            <TitleMain
+              title={title}
+              className={`text-white tracking-wide  ${classNameTitle}`}
+            />
+          )}
+          {Array.isArray(text) ? (
+            text.map((line, index) => (
+              <p
+                key={index}
+                className={`text-white text-2xl font-montserrat 2xl:4xl   ${classNameText}`}
+              >
+                {line}
+              </p>
+            ))
+          ) : (
             <p
-              key={index}
-              className={`text-white text-2xl font-montserrat 2xl:4xl   ${classNameText}`}
+              style={{ lineHeight: "1.2" }}
+              className={`text-white text-2xl 2xl:4xl font-montserrat ${classNameText}`}
             >
-              {line}
+              {text}
             </p>
-          ))
-        ) : (
-          <p
-            style={{ lineHeight: "1.2" }}
-            className={`text-white text-2xl 2xl:4xl font-montserrat ${classNameText}`}
-          >
-            {text}
-          </p>
-        )}
-        <hr
-          className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
-        />
-        {children}
-      </section>
-    </SlideUpReveal>
+          )}
+          <hr
+            className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
+          />
+          {children}
+        </section>
+      </SlideUpReveal>
+    </section>
   );
 }
 

@@ -70,7 +70,7 @@ const Home: React.FC = () => {
         classNameHr="lg:w-[60vw] border-pink-950"
       />
       <ComportementSubstance />
-      <RetourExperiences className="bg-black" />
+      <RetourExperiences />
       <ReferencesSection />
       <PotentielProjet
         text="libérez le potentiel de votre projet"

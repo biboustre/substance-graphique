@@ -42,7 +42,7 @@ function Impression() {
       <DownloadPDF />
       <PartenaireIdeal />
       <ReferencesSection />
-      <RetourExperiences className="bg-pink-800 bg-gradient-to-r from-black/90 to-transparent" />
+      <RetourExperiences  />
       <ServiceGraphique />
     </>
   );

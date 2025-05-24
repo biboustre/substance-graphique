@@ -3,6 +3,7 @@ import Link from "next/link";
 import React from "react";
 import datas from "../../data/datas";
 import SocialIcon from "../../components/molecules/SocialIcon";
+import ScrollToTopButton from "@/app/features/ScrollToTopBtn";
 interface FooterProps {
   className?: string;
   classNameContent?: string;
@@ -44,6 +45,10 @@ export default function Footer({
           ))}
         </section>
       </section>
+      {/* <div className="block md:hidden"> */}
+        {/* <ScrollToTopButton className="block" /> */}
+      {/* </div> */}
+      <ScrollToTopButton isFooter />
     </footer>
   );
 }

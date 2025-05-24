@@ -61,7 +61,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
   return (
     <section
       ref={sectionRef}
-      className={`relative h-[40vh] md:h-screen z-20 w-full bg-gradient-to-t from-black to-transparent  ${classNameContainer}`}
+      className={`relative  md:h-screen z-20 w-full bg-gradient-to-t from-black to-transparent ${isNative ? "h-screen" : "h-[40vh] sm:h-[50vh]"}  ${classNameContainer}`}
     >
       {/* Image ou vidéo de fond */}
       {videoSrc ? (
@@ -120,7 +120,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
             text={title}
             className={`text-slate-200 break-words whitespace-normal ${
               !isNative
-                ? "text-5xl 2xl:text-9xl sm:text-[60px] md:text-8xl"
+                ? "text-[70px] 2xl:text-9xl sm:text-9xl "
                 : "text-5xl max-w-[400px] sm:text-7xl sm:max-w-[600px] lg:max-w-[900px] lg:text-[100px]  tracking-"
             }`}
           />

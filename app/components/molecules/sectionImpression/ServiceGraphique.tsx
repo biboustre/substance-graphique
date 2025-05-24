@@ -2,18 +2,25 @@ import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
 import data from "@/app/data/datas";
 import Btn from "../../atoms/buttons/Btn";
+import Image from "next/image";
 
 function ServiceGraphique() {
   return (
-    <section className="relative">
-      {/* <div className="absolute inset-0 bg-black/40 z-10 pointer-events-none" /> */}
+    <section className="relative w-full">
+      <figure className="absolute inset-0 size-full">
+        <Image
+          src={data.impression.serviceGraphique.src}
+          alt="Service Graphique"
+          fill
+          quality={80}
+          loading="lazy"
+          className="object-cover"
+        />
+      </figure>
       <SectionCitation
         title={data.impression.serviceGraphique.title}
         text={data.impression.serviceGraphique.text}
-        src={data.impression.serviceGraphique.src}
-        // style={{
-        //   backgroundImage: ` url('${data.impression.serviceGraphique.src}')`,
-        // }}
+        // src={data.impression.serviceGraphique.src}
 
         classNameHr="hidden"
         classNameTitle="lg:text-6xl"
