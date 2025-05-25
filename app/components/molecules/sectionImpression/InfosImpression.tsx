@@ -9,7 +9,7 @@ function InfosImpression() {
   return (
     <SlideUpReveal
       className="relative h-auto flex items-center justify-center py-20 px-1 md:px-0  parallaxe2"
-      style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")', filter: "brightness(0.8)",}}
+      style={{backgroundImage: 'url("/images/native/bg-comportement-substance.webp")', filter: "brightness(0.9)",}}
     >
       <section className="flex flex-wrap lg:flex-nowrap lg:flex-row gap-20 sm:gap-40 md:gap-16 lg:gap-5 2xl:gap-20">
         {data.impression.infosImpression.icons.map((icon, index) => (
