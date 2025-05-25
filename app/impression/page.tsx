@@ -42,7 +42,7 @@ function Impression() {
       <DownloadPDF />
       <PartenaireIdeal />
       <ReferencesSection />
-      <RetourExperiences  />
+      <RetourExperiences texts={data.impression.retourExperiencesImprimeri.textes.map((item) => item.text)} />
       <ServiceGraphique />
     </>
   );

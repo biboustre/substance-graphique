@@ -5,12 +5,20 @@ import data from "@/app/data/datas";
 function PortfolioEchantillions() {
   return (
     <section
-      className="relative text-white py-32 parallaxe2 "
-      style={{
-        backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
-      }}
+      className="relative text-white py-32 parallaxe2 bg-black"
+      // style={{
+      //   backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
+      // }}
     >
-      <h1 className="text-5xl font-bigNoodle uppercase text-center bg-gradient-to-r from-pink-600 via-pink-300 to-purple-600 bg-clip-text text-transparent"><span>Découvrez notre</span> <br /> <span className="text-6xl">portfolio</span></h1>
+      <h1 className=" font-bigNoodle uppercase text-center  ">
+        <span className="text-5xl bg-gradient-to-r from-pink-600 via-pink-300 to-purple-600 bg-clip-text text-transparent md:text-6xl xl:text-7xl">
+          Découvrez notre
+        </span>{" "}
+        <br />{" "}
+        <span className="text-6xl md:text-7xl xl:text-8xl bg-gradient-to-r from-pink-600 via-pink-300 to-purple-600 bg-clip-text text-transparent">
+          portfolio
+        </span>
+      </h1>
       <section className="grid grid-cols-1 justify-center gap-4 md:gap-y-36 px-1  py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] mx-auto">
         {data.echantillions.contentCards.map((card, index) => (
           <CardsPortfolioEchantillion
@@ -30,4 +38,3 @@ function PortfolioEchantillions() {
 }
 
 export default PortfolioEchantillions;
-

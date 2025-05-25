@@ -44,14 +44,14 @@ function CardsPortfolioEchantillion({
     >
       <Link
         href={href}
-        className="size-full inline-block hover-cards relative overflow-hidden"
+        className="size-full inline-block hover-cards relative hover:rounded-none overflow-hidden"
       >
         <motion.figure
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif
           viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 50% de l'image est visible
           transition={{ duration: 1.5 }} // Durée de l'animation
-          className="relative size-full "
+          className="relative size-full hover:rounded-none"
         >
           <Image
             src={src}
@@ -61,7 +61,7 @@ function CardsPortfolioEchantillion({
             loading="lazy"
             className="rounded-xl object-cover duration-500 group-hover:scale-110 hover:rounded-none "
           />
-          <div className="absolute inset-0 bg-black/40 pointer-events-none rounded-xl"></div>
+          <div className="absolute inset-0 bg-black/40 pointer-events-none"></div>
         </motion.figure>
 
         {/* Figcaption avec position alternée */}
@@ -83,14 +83,14 @@ function CardsPortfolioEchantillion({
             delayChildren: 0.2, // Délai pour les enfants
             staggerChildren: 0.1, // Animation en cascade pour les enfants
           }}
-          className={`p-5 text-white rounded-xl ${
-            isLeft ? "text-right flex flex-col gap-20 justify-start" : "text-left flex flex-col gap-20 justify-start"
+          className={`p-5 text-white ${
+            isLeft
+              ? "text-right flex flex-col gap-20 justify-start"
+              : "text-left flex flex-col gap-20 justify-start"
           }`}
         >
           <motion.span
-            className={`inline-block text-3xl  ${
-              isLeft ? "-mr-5" : "-ml-5"
-            }`}
+            className={`inline-block text-3xl  ${isLeft ? "-mr-5" : "-ml-5"}`}
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}

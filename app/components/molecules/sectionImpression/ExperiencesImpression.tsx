@@ -11,39 +11,46 @@ interface InfoProps {
 }
 
 const InfoSection: React.FC<InfoProps> = ({ number, text, index }) => {
-  const ref = useRef(null); // Référence pour observer la section
-  const isInView = useInView(ref, { amount: 0.9 }); //'amount' au lieu de 'threshold'
-  const [currentNumber, setCurrentNumber] = useState(0); 
+  const ref = useRef(null);
+  const isInView = useInView(ref, { amount: 0.9 });
+  const [currentNumber, setCurrentNumber] = useState(0);
+  const [hasAnimated, setHasAnimated] = useState(false);
+
+  // Durée commune pour tous les compteurs (en ms)
+  const duration = 1500;
 
   useEffect(() => {
-    if (isInView) {
-      let start = 0;
-      const duration = 500; 
-      const increment = Math.ceil(number / (duration / 16)); // Incrément basé sur 60 FPS
+    if (!isInView || hasAnimated) return;
 
-      const interval = setInterval(() => {
-        start += increment;
-        if (start >= number) {
-          setCurrentNumber(number); // Atteint la valeur finale
-          clearInterval(interval); // Arrête l'intervalle
-        } else {
-          setCurrentNumber(start); // Met à jour le compteur
-        }
-      }, 16); // 16 ms pour correspondre à ~60 FPS
+    let startTimestamp: number | null = null;
+    let animationFrame: number;
 
-      return () => clearInterval(interval); // Nettoyage
-    }
-  }, [isInView, number]);
+    const animate = (timestamp: number) => {
+      if (!startTimestamp) startTimestamp = timestamp;
+      const elapsed = timestamp - startTimestamp;
+      const progress = Math.min(elapsed / duration, 1);
+      const value = Math.floor(progress * number);
+
+      setCurrentNumber(progress === 1 ? number : value);
+
+      if (progress < 1) {
+        animationFrame = requestAnimationFrame(animate);
+      } else {
+        setHasAnimated(true); // On bloque les prochaines animations
+      }
+    };
+
+    animationFrame = requestAnimationFrame(animate);
+
+    return () => cancelAnimationFrame(animationFrame);
+  }, [isInView, number, duration, hasAnimated]);
 
   return (
     <section ref={ref} className="flex flex-col items-center justify-center">
-      {/* Animation du compteur */}
       <motion.h1
-        className="text-6xl"
-        initial={{ opacity: 1 }} // Toujours visible
-        animate={{
-          opacity: 1, // Pas d'animation d'opacité
-        }}
+        className="text-6xl md:mr-6"
+        initial={{ opacity: 1 }}
+        animate={{ opacity: 1 }}
       >
         <span className="text-purple-300">+</span>
         {currentNumber}

@@ -98,12 +98,12 @@ function NosEchanges() {
         <section className="relative flex flex-col items-center gap-10 pb-20 px-1">
           <SubtitleMain
             subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la prise en charge de votre projet"
-            className="text-center text-lg sm:text-xl md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px]"
+            className="text-center font-semibold text-lg sm:text-xl md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px]"
           />
 
           <Btn
             href="/PDF/Processus.pdf"
-            className="px-4 py-3 border-2 cursor-pointer text-center text-white uppercase text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
+            className="px-4 pb-3 p-2 border-2 cursor-pointer text-center text-white  text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
           >
             Download
           </Btn>

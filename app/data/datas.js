@@ -439,44 +439,44 @@ const dataTextes = {
       alt: "Aperçu de notre proposition",
       contentCards: [
         {
-          title: "Flyers 1",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Flyers / Dépliants",
+          text: "Les dépliants et flyers constituent des moyens de communication incontournables pour mettre en avant vos événements, entreprises et produits. Ils sont rentables même en petites quantités, faisant d'eux un choix  marketing, capable d'attirer l'attention du public.",
           src: "/images/imprimerie/impress-flyer.webp",
           alt: "Flyer",
         },
         {
-          title: "Flyers 2",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Affiches / posters",
+          text: "Les affiches et posters sont des choix judicieux. Leur grand format capte facilement l’attention et permet une diffusion plus large de votre message publicitaire, tant en intérieur qu’en extérieur. différents types de papiers spéciaux adaptés à tous les usages : • Papier pour affichage en salon, magasin ou exposition ; • Papier ultra résistant pour publicité extérieure ; • Papier néon pour un impact maximum. • Et plus encore",
           src: "/images/imprimerie/impress-affiche.webp",
           alt: "Affiche",
         },
         {
-          title: "Flyers 3",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Brochures",
+          text: " La brochure est un outil essentiel pour informer vos clients sur votre entreprise tout en renforçant votre image de marque. En optant pour un papier premium, une impression de qualité professionnelle et un design attrayant, vous valorisez considérablement votre offre. Nous pouvons facilement concevoir et imprimer votre brochure dans divers formats et types de reliure en utilisant des gabarits adaptés.",
           src: "/images/imprimerie/impress-stickers.webp",
           alt: "Stickers",
         },
         {
-          title: "Flyers 4",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "etiquettes / stickers",
+          text: "Les étiquettes en plastique constituent une solution parfaite pour personnaliser vos produits avec des adhésifs robustes et durables. Disponibles en trois supports, elles sont recouvertes d'un vernis brillant qui protège efficacement contre les rayures et les rayons UV, les rendant idéales pour une utilisation en extérieur. • Cinq matériaux différents disponibles • Compatibles avec les étiqueteuses   automatiques• Tirages faibles possibles• Prédecoupées a la forme • Matière étanche",
           src: "/images/imprimerie/brochure.webp",
           alt: "Brochure",
         },
         {
-          title: "Flyers 5",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Emballages",
+          text: "Envoyez vos marchandises dans un conditionnement personnalisé avec le logo de votre entreprise grâce aux options d'emballages de vente et cartons d'expédition, chaque emballage individuel devient un support publicitaire original, transformant votre envoi en une opportunité de promotion créative. Nous imprimons pour vous : • Étuis pliants, • Coffrets, • Emballages alimentaires • Boîtes berlingot et pochettes, • Emballages d’expédition. • Et autre",
           src: "/images/imprimerie/adhesifs.webp",
           alt: "Adhésifs",
         },
         {
-          title: "Flyers 6",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Adhésifs grands formats",
+          text: "Parfaits pour revêtir toutes les surfaces lisses, courbes ou irrégulières, des véhicules aux vitrines, en passant par les sols et les murs. Haute qualité d'impression et longue durée de vie en extérieur. - Plusieurs qualités - Découpe a la forme - Microperforés - Vinyles transparent- Vitrophanie",
           src: "/images/imprimerie/impress-packaging.webp",
           alt: "Packaging",
         },
         {
-          title: "Flyers 7",
-          text: "Des flyers de qualité professionnelle pour promouvoir votre entreprise.",
+          title: "Matériel salon commercial",
+          text: "Personnalisez votre mobilier publicitaire pour assurer le succès de votre participation aux salons professionnels. Un stand bien conçu attire plus de visiteurs et favorise les échanges commerciaux. Voici quelques idées pour mettre en valeur votre espace : • Mettez en avant vos nouveaux produits sur un présentoir. • Affichez votre logo sur tous vos équipements. • Installez une signalétique efficace pour capter les clients. • Racontez des histoires engageantes sur votre mur d'exposition. Apportez une nouvelle dimension à vos événements avec des supports variés, tels que des comptoirs escamotables en textile ou en PVC, des roll-ups, des drapeaux de plage et des murs publicitaires.",
           src: "/images/imprimerie/impress-materiel.webp",
           alt: "Matériel",
         },
@@ -491,6 +491,35 @@ const dataTextes = {
       title: "Nous Sommes Votre Partenaire Idéal",
       text: "Lorsque vous choisissez notre service d’imprimerie, vous choisissez plus qu’un simple prestataire? vous choisissez un partenaire engagé à faire ressortir le meilleur de vos projets imprimés. Faites confiance à notre équipe d’experts pour transformer vos idées en réalité et vous offrir des résultats qui dépassent vos attentes.Ne laissez pas vos créations se fondre dans la masse. Optez pour l’excellence, Contactez-nous dès aujourd'hui et découvrez comment nous pouvons faire passer votre communication au niveau supérieur. Prenez rendez-vous dès maintenant et réalisez vos projets avec nous !",
       src: "/images/imprimerie/goutes.webp",
+    },
+    retourExperiencesImprimeri: {
+      title: "Retour d'expériences",
+      textes: [
+        {
+          text: "«J’ai consulté plusieurs fois Substance Graphique pour la commande de mes flyers et je suis toujours ravi. Impression impeccable, service ultra-rapide et livraison au top. Je recommande vivement !»  Maro sushi",
+        },
+        {
+          text: "«Je tenais a vous faire un retour pour  vous donner mon avis sur votre travail : Premièrement pour les design que vous avez réalisé pour mon site Internet, je n’ai rien à dire. Le travail est parfait et plus qu’à la hauteur de mes espérances. Les étiquettes Que vous avez créé pour mes différents produits sont de grandes qualités ainsi que les services d’imprimerie. Les délais ont été respectés sans aucun problème. Donc en gros tout était parfait. Je vous remercie infiniment et je reviendrai bien évidemment vers vous pour rafraîchir mon site Internet en temps voulu.»  IKSIIR",
+        },
+        {
+          text: "« Je suis pleinement satisfait des services d'impression fournis par Substance graphique . Que ce soit au niveau des délais ou de la qualité, tout a été impeccable. Les impressions sont d'une grande précision, et les livraisons toujours ponctuelles. C’est pour ces points que nous travaillons exclusivement avec Substance graphique depuis maintenant 6ans. Je recommande vivement cette entreprise pour son professionnalisme et son sérieux. » Jonathan blanc",
+        },
+        {
+          text: "«J’ai découvert Substance Graphique il y a maintenant 2 ans , jamais je n’ai été déçu que se soit du professionnalisme, de la qualité de l’impression mais aussi du délais de livraisons. J’ai ainsi effectuer ma création de logo, la mise en page de mon Flyer , une bâche de présentation extérieure qui reste intacte à l’heure actuelle, des stickers personnalisé sur les véhicules, création de QR code pour les réseaux sociaux et la page Google. Je continuerais de travailler avec Substance Graphique pour mes futurs projets. Pour toutes personnes qui recherche un travail de qualité je vous le recommande.» Gsushi",
+        },
+        {
+          text: "« Je tiens à vous remercier pour les services d'imprimerie que vous m’avez fournis. J'ai été pleinement satisfait tant par la qualité des impressions que par le respect des délais. Le professionnalisme et l'attention portée aux détails ont vraiment fait la différence. C'est un plaisir de collaborer avec vous et je n'hésiterai pas à faire de nouveau appel à vos services à l'avenir. Merci encore» K BURGER Adil",
+        },
+        {
+          text: "«Un immense merci pour votre superbe travail sur les flyers de mes menus ! Le design est vraiment magnifique, exactement ce que je recherchais. L’impression est impeccable et je suis également très satisfait des délais de livraison, tout a été parfait du début à la fin. Merci encore pour votre professionnalisme, je vous recommande sans hésiter !» ADNAN NAPOLI",
+        },
+        {
+          text: "«J'ai confié la réalisation de mon logo et de mes flyers à substance graphique, je suis totalement satisfait du résultat! Vraiment à l'écoute tout au long de la mission. Je le recommande pour son professionnalisme et son sérieux. Travail de qualité et expédition, livraison très rapide.» Objectif code",
+        },
+        {
+          text: "«J’ai sollicité Substance Graphique pour la création du menu de mon restaurant WOKAÏ, ainsi que pour l’impression de flyers. Je tiens à les remercier pour la qualité du travail réalisé, conforme à mes attentes, et livré dans les délais impartis. Je n’hésiterai pas à faire à nouveau appel à leurs services pour mes futurs projets.» WOKAÏ",
+        },
+      ],
     },
     serviceGraphique: {
       title: "SERVICES GRAPHIQUES",

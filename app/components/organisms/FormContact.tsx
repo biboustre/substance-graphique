@@ -50,12 +50,12 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="md:h-auto pt-20 bg-black lg:px-10">
+    <section className="md:h-auto pt-20 bg-black lg:px-10 font-montserrat">
       <section className="flex flex-col md:flex-row  max-w-[1500px] mx-auto md:px-5 lg:px-0">
         <section
           className={` text-white flex flex-col gap-y-10 mx-auto items-center text-center md:items-start md:text-start lg:w-2/5 `}
         >
-          <p className="lg:text-xl 2xl:text-xl">
+          <p className="lg:text-xl 2xl:text-xl text-gray-500">
             {datas.contact.contactInfos.substance}
           </p>
           <TitleMain
@@ -64,7 +64,7 @@ export default function ContactForm() {
           />
           <section className="flex flex-col items-center md:items-start gap-4">
             {datas.contact.contactInfos.infos.map((info, index) => (
-              <div key={index} className="flex items-center gap-3">
+              <div key={index} className="flex items-center gap-3 text-gray-500">
                 {/* Affiche l'icône correspondante */}
                 {icons[info.icon as IconKey]}
                 <p className="2xl:text-xl">{info.text}</p>

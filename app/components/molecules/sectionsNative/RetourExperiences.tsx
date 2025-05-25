@@ -2,18 +2,20 @@
 
 import React from "react";
 import Carousel from "@/app/features/Carrousel";
-import data from "@/app/data/datas";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 import TitleMain from "../../atoms/titles/TitleMain";
 
 interface RetourExperiencesProps {
   className?: string;
   classContainer?: string;
+  texts: string[];
 }
 
-const RetourExperiences: React.FC<RetourExperiencesProps> = ({ className, classContainer }) => {
-  const texts = data.home.retourExperiences.textes.map((item) => item.text);
-
+const RetourExperiences: React.FC<RetourExperiencesProps> = ({
+  className,
+  classContainer,
+  texts,
+}) => {
   const customSettings = {
     responsive: [
       {
