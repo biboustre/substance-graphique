@@ -41,23 +41,30 @@ const Accordéon: React.FC<AccordionProps> = ({
   return (
     <section className={`relative h-auto pl- md:pl-0 ${className}`}>
       <section className="flex justify-between h-auto items-center  font-montserrat">
-        <section className={`flex flex-col  py-6 max-w-[900px] ${classContainerTitle}`}>
-          <h2
-          className={`text-base sm:text-start  font-bold ${classNameTitle}`}
+        <section
+          className={`flex flex-col  py-6 max-w-[900px] ${classContainerTitle}`}
         >
-          {title}
-        </h2>
-        
-        {subtitle && (
-        <p style={{lineHeight: 1.1}} className={`text-zinc-300 md:text-[18px] 2xl:text-[20px]  ${classSubtitle}`}>{subtitle}</p>
-        )}
+          <h2
+            className={`text-base sm:text-start  font-bold ${classNameTitle}`}
+          >
+            {title}
+          </h2>
+
+          {subtitle && (
+            <p
+              style={{ lineHeight: 1.1 }}
+              className={`text-zinc-300 md:text-[18px] 2xl:text-[20px]  ${classSubtitle}`}
+            >
+              {subtitle}
+            </p>
+          )}
         </section>
-        
+
         <button
-          className=" px-4 sm:px-0 pt-  text-xl font-bold text-white"
+          className=" px-4 sm:px-0 pt-  text-xl font- text-white"
           onClick={toggleAccordion}
         >
-          <span className="text-6xl font-normal">{isOpen ? "-" : "+"}</span>
+          <span className="text-6xl md:text-[90px]">{isOpen ? "-" : "+"}</span>
         </button>
       </section>
 

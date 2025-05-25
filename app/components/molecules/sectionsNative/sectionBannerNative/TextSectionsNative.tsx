@@ -29,7 +29,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
         className="text-center md:text-start md:text-xl lg:text-[25px] 2xl:text-[30px] tracking-wide font-semibold"
       />
       <TextWithLineBreaks
-        className="text-center px-1 md:px-0 md:text-start mt-4 text-[15px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"
+        className="text-center font-montserrat px-1 md:px-0 md:text-start mt-4 text-[17px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"
         text={text}
       />
       {href && (
