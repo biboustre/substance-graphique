@@ -9,7 +9,7 @@ function CreezQrCodeEtLogo() {
   return (
     <SlideUpReveal className="parallaxe2" style={{ backgroundImage: "url('/images/wave ok.webp')" }}>
       <section className="py-28 text-white max-w-[1540px] mx-auto font-montserrat">
-        <h1 className="text-3xl text-center font-bold md:text-[40px] 2xl:text-[60px]">
+        <h1 className="text-3xl text-center font-bold md:text-4xl 2xl:text-[50px]">
           {data.qrCode.creezQrCodeEtLogo.title}
         </h1>
         <section className="flex flex-col items-center gap-20 px-3 md:gap-0 md:flex-row md:justify-center md:items-start mt-20 sm:mt-10 lg:mt-20 md:px-2 lg:px-6 xl:px-20 ">

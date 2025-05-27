@@ -78,7 +78,11 @@ const Accordéon: React.FC<AccordionProps> = ({
         className="overflow-hidden duration-500 ease-in-out max-w-[1100px]"
       >
         <aside className="  text-zinc-300 font-montserrat w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
-          <p className="pb-6">{content}</p>
+          <p className="pb-6" 
+          style={{ lineHeight: 1.1 }}
+          >
+            {content}
+          </p>
         </aside>
       </div>
       <style jsx>{`

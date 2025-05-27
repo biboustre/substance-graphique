@@ -43,9 +43,9 @@ const CursorCircle: React.FC = () => {
         setCursorStyle((prev) => ({
           ...prev,
           isHoveringLink: true,
-          cursorImage: "/images/contact-S.webp",
+          cursorImage: "/images/contact-survol.webp",
           size: 300,
-          // border: "none",
+          border: "transparent",
         }));
       } else if (target.closest(".hover-cards")) {
         setCursorStyle((prev) => ({
@@ -129,7 +129,7 @@ const CursorCircle: React.FC = () => {
 
   return (
     <div
-      className={`cursor-circle hidden xl:flex justify-center items-center text-center ${
+      className={` cursor-circle hidden xl:flex justify-center items-center text-center ${
         cursorStyle.isHoveringLink ? "hovering-link" : ""
       }`}
       style={{

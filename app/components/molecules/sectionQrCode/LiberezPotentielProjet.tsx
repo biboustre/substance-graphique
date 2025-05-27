@@ -17,7 +17,11 @@ interface LiberezPotentielProjetProps {
   classContent?: string;
 }
 
-function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPotentielProjetProps) {
+function LiberezPotentielProjet({
+  bgSrc,
+  className,
+  classContent,
+}: LiberezPotentielProjetProps) {
   const [showScrollingText, setShowScrollingText] = useState(false);
   const { resetCursor } = useCursor(); // Utilisation du contexte
 
@@ -32,9 +36,13 @@ function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPoten
   return (
     <section
       ref={sectionRef}
-      className={isAptitudePage ? "bg-none" : `relative h-auto bg-black parallaxe2 ${className}`}
+      className={
+        isAptitudePage
+          ? "bg-none"
+          : `relative h-auto bg-black parallaxe2 ${className}`
+      }
       style={{
-        backgroundImage: isAptitudePage ? "none" : `url('${bgSrc}')`, 
+        backgroundImage: isAptitudePage ? "none" : `url('${bgSrc}')`,
       }}
     >
       <motion.section
@@ -60,7 +68,7 @@ function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPoten
             onMouseLeave={() => setShowScrollingText(false)}
             className={`relative max-w-[700px] h-[400px] overflow-hidden hover-image ${classContent}`} // Ajout de la classe hover-image
           >
-            <section className="text-center flex flex-col items-center justify-center h-full gap-7">
+            <section className=" text-center flex flex-col items-center justify-center h-full gap-7">
               <TitleMain
                 title={data.qrCode.liberezPotentielProjet.title}
                 className={`text-white px-2 sm:px-0 text-[40px] w-[310px] md:w-full  duration-500 ease-in-out ${
@@ -81,6 +89,9 @@ function LiberezPotentielProjet({ bgSrc, className, classContent }: LiberezPoten
                   : "opacity-0 scale-90"
               }`}
             >
+              {/* <div className="relative z-20 w-full flex justify-center">
+                <ScrollingText text="- le laboratoire créatif substance graphique" />
+              </div> */}
               <ScrollingText text="- le laboratoire créatif substance graphique" />
             </section>
           </section>

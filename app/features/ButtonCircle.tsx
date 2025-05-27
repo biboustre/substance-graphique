@@ -54,7 +54,7 @@ function ButtonCircle() {
         transition={{ repeat: Infinity, duration: 10, ease: "linear" }}
       >
         <Image
-          src="/images/svg/circle.svg"
+          src="/images/cercle.webp"
           alt="arrow-up"
           width={192}
           height={192}

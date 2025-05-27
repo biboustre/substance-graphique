@@ -13,7 +13,7 @@ function QrCodesOptimiserFiable() {
     >
       <section className="max-w- mx-auto flex flex-col items-center justify-center font-montserrat">
         <section className="flex flex-col gap-8">
-          <h1 className="text-[25px] text-center text-white font-bold px-1 md:text-4xl">
+          <h1 className="text-[25px] text-center text-white font-bold px-1 md:text-4xl 2xl:text-[50px]">
             {datas.qrCode.qrCodesOptimiserFiable.title}
           </h1>
           <h2 className="text-center font-bold text-xl text-fuchsia-300 md:text-2xl">

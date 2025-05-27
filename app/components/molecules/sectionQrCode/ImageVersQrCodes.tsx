@@ -8,10 +8,10 @@ import SlideUpReveal from "@/app/features/SlideUpReveal";
 function ImageVersQrCodes() {
   return (
       <SlideUpReveal className="bg-img-qr text-white text-center py-28 font-montserrat">
-        <h1 className="text-4xl font-bold md:text-5xl">
+        <h1 className="text-[25px] font-bold md:text-4xl 2xl:text-[50px]">
           {data.qrCode.imageVersQrCodes.title}
         </h1>
-        <p className="pt-10 text-xl px-3 md:px-0 md:text-2xl">
+        <p className="pt-10 text-xl px-3 md:px-0 md:text-xl">
           {data.qrCode.imageVersQrCodes.text}
         </p>
         <section className="pt-20 flex flex-col justify-center sm:flex-row  items-center gap-10 md:flex-row md:justify-center">
