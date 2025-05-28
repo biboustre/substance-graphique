@@ -13,6 +13,7 @@ interface CardsAperçuPropositionProps {
   title: string;
   text: string;
   href?: string;
+  list?: string[];
 }
 
 // modifier le nom en suprimant "proposition"
@@ -23,6 +24,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
   title,
   text,
   href = "",
+  list ,
 }) => {
   const getFigureClass = (index: number) => {
     switch (index) {
@@ -92,14 +94,30 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         </motion.figure>
 
         <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none">
-          <h1 className="text-2xl text-white font-bigNoodle uppercase md:text-5xl"  >{title}</h1>
+          <h1 className="text-2xl text-white font-bigNoodle uppercase md:text-5xl">
+            {title}
+          </h1>
           <p
             className={`text- font-montserrat text-white ${
-              [0, 3, 4].includes(index) ? "px-[10%] text-lg" : index === 6 ? "px-[5%] text-lg": "px-[5%] lg:text-sm"
+              [0, 3, 4].includes(index)
+                ? "px-[10%] text-lg"
+                : index === 6
+                ? "px-[5%] text-lg"
+                : "px-[5%] lg:text-sm"
             } `}
           >
             {text}
           </p>
+          {list && list.length > 0 && (
+            <ul className="mt-1 flex flex-col items-start">
+              {list.map((item, i) => (
+                <li key={i} className="flex items-center text-white text-left">
+                  <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          )}
         </figcaption>
       </Link>
     </motion.figure>

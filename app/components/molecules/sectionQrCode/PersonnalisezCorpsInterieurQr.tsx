@@ -14,7 +14,7 @@ function PersonnalisezCorpsInterieurQr() {
       <h1 className="text-[25px]  pb-20 font-bold md:text-4xl 2xl:text-[50px] text-white text-center font-montserrat">
         {datas.qrCode.personnalisezQrCodes.title}
       </h1>
-      <section className="flex items-center gap-2 md:gap-5 justify-center md:flex-row ">
+      <section className="flex flex-col items-center justify-center gap-2 md:gap-5 md:flex-row md:flex-row ">
         {datas.qrCode.personnalisezQrCodes.images.map((image, index) => (
           <figure key={index} className="relative hover:scale-125 duration-300 ease-in-out">
             <Image

@@ -30,17 +30,18 @@ export default function RootLayout({
     <html lang="fr">
       <body className="h-auto bg-black/90 relative ">
         {/* <GlobalLoading> */}
-      {/* <SmoothScroll /> */}
+        {/* <SmoothScroll /> */}
         <CursorProvider>
-          <CursorCircle />
           <Header />
           {/* <PageTransition> */}
-            <main className={`overflow-hidden page-transition`}>
-              {children}
-            </main>
+          <main className={`overflow-hidden page-transition`}>
+            {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
+            {children}
+          </main>
           {/* </PageTransition> */}
           <ClientFooter />
           <ScrollToTopButton />
+          <CursorCircle />
         </CursorProvider>
         {/* </GlobalLoading> */}
       </body>

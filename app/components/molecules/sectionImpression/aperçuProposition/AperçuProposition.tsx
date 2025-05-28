@@ -25,7 +25,7 @@ const AperçuProposition: React.FC = () => {
             alt={card.alt}
             title={card.title}
             text={card.text}
-            
+            list={card.list}
           />
         ))}
       </section>

@@ -7,7 +7,7 @@ import {
   QuestionQrCode,
   Marketing,
   LiberezPotentielProjet,
-  UtilisationDeQrCode,
+  SliderQrCode,
   QrCodesOptimiserFiable,
   PersonnalisationComplete,
   SectionCardInfoQR,
@@ -35,7 +35,7 @@ function QrCode() {
       <QuestionQrCode />
       <Marketing />
       <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}/>
-      <UtilisationDeQrCode />
+      <SliderQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />
       <PersonnalisationComplete />

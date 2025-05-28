@@ -13,7 +13,7 @@ function SecuriteScanQr() {
       style={{ backgroundImage: 'url("/images/wave ok.webp")' }}
     >
       <SlideUpReveal className="pt-20 px-3">
-        <h1 className="text-[25px] font-bold md:text-4xl font-montserrat text-center max-w-[1000px] mx-auto 2xl:text-[50px]">
+        <h1 className="text-[25px] font-bold md:text-4xl font-montserrat text-center max-w-[1000px] mx-auto 2xl:text-[50px] 2xl:max-w-[1400px]">
           {datas.qrCode.securitéScanQr.title}
         </h1>
         <section className="flex flex-col items-center gap-20 pt-20 md:flex-row md:justify-center md:px-10 max-w-[1700px] mx-auto">

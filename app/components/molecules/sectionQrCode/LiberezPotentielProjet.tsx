@@ -1,7 +1,7 @@
 "use client";
 
 // import Image from "next/image";
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import { useCursor } from "@/app/contexts/CursorContext";
 import data from "@/app/data/datas";
 import TitleMain from "../../atoms/titles/TitleMain";
@@ -22,8 +22,10 @@ function LiberezPotentielProjet({
   className,
   classContent,
 }: LiberezPotentielProjetProps) {
-  const [showScrollingText, setShowScrollingText] = useState(false);
-  const { resetCursor } = useCursor(); // Utilisation du contexte
+  // const [showScrollingText, setShowScrollingText] = useState(false);
+  const { isHoveringHoverImage, setIsHoveringHoverImage, resetCursor } =
+    useCursor();
+  // const { resetCursor } = useCursor(); // Utilisation du contexte
 
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -64,15 +66,16 @@ function LiberezPotentielProjet({
           }}
         >
           <section
-            onMouseEnter={() => setShowScrollingText(true)}
-            onMouseLeave={() => setShowScrollingText(false)}
-            className={`relative max-w-[700px] h-[400px] overflow-hidden hover-image ${classContent}`} // Ajout de la classe hover-image
+            // ...
+            onMouseEnter={() => setIsHoveringHoverImage(true)}
+            onMouseLeave={() => setIsHoveringHoverImage(false)}
+            className={`relative max-w-[700px] h-[400px] overflow-hidden hover-image ${classContent}`}
           >
-            <section className=" text-center flex flex-col items-center justify-center h-full gap-7">
+            <section className="text-center flex flex-col items-center justify-center h-full gap-7">
               <TitleMain
                 title={data.qrCode.liberezPotentielProjet.title}
                 className={`text-white px-2 sm:px-0 text-[40px] w-[310px] md:w-full  duration-500 ease-in-out ${
-                  showScrollingText
+                  isHoveringHoverImage
                     ? "opacity-0 duration-300 mb-20"
                     : "opacity-100"
                 } `}
@@ -83,16 +86,16 @@ function LiberezPotentielProjet({
             </section>
 
             <section
-              className={`absolute inset-0 flex items-center justify-center text-xl transition-all duration-500 ease-in-out transform ${
-                showScrollingText
+              className={`absolute z-30 inset-0 flex items-center justify-center text-xl transition-all duration-500 ease-in-out transform ${
+                isHoveringHoverImage
                   ? "opacity-100 scale-100"
                   : "opacity-0 scale-90"
               }`}
             >
-              {/* <div className="relative z-20 w-full flex justify-center">
-                <ScrollingText text="- le laboratoire créatif substance graphique" />
-              </div> */}
-              <ScrollingText text="- le laboratoire créatif substance graphique" />
+              <ScrollingText
+                className="z-20"
+                text="- le laboratoire créatif substance graphique"
+              />
             </section>
           </section>
         </Link>

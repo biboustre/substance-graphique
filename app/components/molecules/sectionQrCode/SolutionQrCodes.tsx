@@ -19,7 +19,7 @@ function SolutionQrCodes() {
         className="flex flex-col items-center justify-center gap-2 px-3 md:px-0"
       >
         <hr className="w-1/2 h-1" />
-        <h1 className="text-3xl font-bold text-center pt-10 md:text-4xl font-montserrat">
+        <h1 className="text-3xl font-bold text-center pt-10 md:text-4xl font-montserrat 2xl:text-[50px]">
           {datas.qrCode.solutionCompleteQrCode.title}
         </h1>
         <p className="text-center px-2 font-bold text-xl font-montserrat pt-5 pb-10 md:text-2xl sm:pt-0 sm:w-[630px]">

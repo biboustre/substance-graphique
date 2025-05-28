@@ -7,7 +7,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import data from "@/app/data/datas";
 
-function UtilisationDeQrCode() {
+function SliderQrCode() {
   const sliderRef = useRef<Slider | null>(null);
   const [activeButton, setActiveButton] = useState<number | null>(null); // État pour suivre le bouton actif
 
@@ -17,8 +17,6 @@ function UtilisationDeQrCode() {
       sliderRef.current.slickGoTo(index);
     }
   };
-
-
 
   const settings = {
     dots: true,
@@ -39,9 +37,7 @@ function UtilisationDeQrCode() {
           exemples,
         </p>
 
-        <section
-          className="hidden lg:flex lg:justify-start flex-wrap gap-5 mb-10"
-        >
+        <section className="hidden lg:flex lg:justify-start flex-wrap gap-5 mb-10">
           {data.qrCode.sliderQrCode.map((btn, index) => (
             <button
               key={btn.id}
@@ -54,7 +50,7 @@ function UtilisationDeQrCode() {
             >
               <Image
                 className={`${
-                  activeButton === index ? "bg-black rounded-full " : ""
+                  activeButton === index ? "bg-black  rounded-xl" : ""
                 }`}
                 src={btn.iconSrc}
                 alt={btn.title}
@@ -67,7 +63,7 @@ function UtilisationDeQrCode() {
         </section>
 
         <Slider ref={sliderRef} {...settings} className="">
-          {data.qrCode.sliderQrCode.map((item) => (
+          {data.qrCode.sliderQrCode.map((item, index) => (
             <section key={item.id} className="sm:py-4 md:pt-0 h-auto xl:px-16">
               <figure className=" md:w-1/2">
                 <Image
@@ -90,7 +86,9 @@ function UtilisationDeQrCode() {
                     alt={item.altIcon}
                     width={50}
                     height={50}
-                    className="mx-auto h-[45px] w-[45px] 2xl:h-[60px] 2xl:w-[60px]"
+                    className={`mx-auto h-[45px] w-[45px] 2xl:h-[60px] 2xl:w-[60px] ${
+                      [2, 6, 8].includes(index) ? "w-[60px] 2xl:w-[70px]" : ""
+                    }`}
                     loading="lazy"
                   />
                 </section>
@@ -112,6 +110,17 @@ function UtilisationDeQrCode() {
           justify-content: center;
           align-items: center;
         }
+
+        .slick-slider {
+          padding-bottom: 50px;
+        }
+
+        .slick-dots li button:before {
+          color: white;
+        }
+        .slick-dots li.slick-active button:before {
+          color: white !important;
+        }
         @media (max-width: 768px) {
           .slick-slide > div > section {
             display: flex !important;
@@ -131,4 +140,4 @@ function UtilisationDeQrCode() {
   );
 }
 
-export default UtilisationDeQrCode;
+export default SliderQrCode;

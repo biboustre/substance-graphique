@@ -2,7 +2,7 @@ export { default as ConnectiviteInstantanee } from './ConnectiviteInstantanee';
 export { default as QuestionQrCode } from './QuestionQrCode';
 export { default as Marketing } from './Marketing';
 export { default as LiberezPotentielProjet } from './LiberezPotentielProjet';
-export { default as UtilisationDeQrCode } from './UtilisationDeQrCode';
+export { default as SliderQrCode } from './SliderQrCode';
 export { default as QrCodesOptimiserFiable } from './QrCodesOptimiserFiable';
 export { default as PersonnalisationComplete } from './PersonnalisationComplete';
 export { default as SectionCardInfoQR } from './sectionCardsInfosQR/SectionCardInfoQR';

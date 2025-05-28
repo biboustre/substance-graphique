@@ -4,7 +4,7 @@ import React, { useEffect, useState, useRef } from "react";
 import { useCursor } from "@/app/contexts/CursorContext";
 
 const CursorCircle: React.FC = () => {
-  const { resetCursor } = useCursor(); // Utilisation du contexte pour réinitialiser le curseur
+  const { resetCursor, isHoveringHoverImage, setIsHoveringHoverImage } = useCursor(); // Utilisation du contexte pour réinitialiser le curseur
 
   // const hoverImage = ".hover-image";
   const [cursorStyle, setCursorStyle] = useState({
@@ -36,10 +36,11 @@ const CursorCircle: React.FC = () => {
           cursorImage: null, // Pas d'image
           size: 100, // Taille du curseur
           backgroundColor: "white", // Fond blanc
-          border:'transparent',
+          border: "transparent",
           text: "voir plus", // Texte à afficher
         }));
       } else if (target.closest(".hover-image")) {
+        setIsHoveringHoverImage(true);
         setCursorStyle((prev) => ({
           ...prev,
           isHoveringLink: true,
@@ -54,9 +55,11 @@ const CursorCircle: React.FC = () => {
           cursorImage: null, // Pas d'image
           size: 100, // Taille du curseur
           backgroundColor: "white", // Fond blanc
-          border:'transparent',
+          border: "transparent",
           text: "voir plus", // Texte à afficher
         }));
+      } else {
+        setIsHoveringHoverImage(false);
       }
     };
 
@@ -68,6 +71,7 @@ const CursorCircle: React.FC = () => {
         target.closest(".hover-image") ||
         target.closest(".hover-cards")
       ) {
+        setIsHoveringHoverImage(false);
         setCursorStyle((prev) => ({
           ...prev,
           isHoveringLink: false,
@@ -93,11 +97,11 @@ const CursorCircle: React.FC = () => {
 
   useEffect(() => {
     const animate = () => {
-      // Interpolation pour lisser le mouvement
+      // interpolation pour lisser le mouvement
       const distanceX = mousePosition.current.x - circlePosition.current.x;
       const distanceY = mousePosition.current.y - circlePosition.current.y;
 
-      // Ajoutez un facteur pour éloigner le cercle en mouvement
+      // facteur pour éloigner le cercle en mouvement
       const factor = 0.1; // Contrôle la vitesse de suivi
       circlePosition.current.x += distanceX * factor;
       circlePosition.current.y += distanceY * factor;
@@ -143,7 +147,8 @@ const CursorCircle: React.FC = () => {
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundColor: cursorStyle.backgroundColor || "transparent", // Fond blanc si défini
-         border: `2px solid ${cursorStyle.border}`, // Applique la bordure rouge
+        border: `2px solid ${cursorStyle.border}`, // Applique la bordure rouge
+        zIndex: isHoveringHoverImage ? 10 : 1000,
       }}
       onClick={handleClick} // Réinitialise le curseur au clic
     >
@@ -160,5 +165,5 @@ const CursorCircle: React.FC = () => {
       )}
     </div>
   );
-}
+};
 export default CursorCircle;

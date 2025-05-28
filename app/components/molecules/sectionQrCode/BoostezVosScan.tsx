@@ -27,7 +27,9 @@ function BoostezVosScan() {
             <figure
               key={index}
               className={`flex flex-col items-center justify-center gap-5 
-                ${index === 1 || index === 3 ? "md:pt-10 lg:pt-10 " : ""} ${index === 2 && "md:pt-"}`}
+                ${index === 1 || index === 3 ? "md:pt-10 lg:pt-10 " : ""} ${
+                index === 2 && "md:pt-"
+              }`}
             >
               <Image
                 src={img.src}
@@ -40,8 +42,10 @@ function BoostezVosScan() {
                   index === 2
                     ? "md:w-[150px] md:h-[150px] md:hover:scale-125 duration-300 ease-in-out lg:size-[200px]"
                     : index === 0 || index === 4
-                    ? "md:size-[100px] lg:size-[150px] "
-                    : ""
+                    ? "md:w-[100px] lg:w-[150px]"
+                    : // : index === 0
+                      // ? "md:w-[100px] lg:w-[150px]"
+                      ""
                 }`}
               />
             </figure>
