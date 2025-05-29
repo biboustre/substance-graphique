@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import datas from "../../../data/datas";
 import Image from "next/image";
 import CardsSkills from "./CardsSkills";
-import { motion, useTransform, useMotionValue } from "framer-motion";
+import { motion, useTransform, useMotionValue, useSpring } from "framer-motion";
 import Footer from "@/app/layout/footer/Footer";
 import { LiberezPotentielProjet } from "../sectionQrCode";
 
@@ -14,7 +14,38 @@ const Skillz = () => {
   const [scrollPosition, setScrollPosition] = useState(0); // État pour suivre la position de défilement horizontal
   const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
   const scrollPositionTextDefilant = useMotionValue(0); // État pour suivre la position de défilement horizontal
-  const [translateX] = useState(0); // État pour contrôler la position verticale de l'image d'arrière-plan
+  // Ref pour la section des spans
+
+  // Valeur de scroll horizontal
+  // 1. MotionValue pour le scroll horizontal
+  const scrollX = useMotionValue(0);
+
+  // 2. Met à jour scrollX à chaque scroll horizontal du container
+  useEffect(() => {
+    const handleScroll = () => {
+      if (scrollContainerRef.current) {
+        scrollX.set(scrollContainerRef.current.scrollLeft);
+      }
+    };
+    const node = scrollContainerRef.current;
+    if (node) node.addEventListener("scroll", handleScroll);
+    return () => {
+      if (node) node.removeEventListener("scroll", handleScroll);
+    };
+  }, [scrollX]);
+
+  // 3. Les textes et leurs décalages
+  const texts = ["tout se dont", "vous avez besoin", "pour votre image"];
+  const offsets = [0, 80, 160]; // décalage progressif (en px)
+  const maxScroll = 400; // adapte à la largeur de ton scroll
+
+  // 4. Pour chaque phrase, on crée une transform et un spring avec un damping différent
+  const x0 = useTransform(scrollX, [0, maxScroll], [offsets[0], 0]);
+  const x1 = useTransform(scrollX, [0, maxScroll], [offsets[1], 0]);
+  const x2 = useTransform(scrollX, [0, maxScroll], [offsets[2], 0]);
+  const spring0 = useSpring(x0, { stiffness: 80, damping: 18 });
+  const spring1 = useSpring(x1, { stiffness: 80, damping: 28 });
+  const spring2 = useSpring(x2, { stiffness: 80, damping: 38 });
 
   useEffect(() => {
     const handleWheel = (event: WheelEvent) => {
@@ -124,7 +155,7 @@ const Skillz = () => {
         </section>
 
         {/* section contenant les cartes */}
-        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-40">
+        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-56">
           {datas.aptitudes.cardsSkills.map((card, index) => (
             <CardsSkills
               key={index}
@@ -138,35 +169,25 @@ const Skillz = () => {
 
         {/* texte de fin animé avant le footer */}
         <section
-          ref={sectionRef}
-          className="flex flex-col"
+          className="flex flex-col text-white uppercase font-bold md:text-[160px] min-w-[600px] flex-shrink-0 items-center justify-center leading-none md:w-[150vw]"
           style={{
-            transform: `translateX(${translateX}%)`, // Applique une translation verticale en fonction du défilement
-            willChange: "transform", // Optimisation des performances pour les transformations
+            lineHeight: 0.8,
+            letterSpacing: 0,
           }}
         >
-          {datas.aptitudes.textEndSkills.map((text, index) => (
-            <motion.p
-              key={index}
-              initial={{ x: 100, opacity: 0 }} // Commence hors de la vue à droite
-              whileInView={{ x: 0, opacity: 1 }} // Anime vers sa position finale
-              viewport={{ once: true, margin: "-150px" }} // Détecte lorsqu'il est dans la vue
-              transition={{
-                delay: index * 0.6, // Ajoute un délai pour chaque phrase
-                type: "spring",
-                stiffness: 50,
-                damping: 20,
-              }}
-              className="text-slate-300 text-4xl md:text-[120px] 2xl:text-[150px] leading-none uppercase text-center font-extrabold font-bigNoodle tracking-widest w-[100vw]"
-            >
-              {text}
-            </motion.p>
-          ))}
+          <motion.span style={{ x: spring0, display: "block" }}>
+            {texts[0]}
+          </motion.span>
+          <motion.span style={{ x: spring1, display: "block" }}>
+            {texts[1]}
+          </motion.span>
+          <motion.span style={{ x: spring2, display: "block" }}>
+            {texts[2]}
+          </motion.span>
         </section>
         <LiberezPotentielProjet
           bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
           classContent="w-[100vw] mr-64"
-        
         />
         <Footer className="-rotate-90 fixed mr-32" classNameTexts="w-[400px]" />
       </section>
