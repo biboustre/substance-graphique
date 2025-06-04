@@ -53,7 +53,7 @@ function MentionLégale() {
   const yTransform = useTransform(scrollYProgress, [0, 1], ["-10%", "-100%"]); // Transformation verticale
 
   return (
-    <>
+    <section className="relative overflow-hidden bg-black/50">
       <section className="h-screen relative">
         <section className="absolute inset-0 flex items-center justify-center">
           <p className="text-white uppercase font-bigNoodle color-text-defilant lg:text-[170px] 2xl:text-[250px]">
@@ -80,7 +80,7 @@ function MentionLégale() {
           </p>
         </section>
       </section>
-      <section className="bg-black/95 text-white px-4 font-ubuntu">
+      <section className=" text-white px-4 font-ubuntu">
         <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (
             <SectionMention
@@ -97,7 +97,7 @@ function MentionLégale() {
 
         <ScrollingText text="mentions légales - " />
       </section>
-    </>
+    </section>
   );
 }
 
