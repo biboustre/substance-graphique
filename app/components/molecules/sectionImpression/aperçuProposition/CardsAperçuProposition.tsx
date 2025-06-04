@@ -55,7 +55,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
     target: ref,
     offset: ["start end", "end start"],
   });
-  const yTransform = useTransform(scrollYProgress, [0, 1], [80, -80]);
+  const yTransform = useTransform(scrollYProgress, [0, 1], [120, -80]);
   const isScrollReveal = [1, 2, 5].includes(index);
   const y = isScrollReveal ? yTransform : 0;
 

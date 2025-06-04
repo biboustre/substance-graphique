@@ -3,7 +3,6 @@
 import React from "react";
 import ScrollingText from "../features/ScrollingText";
 import datas from "../data/datas";
-import BannerMain from "../components/molecules/banner/BannerMain";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 
@@ -51,19 +50,19 @@ function MentionLégale() {
 
   // Utilisation de Framer Motion pour suivre le défilement
   const { scrollYProgress } = useScroll(); // Suivre le défilement vertical
-  const yTransform = useTransform(scrollYProgress, [0, 1], ["-10%", "-300%"]); // Transformation verticale
+  const yTransform = useTransform(scrollYProgress, [0, 1], ["-10%", "-100%"]); // Transformation verticale
 
   return (
     <>
-      <BannerMain
-        title="Mentions légales"
-        textDefilant="mentions légales"
-        classNameBgSrc=""
-        classNameContainer="flex justify-center items-end"
-      >
+      <section className="h-screen relative">
+        <section className="absolute inset-0 flex items-center justify-center">
+          <p className="text-white uppercase font-bigNoodle color-text-defilant lg:text-[170px] 2xl:text-[250px]">
+            Mentions légales
+          </p>
+        </section>
         {/* Image qui suit le scroll vertical */}
         <motion.figure
-          className="absolute w-auto  top-[30%] opacity-80"
+          className="absolute inset-0 flex items-center justify-center top-[25%]"
           style={{ y: yTransform }} // Appliquer la transformation verticale
         >
           <Image
@@ -71,11 +70,16 @@ function MentionLégale() {
             alt="Mentions légales"
             width={300}
             height={300}
-            className="w-[320px] md:w-[450px] md:h-[550px] 2xl:w-[700px] 2xl:h-[900px]"
+            className="w-[320px] md:w-[450px] md:h-[550px] 2xl:w-[550px] 2xl:h-[700px]"
             priority
           />
         </motion.figure>
-      </BannerMain>
+        <section className="absolute inset-0 flex items-center justify-center top-[20%]">
+          <p className="text-white uppercase font-bigNoodle  lg:text-[110px] 2xl:text-[150px]">
+            Mentions légales
+          </p>
+        </section>
+      </section>
       <section className="bg-black/95 text-white px-4 font-ubuntu">
         <section className="py-28 flex flex-col gap-14 md:px-[10%]">
           {datas.mentionsLegales.categories.map((cat, index) => (

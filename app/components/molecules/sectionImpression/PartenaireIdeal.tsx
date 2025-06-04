@@ -12,10 +12,7 @@ function PartenaireIdeal() {
   const secondPart = sentences.slice(2).join(". "); // Tout le reste du texte
 
   return (
-    <section
-      className="relative parallaxe2 -z-10"
-      style={{ backgroundImage: 'url("/images/imprimerie/goutes.webp")' }}
-    >
+    <section className="relative parallaxe2">
       <div className="absolute inset-0 bg-gradient-to-r from-black/90 to-transparent z-10 bg-[#62033F]"></div>
       <SlideUpReveal
         className="relative parallaxe2 z-20 h-auto   "
@@ -35,7 +32,7 @@ function PartenaireIdeal() {
           </p>
           <Btn
             href="/contact"
-            className=" text-white py-3 px-5 rounded-full   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+            className=" text-white py-3 px-5 rounded-full  font-semibold text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
           >
             Devis gratuit
           </Btn>

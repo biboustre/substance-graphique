@@ -146,7 +146,7 @@ const Skillz = () => {
             <span
               className="font-bigNoodle text-transparent stroke-white"
               style={{
-                WebkitTextStroke: "7px #581c87",
+                WebkitTextStroke: "2px #581c87",
               }}
             >
               {datas.aptitudes.skillz.grosText}
