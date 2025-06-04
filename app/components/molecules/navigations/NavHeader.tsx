@@ -66,7 +66,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
             datas.linksHearder.map((link) => (
               <motion.li
                 key={link.number}
-                className={`relative flex items-center justify-center font-bigNoodle ${
+                className={`relative flex items-center justify-center font-bigNoodle transition-colors duration-500 ${
                   hoveredLink && hoveredLink !== link.number
                     ? "text-zinc-700 duration-200"
                     : ""

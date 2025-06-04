@@ -8,7 +8,6 @@ const dataTextes = {
     { number: "06", href: "/impression", text: "impression" },
     { number: "07", href: "/formation", text: "formations" },
     { number: "08", href: "/contact", text: "Contact" },
-    { number: "09", href: "/mentions-legales", text: "Mentions légales" },
   ],
   footer: {
     réseaux: [
