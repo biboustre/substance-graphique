@@ -34,7 +34,7 @@ export default function Footer({
           className={`flex flex-col gap-10 items-center justify-center ${classNameTexts}`}
         >
           <h2 className="2xl:text-2xl">Copyright 2025 Subtance Graphique </h2>
-          <Link href="" className="2xl:text-2xl">
+          <Link href="/mentions-legales" className="2xl:text-2xl">
             Mention Légales
           </Link>
         </section>

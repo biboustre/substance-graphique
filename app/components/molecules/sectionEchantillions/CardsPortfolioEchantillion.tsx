@@ -49,7 +49,7 @@ function CardsPortfolioEchantillion({
         <motion.figure
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif
-          viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 50% de l'image est visible
+          viewport={{ once: true, amount: 0.2 }} // Déclenchement lorsque 20% de l'image est visible
           transition={{ duration: 1.5 }} // Durée de l'animation
           className="relative size-full hover:rounded-none"
         >
@@ -63,9 +63,8 @@ function CardsPortfolioEchantillion({
           />
           <div className="absolute inset-0 bg-black/40 pointer-events-none"></div>
         </motion.figure>
-
-        {/* Figcaption avec position alternée */}
       </Link>
+      {/* Figcaption avec position alternée */}
       <figcaption
         className={`absolute overflow-hidden  inset-0  text-center rounded-xl hover:rounded-none flex pt-[10%] ${
           isLeft
@@ -76,7 +75,7 @@ function CardsPortfolioEchantillion({
         <motion.section
           initial={{ opacity: 0, y: 80 }} // Les éléments commencent invisibles et en bas
           whileInView={{ opacity: 1, y: 0 }} // Ils apparaissent et remontent à leur position initiale
-          viewport={{ once: true, amount: 0.4 }} // Déclenchement lorsque 30% de l'élément est visible
+          viewport={{ once: true, amount: 0.4 }} // Déclenchement lorsque 40% de l'élément est visible
           transition={{
             opacity: { duration: 0.8 },
             y: { duration: 1.2 },
