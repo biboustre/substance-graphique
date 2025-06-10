@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import datas from "../../../data/datas";
 import Image from "next/image";
 import CardsSkills from "./CardsSkills";
-import { motion, useTransform, useMotionValue, useSpring } from "framer-motion";
+import { motion, useTransform, useMotionValue, useInView } from "framer-motion";
 import Footer from "@/app/layout/footer/Footer";
 import { LiberezPotentielProjet } from "../sectionQrCode";
 
@@ -15,8 +15,10 @@ const Skillz = () => {
   const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
   const scrollPositionTextDefilant = useMotionValue(0); // État pour suivre la position de défilement horizontal
   // Ref pour la section des spans
+  const endSectionRef = useRef<HTMLDivElement>(null);
+  const isEndSectionInView = useInView(endSectionRef, { amount: 0.2 }); // 20% visible
+  const [startScroll, setStartScroll] = useState(0);
 
-  // Valeur de scroll horizontal
   // 1. MotionValue pour le scroll horizontal
   const scrollX = useMotionValue(0);
 
@@ -36,16 +38,6 @@ const Skillz = () => {
 
   // 3. Les textes et leurs décalages
   const texts = ["tout se dont", "vous avez besoin", "pour votre image"];
-  const offsets = [0, 80, 160]; // décalage progressif (en px)
-  const maxScroll = 400; // adapte à la largeur de ton scroll
-
-  // 4. Pour chaque phrase, on crée une transform et un spring avec un damping différent
-  const x0 = useTransform(scrollX, [0, maxScroll], [offsets[0], 0]);
-  const x1 = useTransform(scrollX, [0, maxScroll], [offsets[1], 0]);
-  const x2 = useTransform(scrollX, [0, maxScroll], [offsets[2], 0]);
-  const spring0 = useSpring(x0, { stiffness: 80, damping: 18 });
-  const spring1 = useSpring(x1, { stiffness: 80, damping: 28 });
-  const spring2 = useSpring(x2, { stiffness: 80, damping: 38 });
 
   useEffect(() => {
     const handleWheel = (event: WheelEvent) => {
@@ -103,6 +95,20 @@ const Skillz = () => {
     scrollPositionTextDefilant,
     [0, scrollWidth],
     ["0%", "100%"] // Défile de la position initiale à droite
+  );
+
+  useEffect(() => {
+    if (isEndSectionInView) {
+      setStartScroll(scrollPosition);
+    }
+    // On ne veut le faire qu'à l'entrée en vue, pas à chaque scroll
+    // eslint-disable-next-line
+  }, [isEndSectionInView]);
+
+  const endTextX = useTransform(
+    scrollPositionTextDefilant,
+    [startScroll, startScroll + scrollWidth],
+    ["0%", "100%"]
   );
 
   return (
@@ -169,21 +175,21 @@ const Skillz = () => {
 
         {/* texte de fin animé avant le footer */}
         <section
-          className="flex flex-col text-white uppercase font-bold md:text-[160px] min-w-[600px] flex-shrink-0 items-center justify-center leading-none md:w-[150vw]"
+          ref={endSectionRef}
+          className="flex flex-col text-white uppercase font-bold md:text-[160px] min-w-[600px] flex-shrink-0 items-center justify-center leading-none md:w-[250vw]"
           style={{
             lineHeight: 0.8,
             letterSpacing: 0,
           }}
         >
-          <motion.span style={{ x: spring0, display: "block" }}>
-            {texts[0]}
-          </motion.span>
-          <motion.span style={{ x: spring1, display: "block" }}>
-            {texts[1]}
-          </motion.span>
-          <motion.span style={{ x: spring2, display: "block" }}>
-            {texts[2]}
-          </motion.span>
+          {texts.map((text, index) => (
+            <motion.h3
+              key={index}
+              style={isEndSectionInView ? { x: endTextX } : { x: 0 }}
+            >
+              {text}
+            </motion.h3>
+          ))}
         </section>
         <LiberezPotentielProjet
           bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
@@ -196,3 +202,4 @@ const Skillz = () => {
 };
 
 export default Skillz;
+
