@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -24,7 +24,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
   title,
   text,
   href = "",
-  list ,
+  list,
 }) => {
   const getFigureClass = (index: number) => {
     switch (index) {
@@ -32,32 +32,49 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       case 3:
       case 4:
         const isEven1 = [0, 3, 4].indexOf(index) % 2 === 0;
-        return `h-[300px] w-full md:h-[29vw] md:w-[48vw] max-w-[1200px] 2xl:w-[vw] 2xl:h-[32vw] max-h-[745px] ${
-          isEven1 ? "ml-" : "md:pr-8 lg:pr-0"
+        return `h-[550px] w-full md:h-[40vw] md:w-[56vw] max-w-[1200px] lg:w-[48vw] lg:h-[32vw] 2xl:w-[vw] 2xl:h-[32vw] max-h-[745px] ${
+          isEven1 ? "ml-" : "md:pr- lg:pr-0"
         }`;
       case 1:
       case 2:
       case 5:
         const isEven = [1, 2, 5].indexOf(index) % 2 === 0;
-        return `h-[350px] w-full md:h-[18vw] md:w-[28vw] xl:w-[30vw] 2xl:h-[] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
+        return `h-[550px] w-full md:h-[28vw] md:w-[38vw] lg:w-[30vw] lg:h-[20vw] 2xl:h-[] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
           isEven ? "ml-auto" : "mr-auto"
         }`;
       // return "h-[350px] w-full md:h-[18vw] md:w-[33vw]  max-w-[757px] max-h-[614px]";
       case 6:
-        return "h-[300px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[30vw] md:w-[45vw] md:mt-20 md:col-span-2 md:justify-self-center";
+        return "h-[550px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[30vw] md:w-[45vw] md:mt-20 md:col-span-2 md:justify-self-center ";
       default:
         return "h-[150px] w-full";
     }
   };
 
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-  const yTransform = useTransform(scrollYProgress, [0, 1], [120, -80]);
-  const isScrollReveal = [1, 2, 5].includes(index);
-  const y = isScrollReveal ? yTransform : 0;
+  const [isMdUp, setIsMdUp] = useState<boolean>(true);
+ const [is2xlUp, setIs2xlUp] = useState<boolean>(false);
+
+useEffect(() => {
+  const checkScreen = () => {
+    setIsMdUp(window.innerWidth >= 768);
+    setIs2xlUp(window.innerWidth >= 1536);
+  };
+  checkScreen();
+  window.addEventListener("resize", checkScreen);
+  return () => window.removeEventListener("resize", checkScreen);
+}, []);
+
+const ref = useRef<HTMLDivElement>(null);
+const { scrollYProgress } = useScroll({
+  target: ref,
+  offset: ["start end", "end start"],
+});
+const yTransform = useTransform(
+  scrollYProgress,
+  [0, 1],
+  [is2xlUp ? 200 : 120, is2xlUp ? -150 : -80]
+);
+const isScrollReveal = [1, 2, 5].includes(index);
+const y = isScrollReveal && isMdUp ? yTransform : 0;
 
   return (
     <motion.figure
@@ -93,23 +110,19 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
           />
         </motion.figure>
 
-        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none">
-          <h1 className="text-2xl text-white font-bigNoodle uppercase md:text-5xl">
+        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center md:opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none">
+          <h1 className="text-2xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl">
             {title}
           </h1>
           <p
-            className={`text- font-montserrat text-white ${
-              [0, 3, 4].includes(index)
-                ? "px-[10%] text-lg"
-                : index === 6
-                ? "px-[5%] text-lg"
-                : "px-[5%] lg:text-sm"
-            } `}
+            className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10 md:px-0 md:text-xs
+               xl:text-sm
+            `}
           >
             {text}
           </p>
           {list && list.length > 0 && (
-            <ul className="mt-1 flex flex-col items-start">
+            <ul className="mt-1 flex flex-col items-start pl-3 text-sm sm:text-base  md:text-xs xl:text-sm">
               {list.map((item, i) => (
                 <li key={i} className="flex items-center text-white text-left">
                   <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>
