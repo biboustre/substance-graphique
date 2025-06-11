@@ -20,10 +20,7 @@ function TheSolution() {
           "linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(74, 13, 46, 0.8), rgba(88, 28, 52, 0.8)), ",
       }}
     >
-      <figure
-        className="absolute inset-0 z-0 w-full h-full opacity-50"
-        
-      >
+      <figure className="absolute inset-0 z-0 w-full h-full opacity-50">
         <Image
           src="/images/imprimerie/fond-sushi.webp"
           alt="fond sushi"
@@ -59,6 +56,8 @@ function TheSolution() {
               classContainerTitle="gap-3"
               classNameTitle="sm:text-lg md:text-2xl 2xl:text-3xl"
               subtitle={accordéon.subtitle}
+              index={index}
+              lastIndex={data.impression.solution.accordéons.length -1}
             />
           ))}
         </section>

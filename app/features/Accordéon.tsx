@@ -11,6 +11,8 @@ interface AccordionProps {
   subtitle?: string;
   classContainerTitle?: string;
   classSubtitle?: string;
+  index?: number;
+  lastIndex?: number;
 }
 
 const Accordéon: React.FC<AccordionProps> = ({
@@ -22,6 +24,8 @@ const Accordéon: React.FC<AccordionProps> = ({
   subtitle,
   classContainerTitle,
   classSubtitle,
+  index,
+  lastIndex,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -39,7 +43,18 @@ const Accordéon: React.FC<AccordionProps> = ({
   }, [isOpen]);
 
   return (
+    // <section
+    //   className={`relative h-auto pl- md:pl-0 border-t-2 border-[#723e56] ${className} ${
+    //     index === lastIndex ? "border-b-2 " : ""
+    //   }`}
+    // >
     <section className={`relative h-auto pl- md:pl-0 ${className}`}>
+      {/* Bordure top */}
+      <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56]" />
+      {/* Bordure bottom seulement pour le dernier */}
+      {index === lastIndex && (
+        <div className="absolute left-0  bottom-0 w-[80%] h-0.5 bg-[#723e56]" />
+      )}
       <section className="flex justify-between h-auto items-center  font-montserrat">
         <section
           className={`flex flex-col  py-6 max-w-[900px] ${classContainerTitle}`}
@@ -78,14 +93,12 @@ const Accordéon: React.FC<AccordionProps> = ({
         className="overflow-hidden duration-500 ease-in-out max-w-[1100px]"
       >
         <aside className="  text-zinc-300 font-montserrat w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
-          <p className="pb-6" 
-          style={{ lineHeight: 1.1 }}
-          >
+          <p className="pb-6" style={{ lineHeight: 1.1 }}>
             {content}
           </p>
         </aside>
       </div>
-      <style jsx>{`
+      {/* <style jsx>{`
         section::before,
         section::after {
           content: "";
@@ -101,7 +114,7 @@ const Accordéon: React.FC<AccordionProps> = ({
         section::after {
           bottom: 0;
         }
-      `}</style>
+      `}</style> */}
     </section>
   );
 };
