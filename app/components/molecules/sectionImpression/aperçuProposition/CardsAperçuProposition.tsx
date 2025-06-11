@@ -44,7 +44,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         }`;
       // return "h-[350px] w-full md:h-[18vw] md:w-[33vw]  max-w-[757px] max-h-[614px]";
       case 6:
-        return "h-[550px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[30vw] md:w-[45vw] md:mt-20 md:col-span-2 md:justify-self-center ";
+        return "h-[550px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[40vw] md:w-[60vw] md:mt-10 md:col-span-2 md:justify-self-center lg:w-[48vw] lg:h-[32vw]";
       default:
         return "h-[150px] w-full";
     }
@@ -110,19 +110,19 @@ const y = isScrollReveal && isMdUp ? yTransform : 0;
           />
         </motion.figure>
 
-        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center md:opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none">
-          <h1 className="text-2xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl">
+        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center md:opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none md:px-2">
+          <h1 className="text-2xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl 2xl:mb-5">
             {title}
           </h1>
           <p
-            className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10 md:px-0 md:text-xs
-               xl:text-sm
+            className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10  md:text-xs
+               xl:text-base 2xl:text-lg
             `}
           >
             {text}
           </p>
           {list && list.length > 0 && (
-            <ul className="mt-1 flex flex-col items-start pl-3 text-sm sm:text-base  md:text-xs xl:text-sm">
+            <ul className="mt-1 flex flex-col items-start pl-3 text-sm sm:text-base  md:text-xs xl:text-base 2xl:text-lg">
               {list.map((item, i) => (
                 <li key={i} className="flex items-center text-white text-left">
                   <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>

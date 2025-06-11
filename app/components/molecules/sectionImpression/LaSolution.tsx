@@ -44,7 +44,7 @@ function TheSolution() {
             title={data.impression.solution.title}
             className="text-fuchsia-300 md:text-[75px] lg:text-[130px]"
           />
-          <h3 className="text-center py-20 font-bold text-xl px-2 md:px-0 lg:text-4xl 2xl:text-5xl">
+          <h3 className="text-center py-20 font-bold font-montserrat text-xl px-2 md:px-0 lg:text-4xl 2xl:text-5xl">
             {data.impression.solution.text}
           </h3>
         </section>

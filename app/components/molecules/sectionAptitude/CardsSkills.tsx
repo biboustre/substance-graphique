@@ -69,7 +69,7 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
     >
       {/* Span dynamique */}
       <span
-        className="absolute text-3xl font-bold text-white border-2 mb-2 w-14 h-14 hidden  xl:flex items-center justify-center "
+        className="absolute font-montserrat text-3xl font-bold text-white border-2 mb-2 w-14 h-14 hidden  xl:flex items-center justify-center "
         style={{
           transform: `translateX(${spanOffset}px)`, // Le span suit le défilement horizontal dans la direction opposée
           transition: "transform 0.1s linear", // Transition fluide pour le span
@@ -79,7 +79,7 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
       </span>
 
       <figcaption className="p-5 flex justify-between w-full text-white font-bold">
-        <h1 className="text-2xl">{title}</h1>
+        <h1 className="text-2xl font-montserrat">{title}</h1>
       </figcaption>
     </figure>
   );

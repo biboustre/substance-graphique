@@ -19,7 +19,7 @@ function PortfolioEchantillions() {
           portfolio
         </span>
       </h1>
-      <section className="grid grid-cols-1 justify-center gap-4 md:gap-y-36 px-1  py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] mx-auto">
+      <section className="grid grid-cols-1 justify-center gap-y-14 md:gap-y-36 px-1  py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] 2xl:max-w-[1900px] mx-auto">
         {data.echantillions.contentCards.map((card, index) => (
           <CardsPortfolioEchantillion
             key={index}
