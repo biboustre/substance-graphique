@@ -1,7 +1,7 @@
 "use client";
 
 // import Image from "next/image";
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useCursor } from "@/app/contexts/CursorContext";
 import data from "@/app/data/datas";
 import TitleMain from "../../atoms/titles/TitleMain";
@@ -26,6 +26,14 @@ function LiberezPotentielProjet({
   const { isHoveringHoverImage, setIsHoveringHoverImage, resetCursor } =
     useCursor();
   // const { resetCursor } = useCursor(); // Utilisation du contexte
+  const [isMobile, setIsMobile] = useState<boolean>(false);
+
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < 500);
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
 
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -41,10 +49,17 @@ function LiberezPotentielProjet({
       className={
         isAptitudePage
           ? "bg-none"
-          : `relative h-auto bg-black parallaxe2 ${className}`
+          : `relative h-auto bg-black ${!isMobile ? "parallaxe2" : ""} ${
+              className || ""
+            }`
       }
       style={{
         backgroundImage: isAptitudePage ? "none" : `url('${bgSrc}')`,
+        backgroundAttachment: !isMobile ? "fixed" : "scroll",
+        backgroundSize: !isMobile ? "cover" : "contain",
+        backgroundRepeat: "no-repeat",
+        backgroundPosition: "center",
+        minHeight: isMobile ? "300px" : undefined, // optionnel, pour éviter un trop petit bloc sur mobile
       }}
     >
       <motion.section

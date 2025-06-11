@@ -32,19 +32,19 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       case 3:
       case 4:
         const isEven1 = [0, 3, 4].indexOf(index) % 2 === 0;
-        return `h-[550px] w-full md:h-[40vw] md:w-[56vw] max-w-[1200px] lg:w-[48vw] lg:h-[32vw] 2xl:w-[vw] 2xl:h-[32vw] max-h-[745px] ${
+        return `h-[450px] w-full md:h-[40vw] md:w-[56vw] max-w-[1200px] lg:w-[48vw] lg:h-[32vw] 2xl:w-[vw] 2xl:h-[32vw] max-h-[745px] ${
           isEven1 ? "ml-" : "md:pr- lg:pr-0"
         }`;
       case 1:
       case 2:
       case 5:
         const isEven = [1, 2, 5].indexOf(index) % 2 === 0;
-        return `h-[550px] w-full md:h-[28vw] md:w-[38vw] lg:w-[30vw] lg:h-[20vw] 2xl:h-[] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
+        return `h-[450px] w-full md:h-[28vw] md:w-[38vw] lg:w-[30vw] lg:h-[20vw] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
           isEven ? "ml-auto" : "mr-auto"
         }`;
       // return "h-[350px] w-full md:h-[18vw] md:w-[33vw]  max-w-[757px] max-h-[614px]";
       case 6:
-        return "h-[550px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[40vw] md:w-[60vw] md:mt-10 md:col-span-2 md:justify-self-center lg:w-[48vw] lg:h-[32vw]";
+        return "h-[450px] w-full max-w-[840px] mx-auto max-h-[510px] md:h-[40vw] md:w-[60vw] md:mt-10 md:col-span-2 md:justify-self-center lg:w-[48vw] lg:h-[32vw]";
       default:
         return "h-[150px] w-full";
     }

@@ -10,7 +10,7 @@ function PortfolioEchantillions() {
       //   backgroundImage: `url('${data.impression.aperçuProposition.bgSrc}')`,
       // }}
     >
-      <h1 className=" font-bigNoodle uppercase text-center  ">
+      <h1 className=" font-bigNoodle uppercase text-center  mb-24">
         <span className="text-5xl bg-gradient-to-r from-pink-600 via-pink-300 to-purple-600 bg-clip-text text-transparent md:text-6xl xl:text-7xl">
           Découvrez notre
         </span>{" "}
