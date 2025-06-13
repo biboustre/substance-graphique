@@ -23,7 +23,7 @@ export default function Footer({
         src="/images/background-footer-2.webp"
         alt="Logo"
         fill
-        className="object-cover -z-10"
+        className="object-cover " //ici yavais -z-10
         quality={100}
         loading="lazy"
       />
