@@ -21,9 +21,9 @@ export default function Footer({
     >
       <Image
         src="/images/background-footer-2.webp"
-        alt="Logo"
+        alt="images dégradé coloré multicolore"
         fill
-        className="object-cover " //ici yavais -z-10
+        className="object-cover -z-10"
         quality={100}
         loading="lazy"
       />
