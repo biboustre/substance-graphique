@@ -567,7 +567,7 @@ const dataTextes = {
   contact: {
     banner: {
       title: "CONTACT",
-      bgSrc: "/images/contact/baniere contact.webp",
+      bgSrc: "/images/contact/baniere-contact.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-contact.webp",
       imgSrc: "/images/native/contact.webp",
