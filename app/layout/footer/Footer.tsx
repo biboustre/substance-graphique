@@ -20,7 +20,7 @@ export default function Footer({
       className={`${className} h-[400px] relative  bg-gradient-to-b from-black`}
     >
       <Image
-        src="/images/background-footer-2.webp"
+        src="/images/footer/background-footer-2.webp"
         alt="images dégradé coloré multicolore"
         fill
         className="object-cover -z-10"
