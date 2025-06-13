@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import datas from "../../../data/datas";
 import Image from "next/image";
 import CardsSkills from "./CardsSkills";
-import { motion, useTransform, useMotionValue, useInView } from "framer-motion";
+import { motion, useTransform, useMotionValue } from "framer-motion";
 import Footer from "@/app/layout/footer/Footer";
 import { LiberezPotentielProjet } from "../sectionQrCode";
 
@@ -15,9 +15,9 @@ const Skillz = () => {
   const [scrollWidth, setScrollWidth] = useState(1); // Largeur totale du conteneur scrollable
   const scrollPositionTextDefilant = useMotionValue(0); // État pour suivre la position de défilement horizontal
   // Ref pour la section des spans
-  const endSectionRef = useRef<HTMLDivElement>(null);
-  const isEndSectionInView = useInView(endSectionRef, { amount: 0.2 }); // 20% visible
-  const [startScroll, setStartScroll] = useState(0);
+  // Ref pour la section contenant les textes de fin
+  const endTextSectionRef = useRef<HTMLDivElement>(null);
+  // const [triggered, setTriggered] = useState(false);
 
   // 1. MotionValue pour le scroll horizontal
   const scrollX = useMotionValue(0);
@@ -35,9 +35,6 @@ const Skillz = () => {
       if (node) node.removeEventListener("scroll", handleScroll);
     };
   }, [scrollX]);
-
-  // 3. Les textes et leurs décalages
-  const texts = ["tout se dont", "vous avez besoin", "pour votre image"];
 
   useEffect(() => {
     const handleWheel = (event: WheelEvent) => {
@@ -90,6 +87,8 @@ const Skillz = () => {
     };
   }, []);
 
+  // Intersection Observer pour déclencher l'animation quand la section entre à 30% dans la vue
+
   // // Transformer la position de défilement horizontal en mouvement pour le texte
   const xTransform = useTransform(
     scrollPositionTextDefilant,
@@ -97,19 +96,39 @@ const Skillz = () => {
     ["0%", "100%"] // Défile de la position initiale à droite
   );
 
-  useEffect(() => {
-    if (isEndSectionInView) {
-      setStartScroll(scrollPosition);
-    }
-    // On ne veut le faire qu'à l'entrée en vue, pas à chaque scroll
-    // eslint-disable-next-line
-  }, [isEndSectionInView]);
+  const texts = ["tout ce dont", "vous avez besoin", "pour votre image"];
+  // 1. MotionValue pour le scroll horizontal global
+  const globalScrollX = useMotionValue(0);
 
-  const endTextX = useTransform(
-    scrollPositionTextDefilant,
-    [startScroll, startScroll + scrollWidth],
-    ["0%", "100%"]
+  useEffect(() => {
+    const handleScroll = () => {
+      globalScrollX.set(window.scrollX);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [globalScrollX]);
+
+  // 2. Paramètres pour l'effet
+  const slideDistance = 0; // Ajuste selon ton design
+  const delays = [0, 0.4, 0.9]; // Délai en proportion du scroll (0%, 40%, 90%)
+
+  // 3. Crée les transforms pour chaque texte (pas dans un map !)
+  const xTransform0 = useTransform(
+    globalScrollX,
+    [0, slideDistance],
+    [slideDistance, 220]
   );
+  const xTransform1 = useTransform(
+    globalScrollX,
+    [slideDistance * delays[1], slideDistance],
+    [slideDistance, 220]
+  );
+  const xTransform2 = useTransform(
+    globalScrollX,
+    [slideDistance * delays[2], slideDistance],
+    [slideDistance, 220]
+  );
+  const xTransforms = [xTransform0, xTransform1, xTransform2];
 
   return (
     <section className="relative h-screen">
@@ -174,23 +193,34 @@ const Skillz = () => {
         </section>
 
         {/* texte de fin animé avant le footer */}
-        <section
-          ref={endSectionRef}
-          className="flex flex-col text-white uppercase font-bold md:text-[160px] min-w-[600px] flex-shrink-0 items-center justify-center leading-none md:w-[250vw]"
+        {/* <section
+          className="flex flex-col text-white uppercase font-bold md:text-[160px] min-w-[600px] flex-shrink-0 items-center justify-center leading-none md:w-[150vw] mr-"
           style={{
             lineHeight: 0.8,
             letterSpacing: 0,
           }}
         >
           {texts.map((text, index) => (
+            <motion.h3 key={index}>{text}</motion.h3>
+          ))}
+        </section> */}
+        <section
+          ref={endTextSectionRef}
+          className="relative min-w-[150vw] h-[600px] flex flex-col justify-center items-end mr-64"
+        >
+          {texts.map((text, i) => (
             <motion.h3
-              key={index}
-              style={isEndSectionInView ? { x: endTextX } : { x: 0 }}
+              key={i}
+              style={{
+                x: xTransforms[i],
+              }}
+              className="text-white uppercase font-bold md:text-[150px] leading-none pointer-events-none select-none"
             >
               {text}
             </motion.h3>
           ))}
         </section>
+
         <LiberezPotentielProjet
           bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
           classContent="w-[100vw] mr-64"
@@ -202,4 +232,3 @@ const Skillz = () => {
 };
 
 export default Skillz;
-

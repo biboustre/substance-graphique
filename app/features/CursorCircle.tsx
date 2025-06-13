@@ -340,6 +340,7 @@ const CursorCircle: React.FC = () => {
             color: "black",
             fontSize: "14px",
             fontWeight: "bold",
+            fontFamily: "montserrat",
           }}
         >
           {cursorStyle.text}
