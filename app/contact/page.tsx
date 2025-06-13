@@ -11,7 +11,7 @@ function contact() {
     <>
       <BannerMain
         title={title}
-        bgSrc={bgSrc || undefined}
+        bgSrc={bgSrc}
         bgSrcMobile={bgSrcMobile || undefined}
         classNameDescription=""
         classNameTitle="md:text-9xl"
