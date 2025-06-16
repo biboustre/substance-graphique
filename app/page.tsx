@@ -26,7 +26,7 @@ const getClassNames = (index: number) => {
         : "",
     classNameFigure:
       index === 4
-        ? " absolute z-0 -right-72 -bottom-96 sm:-bottom-[600px]  lg:-right- md:-bottom-[450px] opacity-40 lg:opacity-100 "
+        ? " absolute z-0 -right-72 -bottom-96 sm:-bottom-[600px]  md:-bottom-[450px] opacity-40 lg:opacity-100 "
         : "",
     classNameContainertxtImg: index === 3 ? "md:h-full" : "",
     classNameContainerText: index === 4 ? "" : "",
@@ -59,7 +59,7 @@ const Home: React.FC = () => {
         );
       })} */}
 
-      <section className=" grid grid-cols-1 max-w-[1500px] 2xl:max-w-[1900px] mx-auto bg-slate-600">
+      <section className=" grid grid-cols-1 2xl:w-[100vw] bg-slate-600">
         {data.home.bannerSectionNative.map((card, index) => {
           const classNames = getClassNames(index);
           return (

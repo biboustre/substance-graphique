@@ -69,7 +69,7 @@ function BannerNative({
   return (
     <motion.section
       ref={cardRef}
-      className={`relative group inline-block cursor-pointer w-full h-auto md:h-[90vh] 2xl:max-w-[1000px] text-white ${className}`}
+      className={`relative groups cursor-pointer w-full h-auto md:h-[90vh] 2xl:w-[100vw] text-white 2xl:flex  ${className}`}
       initial={{ opacity: 1, y: -50 }}
       whileInView={{ opacity: 1, y: 0 }}
       //   whileHover={{ scale: 0.95 }}
