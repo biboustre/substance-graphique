@@ -85,7 +85,7 @@ const dataTextes = {
       },
       {
         id: 5,
-        bgSrcDesktop: "/images/native/impression-background.webp",
+        bgSrcDesktop: "/images/impression-background.webp",
         bgSrcMobile: "/images/native/impression-mobile.webp",
         imgSrc: "/images/native/imprim-native.webp",
         alt: "impression",
@@ -437,87 +437,87 @@ const dataTextes = {
       bgSrc: "/images/imprimerie/bg-aperçu-proposition.webp",
       alt: "Aperçu de notre proposition",
       contentCards: [
-  {
-    title: "Flyers / Dépliants",
-    text: "Les dépliants et flyers constituent des moyens de communication incontournables pour mettre en avant vos événements, entreprises et produits. Ils sont rentables même en petites quantités, faisant d'eux un choix  marketing, capable d'attirer l'attention du public.",
-    src: "/images/imprimerie/impress-flyer.webp",
-    alt: "Flyer",
-  },
-  {
-    title: "Affiches / posters",
-    text: "Les affiches et posters sont des choix judicieux. Leur grand format capte facilement l’attention et permet une diffusion plus large de votre message publicitaire, tant en intérieur qu’en extérieur.",
-    src: "/images/imprimerie/impress-affiche.webp",
-    alt: "Affiche",
-    list: [
-      "Papier pour affichage en salon, magasin ou exposition",
-      "Papier ultra résistant pour publicité extérieure",
-      "Papier néon pour un impact maximum",
-      "Et plus encore"
-    ]
-  },
-  {
-    title: "Brochures",
-    text: "La brochure est un outil essentiel pour informer vos clients sur votre entreprise tout en renforçant votre image de marque. En optant pour un papier premium, une impression de qualité professionnelle et un design attrayant, vous valorisez considérablement votre offre. Nous pouvons facilement concevoir et imprimer votre brochure dans divers formats et types de reliure en utilisant des gabarits adaptés.",
-    src: "/images/imprimerie/impress-stickers.webp",
-    alt: "Stickers",
-  },
-  {
-    title: "etiquettes / stickers",
-    text: "Les étiquettes en plastique constituent une solution parfaite pour personnaliser vos produits avec des adhésifs robustes et durables. Disponibles en trois supports, elles sont recouvertes d'un vernis brillant qui protège efficacement contre les rayures et les rayons UV, les rendant idéales pour une utilisation en extérieur.",
-    src: "/images/imprimerie/brochure.webp",
-    alt: "Brochure",
-    list: [
-      "Cinq matériaux différents disponibles",
-      "Compatibles avec les étiqueteuses automatiques",
-      "Tirages faibles possibles",
-      "Prédecoupées à la forme",
-      "Matière étanche"
-    ]
-  },
-  {
-    title: "Emballages",
-    text: "Envoyez vos marchandises dans un conditionnement personnalisé avec le logo de votre entreprise grâce aux options d'emballages de vente et cartons d'expédition, chaque emballage individuel devient un support publicitaire original, transformant votre envoi en une opportunité de promotion créative. Nous imprimons pour vous :",
-    src: "/images/imprimerie/adhesifs.webp",
-    alt: "Adhésifs",
-    list: [
-      "Étuis pliants",
-      "Coffrets",
-      "Emballages alimentaires",
-      "Boîtes berlingot et pochettes",
-      "Emballages d’expédition",
-      "Et autre"
-    ]
-  },
-  {
-    title: "Adhésifs grands formats",
-    text: "Parfaits pour revêtir toutes les surfaces lisses, courbes ou irrégulières, des véhicules aux vitrines, en passant par les sols et les murs. Haute qualité d'impression et longue durée de vie en extérieur.",
-    src: "/images/imprimerie/impress-packaging.webp",
-    alt: "Packaging",
-    list: [
-      "Plusieurs qualités",
-      "Découpe à la forme",
-      "Microperforés",
-      "Vinyles transparents",
-      "Vitrophanie"
-    ]
-  },
-  {
-    title: "Matériel salon commercial",
-    text: "Personnalisez votre mobilier publicitaire pour assurer le succès de votre participation aux salons professionnels. Un stand bien conçu attire plus de visiteurs et favorise les échanges commerciaux. Voici quelques idées pour mettre en valeur votre espace :",
-    src: "/images/imprimerie/impress-materiel.webp",
-    alt: "Matériel",
-    list: [
-      "Mettez en avant vos nouveaux produits sur un présentoir",
-      "Affichez votre logo sur tous vos équipements",
-      "Installez une signalétique efficace pour capter les clients",
-      "Racontez des histoires engageantes sur votre mur d'exposition",
-      "Comptoirs escamotables en textile ou en PVC",
-      "Roll-ups",
-      "Drapeaux de plage",
-      "Murs publicitaires"
-    ]
-  },
-],
+        {
+          title: "Flyers / Dépliants",
+          text: "Les dépliants et flyers constituent des moyens de communication incontournables pour mettre en avant vos événements, entreprises et produits. Ils sont rentables même en petites quantités, faisant d'eux un choix  marketing, capable d'attirer l'attention du public.",
+          src: "/images/imprimerie/impress-flyer.webp",
+          alt: "Flyer",
+        },
+        {
+          title: "Affiches / posters",
+          text: "Les affiches et posters sont des choix judicieux. Leur grand format capte facilement l’attention et permet une diffusion plus large de votre message publicitaire, tant en intérieur qu’en extérieur.",
+          src: "/images/imprimerie/impress-affiche.webp",
+          alt: "Affiche",
+          list: [
+            "Papier pour affichage en salon, magasin ou exposition",
+            "Papier ultra résistant pour publicité extérieure",
+            "Papier néon pour un impact maximum",
+            "Et plus encore",
+          ],
+        },
+        {
+          title: "Brochures",
+          text: "La brochure est un outil essentiel pour informer vos clients sur votre entreprise tout en renforçant votre image de marque. En optant pour un papier premium, une impression de qualité professionnelle et un design attrayant, vous valorisez considérablement votre offre. Nous pouvons facilement concevoir et imprimer votre brochure dans divers formats et types de reliure en utilisant des gabarits adaptés.",
+          src: "/images/imprimerie/impress-stickers.webp",
+          alt: "Stickers",
+        },
+        {
+          title: "etiquettes / stickers",
+          text: "Les étiquettes en plastique constituent une solution parfaite pour personnaliser vos produits avec des adhésifs robustes et durables. Disponibles en trois supports, elles sont recouvertes d'un vernis brillant qui protège efficacement contre les rayures et les rayons UV, les rendant idéales pour une utilisation en extérieur.",
+          src: "/images/imprimerie/brochure.webp",
+          alt: "Brochure",
+          list: [
+            "Cinq matériaux différents disponibles",
+            "Compatibles avec les étiqueteuses automatiques",
+            "Tirages faibles possibles",
+            "Prédecoupées à la forme",
+            "Matière étanche",
+          ],
+        },
+        {
+          title: "Emballages",
+          text: "Envoyez vos marchandises dans un conditionnement personnalisé avec le logo de votre entreprise grâce aux options d'emballages de vente et cartons d'expédition, chaque emballage individuel devient un support publicitaire original, transformant votre envoi en une opportunité de promotion créative. Nous imprimons pour vous :",
+          src: "/images/imprimerie/adhesifs.webp",
+          alt: "Adhésifs",
+          list: [
+            "Étuis pliants",
+            "Coffrets",
+            "Emballages alimentaires",
+            "Boîtes berlingot et pochettes",
+            "Emballages d’expédition",
+            "Et autre",
+          ],
+        },
+        {
+          title: "Adhésifs grands formats",
+          text: "Parfaits pour revêtir toutes les surfaces lisses, courbes ou irrégulières, des véhicules aux vitrines, en passant par les sols et les murs. Haute qualité d'impression et longue durée de vie en extérieur.",
+          src: "/images/imprimerie/impress-packaging.webp",
+          alt: "Packaging",
+          list: [
+            "Plusieurs qualités",
+            "Découpe à la forme",
+            "Microperforés",
+            "Vinyles transparents",
+            "Vitrophanie",
+          ],
+        },
+        {
+          title: "Matériel salon commercial",
+          text: "Personnalisez votre mobilier publicitaire pour assurer le succès de votre participation aux salons professionnels. Un stand bien conçu attire plus de visiteurs et favorise les échanges commerciaux. Voici quelques idées pour mettre en valeur votre espace :",
+          src: "/images/imprimerie/impress-materiel.webp",
+          alt: "Matériel",
+          list: [
+            "Mettez en avant vos nouveaux produits sur un présentoir",
+            "Affichez votre logo sur tous vos équipements",
+            "Installez une signalétique efficace pour capter les clients",
+            "Racontez des histoires engageantes sur votre mur d'exposition",
+            "Comptoirs escamotables en textile ou en PVC",
+            "Roll-ups",
+            "Drapeaux de plage",
+            "Murs publicitaires",
+          ],
+        },
+      ],
     },
     uploadPDF: {
       text: `"Télécharger notre PDF "Conseil de graphiste" pour vos projets d'impression"`,

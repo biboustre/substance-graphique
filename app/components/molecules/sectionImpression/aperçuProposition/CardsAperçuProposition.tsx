@@ -51,30 +51,30 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
   };
 
   const [isMdUp, setIsMdUp] = useState<boolean>(true);
- const [is2xlUp, setIs2xlUp] = useState<boolean>(false);
+  const [is2xlUp, setIs2xlUp] = useState<boolean>(false);
 
-useEffect(() => {
-  const checkScreen = () => {
-    setIsMdUp(window.innerWidth >= 768);
-    setIs2xlUp(window.innerWidth >= 1536);
-  };
-  checkScreen();
-  window.addEventListener("resize", checkScreen);
-  return () => window.removeEventListener("resize", checkScreen);
-}, []);
+  useEffect(() => {
+    const checkScreen = () => {
+      setIsMdUp(window.innerWidth >= 768);
+      setIs2xlUp(window.innerWidth >= 1536);
+    };
+    checkScreen();
+    window.addEventListener("resize", checkScreen);
+    return () => window.removeEventListener("resize", checkScreen);
+  }, []);
 
-const ref = useRef<HTMLDivElement>(null);
-const { scrollYProgress } = useScroll({
-  target: ref,
-  offset: ["start end", "end start"],
-});
-const yTransform = useTransform(
-  scrollYProgress,
-  [0, 1],
-  [is2xlUp ? 200 : 120, is2xlUp ? -150 : -80]
-);
-const isScrollReveal = [1, 2, 5].includes(index);
-const y = isScrollReveal && isMdUp ? yTransform : 0;
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "end start"],
+  });
+  const yTransform = useTransform(
+    scrollYProgress,
+    [0, 1],
+    [is2xlUp ? 200 : 120, is2xlUp ? -150 : -80]
+  );
+  const isScrollReveal = [1, 2, 5].includes(index);
+  const y = isScrollReveal && isMdUp ? yTransform : 0;
 
   return (
     <motion.figure
@@ -92,7 +92,7 @@ const y = isScrollReveal && isMdUp ? yTransform : 0;
         scale: { duration: 0.4 },
       }}
     >
-      <Link href={href} className="size-full inline-block hover-cards">
+      <Link href={href} className="size-full relative inline-block hover-cards">
         <motion.figure
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif

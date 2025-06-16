@@ -71,7 +71,7 @@ const SectionBannerNative: React.FC<SectionBannerNativeProps> = ({
       style={parallaxStyle}
     >
       <section
-        className={`${classNameContainertxtImg} flex flex-col justify-center items-center max-w-[1700px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0`}
+        className={`${classNameContainertxtImg} relative flex flex-col justify-center items-center max-w-[1700px] mx-auto pt-5 md:pt-0 md:flex-row text-white sm:px-2 md:pl-10 xl:pl-0`}
       >
         <TextSectionNative
           title={title}

@@ -4,7 +4,7 @@
 import React from "react";
 import datas from "./data/datas";
 // Composants internes
-import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
+// import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerMain from "./components/molecules/banner/BannerMain";
 import SectionCitation from "./components/molecules/sectionsNative/SectionCitation";
 import ComportementSubstance from "./components/molecules/sectionsNative/ComportementSubstance";
@@ -12,22 +12,25 @@ import RetourExperiences from "./components/molecules/sectionsNative/RetourExper
 import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
 import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjetNative";
 import ScrollingText from "./features/ScrollingText";
+import data from "@/app/data/datas";
+import BannerNative from "./components/molecules/sectionsNative/Baniere-nativ-2";
 
 const getClassNames = (index: number) => {
   return {
-    classNameImg: index === 1 ? "w-[60%]" : "",
+    classNameImg: index === 1 ? "w-[60%]" : index === 4 ? "" : "",
     classNameContainerFigure:
       index === 3
         ? "h-full items-end"
         : index === 4
-        ? "opacity-90 md:opacity-100"
+        ? ""
         : "",
     classNameFigure:
       index === 4
-        ? " absolute z-0 -right-72 -bottom-72  lg:-right- lg:-bottom- opacity-20 lg:opacity-100"
+        ? " absolute z-0 -right-72 -bottom-96 sm:-bottom-[600px]  lg:-right- md:-bottom-[450px] opacity-40 lg:opacity-100 "
         : "",
-    classNameContainertxtImg: index === 4 ? "" : "",
+    classNameContainertxtImg: index === 3 ? "md:h-full" : "",
     classNameContainerText: index === 4 ? "" : "",
+    className: index === 4 ? "h-[90vh]" : "",
   };
 };
 
@@ -39,7 +42,7 @@ const Home: React.FC = () => {
         text={datas.home.banner.text}
         videoSrc={datas.home.banner.videoSrc}
       />
-      {datas.home.bannerSectionNative.map((banner, index) => {
+      {/* {datas.home.bannerSectionNative.map((banner, index) => {
         const classNames = getClassNames(index); // Récupère les classes conditionnelles pour cet index
         return (
           <SectionBannerNative
@@ -54,7 +57,29 @@ const Home: React.FC = () => {
             {...classNames}
           />
         );
-      })}
+      })} */}
+
+      <section className=" grid grid-cols-1 max-w-[1500px] 2xl:max-w-[1900px] mx-auto bg-slate-600">
+        {data.home.bannerSectionNative.map((card, index) => {
+          const classNames = getClassNames(index);
+          return (
+            <BannerNative
+              key={index}
+              bgSrcDesktop={card.bgSrcDesktop}
+              bgSrcMobile={card.bgSrcMobile}
+              alt={card.alt}
+              title={card.title}
+              text={card.text}
+              imgSrc={card.imgSrc}
+              href={card.href}
+              subtitle={card.subtitle}
+              {...classNames}
+              // className="w-[100vw] md:w-[100vw] lg:w-[100vw] xl:w-[100vw]"
+            />
+          );
+        })}
+      </section>
+
       <ScrollingText
         text="- le laboratoire créatif substance graphique"
         className="bg-black"
