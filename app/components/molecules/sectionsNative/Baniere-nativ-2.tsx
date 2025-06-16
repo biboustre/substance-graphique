@@ -90,7 +90,7 @@ function BannerNative({
           {/* Parallax sur l'image */}
           <motion.figure
             style={{ y: imageY }}
-            className=" w-[130%] h-[130%] left-[-15%] top-[-15%]"
+            className="w-[100%] h-[100%]  left-[-15%] top-[-15%]"
           >
             <Image
               src={bgSrc}
