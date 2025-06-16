@@ -1,6 +1,6 @@
 const dataTextes = {
   linksHearder: [
-    { number: "01", href: "/", text: "Home" },
+    { number: "01", href: "/", text: "Native" },
     { number: "02", href: "/aptitudes", text: "Aptitudes" },
     { number: "03", href: "/echantillions", text: "échantillons" },
     { number: "04", href: "/processus", text: "processus" },
@@ -1032,7 +1032,7 @@ const dataTextes = {
   },
   echantillions: {
     banner: {
-      title: "ÉCHANTILLON",
+      title: "ÉCHANTILLONS",
       bgSrc: "/images/native/banniere echantillons.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-echantillons.webp",
