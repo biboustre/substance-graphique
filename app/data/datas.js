@@ -605,7 +605,7 @@ const dataTextes = {
   processus: {
     banner: {
       title: "PROCESSUS",
-      bgSrc: "/images/processus/baniere processus.webp",
+      bgSrc: "/images/processus/baniere-processus.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-processus.webp",
     },
@@ -626,7 +626,7 @@ const dataTextes = {
     echantillonPortfolio: {
       title: "Échantillon",
       text: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ...",
-      bgSrc: "/images/native/background echantillons portfolio.webp",
+      bgSrc: "/images/native/background-echantillons-portfolio.webp",
     },
   },
   qrCode: {
