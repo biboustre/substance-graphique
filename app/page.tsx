@@ -24,10 +24,7 @@ const getClassNames = (index: number) => {
         : index === 4
         ? ""
         : "",
-    classNameFigure:
-      index === 4
-        ? " absolute z-0 -right-72 -bottom-96 sm:-bottom-[600px]  md:-bottom-[450px] opacity-40 lg:opacity-100 "
-        : "",
+    
     classNameContainertxtImg: index === 3 ? "md:h-full" : "",
     classNameContainerText: index === 4 ? "" : "",
     className: index === 4 ? "h-[90vh]" : "",

@@ -1,5 +1,3 @@
-
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -41,7 +39,7 @@ export default function PageTransition({
           transition: { duration: 0.5, ease: [0.65, 0, 0.35, 1] },
         }}
         className="transition-wrapper relative"
-        style={{ willChange: "opacity, transform" }}
+        // style={{ willChange: "opacity, transform" }}
       >
         {displayChildren}
       </motion.div>

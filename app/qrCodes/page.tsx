@@ -34,7 +34,9 @@ function QrCode() {
       <ConnectiviteInstantanee />
       <QuestionQrCode />
       <Marketing />
-      <LiberezPotentielProjet bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}/>
+      <LiberezPotentielProjet
+        bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
+      />
       <SliderQrCode />
       <QrCodesOptimiserFiable />
       <SectionCardInfoQR />

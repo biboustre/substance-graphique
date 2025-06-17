@@ -28,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className="h-auto bg-black  ">
+      <body className="h-auto bg-black relative">
         {" "}
         {/* mettre relative si besoin */}
         {/* <GlobalLoading> */}
