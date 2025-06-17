@@ -10,7 +10,7 @@ function EchantillonsPortfolio() {
       className="h-auto relative parallaxe2"
       style={{
         backgroundImage:
-          "url('/images/native/background echantillons portfolio.webp')",
+          "url('/images/processus/background-echantillons-portfolio.webp')",
       }}
     >
       <section className="flex flex-col items-center pt-16 pb-28 gap-14 h-full text-white ">
