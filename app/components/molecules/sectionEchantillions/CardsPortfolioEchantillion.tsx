@@ -48,7 +48,7 @@ function CardsPortfolioEchantillion({
       ref={cardRef}
       className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] hover-cards 2xl:max-w-[1000px] 2xl:max-h-[700px] ${
         isLeft ? "mr-auto" : "ml-auto"
-      }, ${className}`}
+      } ${className}`}
       initial={{ opacity: 0, y: -50 }}
       whileInView={{ opacity: 1, y: 0 }}
       whileHover={{ scale: 0.95 }}
