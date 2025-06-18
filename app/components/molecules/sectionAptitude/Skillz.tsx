@@ -241,8 +241,8 @@ import { LiberezPotentielProjet } from "../sectionQrCode";
 
 const TEXTS = [
   "Tous ce dont",
-  "vous avez besoin",
-  "pour votre image de marque",
+  "vous avez besoin pour",
+  "votre image de marque",
 ];
 
 const Skillz = () => {

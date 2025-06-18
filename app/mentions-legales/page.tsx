@@ -56,7 +56,7 @@ function MentionLégale() {
     <section className="relative overflow-hidden bg-black/50">
       <section className="h-screen relative">
         <section className="absolute inset-0 flex items-center justify-center">
-          <p className="text-white uppercase font-bigNoodle color-text-defilant lg:text-[170px] 2xl:text-[250px]">
+          <p className=" uppercase font-bigNoodle color-text-defilant text-[17vw] sm:text-[110px] md:text-[130px] lg:text-[170px] 2xl:text-[250px]">
             Mentions légales
           </p>
         </section>
@@ -70,12 +70,12 @@ function MentionLégale() {
             alt="Mentions légales"
             width={300}
             height={300}
-            className="w-[320px] md:w-[450px] md:h-[550px] 2xl:w-[550px] 2xl:h-[700px]"
+            className="w-[250px] sm:w-[450px] md:h-[550px] 2xl:w-[550px] 2xl:h-[700px]"
             priority
           />
         </motion.figure>
         <section className="absolute inset-0 flex items-center justify-center top-[20%]">
-          <p className="text-white uppercase font-bigNoodle  lg:text-[110px] 2xl:text-[150px]">
+          <p className="text-white uppercase font-bigNoodle text-4xl sm:text-[80px] lg:text-[110px] 2xl:text-[150px]">
             Mentions légales
           </p>
         </section>
