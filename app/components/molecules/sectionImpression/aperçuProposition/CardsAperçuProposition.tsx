@@ -2,7 +2,6 @@
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
@@ -12,7 +11,6 @@ interface CardsAperçuPropositionProps {
   alt: string;
   title: string;
   text: string;
-  href?: string;
   list?: string[];
 }
 
@@ -23,7 +21,6 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
   alt,
   title,
   text,
-  href = "",
   list,
 }) => {
   const getFigureClass = (index: number) => {
@@ -92,7 +89,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         scale: { duration: 0.4 },
       }}
     >
-      <Link href={href} className="size-full relative inline-block hover-cards">
+      <section className="size-full relative inline-block hover-cards">
         <motion.figure
           initial={{ scale: 1.2 }} // Zoom initial de l'image
           whileInView={{ scale: 1 }} // Dézoom progressif
@@ -110,29 +107,34 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
           />
         </motion.figure>
 
-        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center md:opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none md:px-2">
-          <h1 className="text-2xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl 2xl:mb-5">
+        <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center  rounded-md hover:rounded-none md:px-2">
+          <h1 className="text-5xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl 2xl:mb-5 group-hover:opacity-0 transition-opacity duration-300">
             {title}
           </h1>
-          <p
-            className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10  md:text-xs
+          <section className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none md:px-2">
+            <p
+              className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10  md:text-xs
                xl:text-base 2xl:text-lg
             `}
-          >
-            {text}
-          </p>
-          {list && list.length > 0 && (
-            <ul className="mt-1 flex flex-col items-start pl-3 text-sm sm:text-base  md:text-xs xl:text-base 2xl:text-lg">
-              {list.map((item, i) => (
-                <li key={i} className="flex items-center text-white text-left">
-                  <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          )}
+            >
+              {text}
+            </p>
+            {list && list.length > 0 && (
+              <ul className="mt-1 flex flex-col items-start pl-3 text-sm sm:text-base  md:text-xs xl:text-base 2xl:text-lg">
+                {list.map((item, i) => (
+                  <li
+                    key={i}
+                    className="flex items-center text-white text-left"
+                  >
+                    <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
         </figcaption>
-      </Link>
+      </section>
     </motion.figure>
   );
 };

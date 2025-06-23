@@ -24,7 +24,7 @@ function ServiceGraphique() {
 
         classNameHr="hidden"
         classNameTitle="lg:text-6xl"
-        classNameText="max-w-[1050px] md:text-xl px-3 font-semibold"
+        classNameText="max-w-[1050px] text-xl md:text-xl px-3 font-semibold"
         classNameMain="2xl:h-[50vh] flex justify-center items-center"
         classNameSection="w-[100vw] "
       >

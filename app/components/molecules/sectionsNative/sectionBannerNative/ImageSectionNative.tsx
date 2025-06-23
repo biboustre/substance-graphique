@@ -25,7 +25,7 @@ const imgSectionNative: React.FC<NativeSectionImgProps> = ({
         width={800}
         height={800}
         quality={100}
-        className={`rounded-lg ${classNameImg}`}
+        className={`rounded-lg  ${classNameImg}`}
         loading="lazy"
       />
     </figure>

@@ -57,7 +57,7 @@ function TheSolution() {
               classNameTitle="sm:text-lg md:text-2xl 2xl:text-[28px]"
               subtitle={accordéon.subtitle}
               index={index}
-              lastIndex={data.impression.solution.accordéons.length -1}
+              lastIndex={data.impression.solution.accordéons.length - 1}
             />
           ))}
         </section>
@@ -67,10 +67,16 @@ function TheSolution() {
         >
           DEVIS GRATUIT
         </Btn>
-        <ScrollingText
-          text="- laboratoire créatif substance graphique"
-          className="mt-20"
-        />
+          <ScrollingText
+            text="- laboratoire créatif substance graphique"
+            className="mt-20"
+          />
+          <ScrollingText
+            text="- le laboratoire créatif substance graphique"
+            className=""
+            direction="right"
+            speed={450}
+          />
       </section>
     </SlideUpReveal>
   );
