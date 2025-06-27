@@ -1,5 +1,3 @@
-
-
 "use client";
 
 import React, { useRef } from "react";
@@ -86,7 +84,7 @@ function CardsPortfolioEchantillion({
                 pointerEvents: "none",
               }}
             />
-            <div className="absolute inset-0 bg-black/40 pointer-events-none"></div>
+            <div className={`${index === 6 || index === 5 ? "absolute inset-0  bg-black/30 pointer-events-none" : ""}`}></div>
           </motion.figure>
         </motion.section>
       </Link>
