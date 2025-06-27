@@ -395,7 +395,7 @@ const Skillz = () => {
             </motion.h3>
           </section>
           {/* section contenant les cartes */}
-          <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-56">
+          <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-">
             {datas.aptitudes.cardsSkills.map((card, index) => (
               <CardsSkills
                 key={index}
@@ -409,7 +409,7 @@ const Skillz = () => {
           {/* Section avec textes qui glissent au scroll horizontal */}
           <section
             ref={section2Ref}
-            className="relative md:w-[190vw] h-screen flex items-center justify-center md:justify-start flex-shrink-0 flex-col pt-[8%]"
+            className="relative md:w-[120vw] h-screen flex items-center justify-center md:justify-start flex-shrink-0 flex-col pt-[12%]"
           >
             {TEXTS.map((text, i) => (
               <motion.h3
@@ -420,7 +420,7 @@ const Skillz = () => {
                   lineHeight: 0.8,
                 }}
                 className="text-white uppercase
-                 text-4xl md:text-[180px] text-center font-bold w-full font-montserrat"
+                 text-4xl md:text-[120px] 2xl:text-[200px] text-center font-bold w-full font-montserrat"
               >
                 {text}
               </motion.h3>
@@ -428,7 +428,7 @@ const Skillz = () => {
           </section>
           <LiberezPotentielProjet
             bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
-            classContent="w-[100vw] mr-64"
+            classContent="w-[100vw] ml-64 mr-64"
           />
           <Footer
             className="-rotate-90 fixed mr-32"

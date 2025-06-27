@@ -43,6 +43,20 @@ function LiberezPotentielProjet({
   const pathname = usePathname();
   const isAptitudePage = pathname === "/aptitudes";
 
+  useEffect(() => {
+  if (!sectionRef.current) return;
+  const onScroll = () => {
+    const rect = sectionRef.current!.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight && rect.bottom > 0;
+    if (inView) {
+      controls.start(isAptitudePage ? { x: 0, opacity: 1 } : { y: 0, opacity: 1 });
+    }
+  };
+  window.addEventListener("scroll", onScroll);
+  onScroll();
+  return () => window.removeEventListener("scroll", onScroll);
+}, [controls, isAptitudePage]);
+
   return (
     <section
       ref={sectionRef}
@@ -64,7 +78,9 @@ function LiberezPotentielProjet({
     >
       <motion.section
         ref={sectionRef}
-        initial={{ y: 100 }}
+        initial={
+          isAptitudePage ? { x: 100 } : { y: 100 }
+        }
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
