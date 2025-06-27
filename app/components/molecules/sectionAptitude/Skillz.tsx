@@ -419,7 +419,8 @@ const Skillz = () => {
                   position: "relative",
                   lineHeight: 0.8,
                 }}
-                className="text-white text-4xl md:text-[180px] text-center font-bold w-full font-montserrat"
+                className="text-white uppercase
+                 text-4xl md:text-[180px] text-center font-bold w-full font-montserrat"
               >
                 {text}
               </motion.h3>

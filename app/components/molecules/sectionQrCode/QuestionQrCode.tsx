@@ -21,7 +21,7 @@ function QuestionQrCode() {
         loading="lazy"
         className=""
       /> */}
-      <SlideUpReveal className="sm:w-[90%] lg:w-[70%] max-w-[1500px] mx-auto py-36 2xl:py-72">
+      <SlideUpReveal className="sm:w-[90%] lg:w-[70%] max-w-[1500px] mx-auto py-36">
         {data.qrCode.questionQrCode.accordéons.map((question, index) => (
           <Accordéon
             key={index}

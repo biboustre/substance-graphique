@@ -50,7 +50,7 @@ function SliderQrCode() {
             >
               <Image
                 className={`${
-                  activeButton === index ? "bg-black  rounded-xl" : ""
+                  activeButton === index ? "filter invert" : ""
                 }`}
                 src={btn.iconSrc}
                 alt={btn.title}
@@ -71,7 +71,7 @@ function SliderQrCode() {
                   alt={item.alt}
                   width={500}
                   height={500}
-                  className="md:h-[550] lg:h-[600px] lg:w-[700px]"
+                  className="md:h-[550] lg:h-[600px] lg:w-[600px]"
                   loading="lazy"
                 />
               </figure>
@@ -86,7 +86,7 @@ function SliderQrCode() {
                     alt={item.altIcon}
                     width={50}
                     height={50}
-                    className={`mx-auto h-[45px] w-[45px] 2xl:h-[60px] 2xl:w-[60px] ${
+                    className={`mx-auto h-[45px] w-[45px]  ${
                       [2, 6, 8].includes(index) ? "w-[60px] 2xl:w-[70px]" : ""
                     }`}
                     loading="lazy"

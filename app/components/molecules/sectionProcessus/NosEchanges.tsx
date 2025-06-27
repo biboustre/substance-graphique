@@ -124,6 +124,7 @@ function NosEchanges() {
 
 
       <ScrollingText text=" - le laboratoire créatif substance graphique" />
+      <ScrollingText direction="right" text=" - le laboratoire créatif substance graphique" />
     </SlideUpReveal>
   );
 }

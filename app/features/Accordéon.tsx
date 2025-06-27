@@ -57,10 +57,10 @@ const Accordéon: React.FC<AccordionProps> = ({
       )}
       <section className="flex justify-between h-auto items-center  font-montserrat">
         <section
-          className={`flex flex-col  py-6 max-w-[900px] ${classContainerTitle}`}
+          className={`flex flex-col gap-2 py-10 max-w-[900px] ${classContainerTitle}`}
         >
           <h2
-            className={`text-base sm:text-start  font-bold ${classNameTitle}`}
+            className={`text-base sm:text-lg sm:text-start  font-bold ${classNameTitle}`}
           >
             {title}
           </h2>
@@ -68,7 +68,7 @@ const Accordéon: React.FC<AccordionProps> = ({
           {subtitle && (
             <p
               style={{ lineHeight: 1.1 }}
-              className={`text-zinc-300 md:text-[18px] 2xl:text-[20px]  ${classSubtitle}`}
+              className={`text-zinc-300 text-sm sm:text-base md:text-[18px] 2xl:text-[20px]  ${classSubtitle}`}
             >
               {subtitle}
             </p>
@@ -92,7 +92,7 @@ const Accordéon: React.FC<AccordionProps> = ({
         ref={contentRef}
         className="overflow-hidden duration-500 ease-in-out max-w-[1100px]"
       >
-        <aside className="  text-zinc-300 font-montserrat w-[250px] sm:text-start sm:w-[80%] md:text-[18px] 2xl:text-[22px] ">
+        <aside className="  text-zinc-300 font-montserrat w- pr-8 sm:pr-0 sm:text-start sm:w-[80%] text-sm sm:text-base md:text-[18px] 2xl:text-[20px] ">
           <p className="pb-6" style={{ lineHeight: 1.1 }}>
             {content}
           </p>
