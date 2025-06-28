@@ -12,7 +12,7 @@ interface CardsPortfolioEchantillionProps {
   title: string;
   text?: string;
   href?: string;
-  number: number;
+  number: string;
   index: number;
   className?: string; // Ajout de la prop className pour la personnalisation
 }
@@ -113,7 +113,7 @@ function CardsPortfolioEchantillion({
           }`}
         >
           <motion.span
-            className={`inline-block text-3xl  ${isLeft ? "-mr-5" : "-ml-5"}`}
+            className={`inline-block text-3xl text-gray-500  ${isLeft ? "-mr-5" : "-ml-5"}`}
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}

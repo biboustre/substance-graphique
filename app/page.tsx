@@ -25,7 +25,7 @@ const getClassNames = (index: number) => {
         ? "h-full items-end"
         : "",
     
-    classNameContainertxtImg: index === 3 ? "md:h-full" : "",
+    classNameContainertxtImg: index === 3 ? "md:h-full" : index === 0 || index === 1 || index === 5 ? "pb-10 md:pb-0" : "",
     classNameContainerText: index === 4 ? "" : "",
     // className: index === 4 ? "h-[90vh]" : "",
   };

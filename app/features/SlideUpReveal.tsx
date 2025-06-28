@@ -96,7 +96,7 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
 }) => {
   const controls = useAnimation();
   const [ref, inView] = useInView({
-    threshold: 0.4,
+    threshold: 0.2, //ajustement du seuil de déclenchement de l'animation
     triggerOnce: true,
   });
 

@@ -1045,7 +1045,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-flyer.webp",
         alt: "Flyer",
         href: "",
-        number: 1,
+        number: "01",
       },
       {
         title: "Flyers 2",
@@ -1053,7 +1053,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-affiche.webp",
         alt: "Affiche",
         href: "",
-        number: 2,
+        number: "02",
       },
       {
         title: "Flyers 3",
@@ -1061,7 +1061,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-stickers.webp",
         alt: "Stickers",
         href: "",
-        number: 3,
+        number: "03",
       },
       {
         title: "Flyers 4",
@@ -1069,7 +1069,7 @@ const dataTextes = {
         src: "/images/imprimerie/brochure.webp",
         alt: "Brochure",
         href: "",
-        number: 4,
+        number: "04",
       },
       {
         title: "Flyers 5",
@@ -1077,7 +1077,7 @@ const dataTextes = {
         src: "/images/imprimerie/adhesifs.webp",
         alt: "Adhésifs",
         href: "",
-        number: 5,
+        number: "05",
       },
       {
         title: "Flyers 6",
@@ -1085,7 +1085,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-packaging.webp",
         alt: "Packaging",
         href: "",
-        number: 6,
+        number: "06",
       },
       {
         title: "Flyers 7",
@@ -1093,7 +1093,7 @@ const dataTextes = {
         src: "/images/imprimerie/impress-materiel.webp",
         alt: "Matériel",
         href: "",
-        number: 7,
+        number:   "07",
       },
     ],
   },
