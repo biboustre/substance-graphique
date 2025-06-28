@@ -104,7 +104,7 @@ const JaugeSecurite: React.FC<JaugeSecuriteProps> = ({
         style={{ maxWidth: "100%" }}
       />
       <section className="relative w-full">
-        <span className="font-bold uppercase font-bigNoodle text-xl text-center tracking-wider lg:text-4xl relative z-10">
+        <span className=" uppercase font-bigNoodle text-xl text-center tracking-wider lg:text-4xl relative z-10">
           {text}
         </span>
       </section>

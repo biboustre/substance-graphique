@@ -6,7 +6,7 @@ const dataTextes = {
     { number: "04", href: "/processus", text: "processus" },
     { number: "05", href: "/qrCodes", text: "qr codes" },
     { number: "06", href: "/impression", text: "impression" },
-    { number: "07", href: "/formation", text: "formations" },
+    { number: "07", href: "/formation", text: "formation" },
     { number: "08", href: "/contact", text: "Contact" },
   ],
   footer: {

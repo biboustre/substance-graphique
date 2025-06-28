@@ -31,7 +31,7 @@ function SolutionQrCodes() {
       <section
         className="pt-24 flex flex-col items-center justify-center"
       >
-        <h2 className="text-[70px] font-bigNoodle font-semibold">
+        <h2 className="text-[70px] font-bigNoodle">
           {datas.qrCode.solutionCompleteQrCode.subtitle}
         </h2>
         <section className="flex flex-col items-center justify-center md:flex-row">

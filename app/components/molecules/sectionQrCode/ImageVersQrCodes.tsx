@@ -36,7 +36,7 @@ function ImageVersQrCodes() {
                 height={200}
                 loading="lazy"
                 quality={80}
-                className="w-[120px] h-[120px] lg:w-[200px] lg:h-[200px] hover:scale-125 duration-300 ease-in-out cursor-pointer"
+                className="w-[120px] h-[120px] lg:w-[190px] lg:h-[190px] hover:scale-125 duration-300 ease-in-out cursor-pointer"
               />
             ))}
           </figure>

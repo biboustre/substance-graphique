@@ -4,7 +4,6 @@
 // import { /*motion*/ useAnimation } from "framer-motion";
 // import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 // import Image from "next/image";
-import TitleMain from "@/app/components/atoms/titles/TitleMain";
 import SlideUpReveal from "@/app/features/SlideUpReveal";
 
 interface SectionCitationProps {
@@ -52,10 +51,9 @@ function SectionCitation({
             className={`w-[80%] md:w-[50vw] border-pink-300 border-[2px] ${classNameHr}`}
           />
           {title && (
-            <TitleMain
-              title={title}
-              className={`text-white tracking-wide  ${classNameTitle}`}
-            />
+            <h1 className={`text-white tracking-wide text-5xl text-center md:text-6xl ${classNameTitle}`}>
+              {title}
+            </h1>
           )}
           {Array.isArray(text) ? (
             text.map((line, index) => (

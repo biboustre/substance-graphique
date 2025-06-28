@@ -64,7 +64,7 @@ function BannerNative({
 
   // L'image bouge plus vite que la carte (parallax)
   // Ajuste les valeurs pour l'intensité de l'effet
-  const imageY = useTransform(scrollYProgress, [0, 1], ["-90px", "90px"]);
+  const imageY = useTransform(scrollYProgress, [0, 1], ["-130px", "130px"]);
 
   return (
     <motion.section

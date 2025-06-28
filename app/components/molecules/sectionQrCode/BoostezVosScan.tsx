@@ -15,7 +15,7 @@ function BoostezVosScan() {
       alt="image de fond vague rouge"
       className="pb-28 pt-16 text-center flex flex-col gap-10 text-white parallaxe2"
     >
-      <h1 className="text-4xl font-bold md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
+      <h1 className="text-4xl md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle">
         {data.qrCode.boostezVosScan.title}
       </h1>
       <section className="flex flex-col gap-14 items-center justify-center md:gap-5 md:flex-row md:items-start lg:gap-10">
