@@ -40,7 +40,6 @@
   /* background-color: #723e56; */
 }
 
-
 /* Masquer la barre de défilement horizontale */
 .hide-scrollbar {
   -ms-overflow-style: none; /* Internet Explorer */
@@ -65,7 +64,6 @@ body.hide-scrollbar::-webkit-scrollbar {
   display: none; 
 } */
 
-
 /* ANIMATION D'OUVERTURE DES PAGES */
 @keyframes slideUp {
   from {
@@ -81,7 +79,6 @@ body.hide-scrollbar::-webkit-scrollbar {
 .page-transition {
   animation: slideUp 0.5s ease-in;
 }
-
 
 /********** ANIMATION DU BOUTONS CONTACT DANS LE HEADER */
 @keyframes gradient-scroll {
@@ -123,8 +120,6 @@ body.hide-scrollbar::-webkit-scrollbar {
   background-color: rgb(25, 10, 40);
 }
 
-
-
 /********** BG section "Image vers QR codes" */
 .bg-img-qr {
   background: rgb(13, 2, 31);
@@ -139,7 +134,8 @@ body.hide-scrollbar::-webkit-scrollbar {
   pointer-events: none; /* Empêche le cercle d'interférer avec les clics */
   transform: translate(-50%, -50%);
   z-index: 9999;
-  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease, transform 0.3s ease;
+  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease,
+    transform 0.3s ease;
 }
 
 .hovering-link {
@@ -147,7 +143,7 @@ body.hide-scrollbar::-webkit-scrollbar {
 }
 
 .color-text-defilant {
-  color: #B9ADF3;
+  color: #b9adf3;
 }
 /* **********************************************/
 .bg-size-custom {
@@ -181,8 +177,6 @@ body.hide-scrollbar::-webkit-scrollbar {
   font-size: clamp(50px, 25vw, 1550px);
 }
 
-
-
 /* Parralaxe 2 sans ralentissement ou effet */
 .parallaxe2 {
   background-attachment: fixed;
@@ -190,57 +184,55 @@ body.hide-scrollbar::-webkit-scrollbar {
   background-size: cover;
 }
 
-
 /* Changement de couleur du logo S */
 .invert {
   filter: invert(1);
 }
 
-
 /* ANIMATION DE LA NAVIGATION DU MENU */
 .animNav ul li {
   transition: opacity 0.3s ease;
-} 
+}
 
- .animNav ul li:hover {
+.animNav ul li:hover {
   opacity: 1 !important;
-} 
+}
 
- .animNav ul li:not(:hover) {
+.animNav ul li:not(:hover) {
   opacity: 0.5;
 }
 
 /* Animation de pulsation du loader global */
 .pulsation {
-	-webkit-animation: pulsation 0.8s infinite ;
-	        animation: pulsation 0.8s infinite ;
+  -webkit-animation: pulsation 0.8s infinite;
+  animation: pulsation 0.8s infinite;
 }
- @-webkit-keyframes pulsation {
+@-webkit-keyframes pulsation {
   0% {
     -webkit-transform: scale(1);
-            transform: scale(1);
+    transform: scale(1);
   }
   50% {
     -webkit-transform: scale(1.1);
-            transform: scale(1.1);
+    transform: scale(1.1);
   }
   100% {
     -webkit-transform: scale(1);
-            transform: scale(1);
+    transform: scale(1);
   }
 }
 @keyframes pulsation {
   0% {
     -webkit-transform: scale(1);
-            transform: scale(1);
+    transform: scale(1);
   }
   50% {
     -webkit-transform: scale(1.1);
-            transform: scale(1.1);
+    transform: scale(1.1);
   }
   100% {
     -webkit-transform: scale(1);
-            transform: scale(1);
+    transform: scale(1);
   }
 }
 
@@ -249,23 +241,28 @@ body.hide-scrollbar::-webkit-scrollbar {
 }
 
 @keyframes opacity-pulse {
-  0% { opacity: 1; }
-  50% { opacity: 0.1; }
-  100% { opacity: 1; }
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.1;
+  }
+  100% {
+    opacity: 1;
+  }
 }
-
-
 
 /* color des icons du footer au survol */
 .footer-icon:hover {
-  color: #C3B1EE ;
+  color: #c3b1ee;
 }
 
 /* color subtitle banner Main */
 .subtitle-banner {
-  color: #C3B1EE ;
+  color: #c3b1ee;
 }
 
 .border-citation {
-  border: 2px solid #CBAEFF ;
+  border: 2px solid #cbaeff;
 }
+

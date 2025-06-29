@@ -2,7 +2,7 @@
 
 import React from "react";
 import data from "@/app/data/datas";
-import SlideUpReveal from "@/app/features/SlideUpReveal";
+import { motion } from "framer-motion";
 
 function ConnectiviteInstantanee() {
   return (
@@ -20,21 +20,55 @@ function ConnectiviteInstantanee() {
         />
       </video>
       <div className="absolute inset-0 bg-black/50 -z-10"></div>
-      <SlideUpReveal className="max-w-[] h-auto py-32 px-2 md:px-[10%] md:mx-auto text-white flex flex-col items-center justify-center gap-10 2xl:py-60">
-        <h1
+      <motion.section
+        className="max-w-[] h-auto py-32 px-2 md:px-[10%] md:mx-auto text-white flex flex-col items-center justify-center gap-10 2xl:py-60"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.3 }}
+      >
+        <motion.h1
           className="text-center text-[35px] font-bigNoodle sm:text-[65px] md:text-6xl lg:text-[80px]"
           style={{ lineHeight: "1.1" }}
+          variants={{
+            hidden: { opacity: 0, y: 100 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0 },
+            },
+          }}
         >
           découvrez la puissance de <br /> la connectivité instantanée
-        </h1>
-        <h2 className="text-center mt-20 font-bold text-2xl sm:text-3xl font-montserrat" style={{ lineHeight: "1.1" }}>
+        </motion.h1>
+        <motion.h2
+          className="text-center mt-20 font-bold text-2xl sm:text-3xl font-montserrat"
+          style={{ lineHeight: "1.1" }}
+          variants={{
+            hidden: { opacity: 0, y: 100 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0.5 },
+            },
+          }}
+        >
           Bienvenue dans le monde des QR Codes <br /> Dynamiques
           Personnalisables !
-        </h2>
-        <p className="text-center mt-10 text-lg xl:text-2xl max-w-[820px] mx-auto md:text-xl  font-montserrat">
+        </motion.h2>
+        <motion.p
+          className="text-center mt-10 text-lg xl:text-2xl max-w-[820px] mx-auto md:text-xl  font-montserrat"
+          variants={{
+            hidden: { opacity: 0, y: 100 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0.8 },
+            },
+          }}
+        >
           {data.qrCode.connectiviteInstantanee.text}
-        </p>
-      </SlideUpReveal>
+        </motion.p>
+      </motion.section>
     </section>
   );
 }
