@@ -49,18 +49,18 @@ const Accordéon: React.FC<AccordionProps> = ({
     //   }`}
     // >
     <section className={`relative h-auto pl- md:pl-0 ${className}`}>
+      <section className="relative flex justify-between h-auto items-center  font-montserrat max-w-[1100px] mx-auto">
       {/* Bordure top */}
-      <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56]" />
+      <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
       {/* Bordure bottom seulement pour le dernier */}
       {index === lastIndex && (
-        <div className="absolute left-0  bottom-0 w-[80%] h-0.5 bg-[#723e56]" />
+        <div className="absolute left-0  bottom-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
       )}
-      <section className="flex justify-between h-auto items-center  font-montserrat">
         <section
           className={`flex flex-col gap-2 py-10 max-w-[900px] ${classContainerTitle}`}
         >
           <h2
-            className={`text-base sm:text-lg sm:text-start  font-bold ${classNameTitle}`}
+            className={`sm:text-start  font-bold max-w-[800px] 2xl:text- 2xl:max-w-[800px] ${classNameTitle}`}
           >
             {title}
           </h2>

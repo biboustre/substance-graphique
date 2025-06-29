@@ -624,7 +624,7 @@ const dataTextes = {
       text: "Expérimentez notre savoir faire",
     },
     echantillonPortfolio: {
-      title: "Échantillon",
+      title: "Échantillons",
       text: "Découvrez nos projets graphiques, logotype, identité visuelle, packaging et autres ...",
       bgSrc: "/images/native/background-echantillons-portfolio.webp",
     },
