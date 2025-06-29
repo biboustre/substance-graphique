@@ -177,7 +177,7 @@ function NosEchanges() {
       className="h-auto relative pt-32 parallaxe2"
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
-      <section className="text-white flex flex-col items-center gap-32">
+      <section className="text-white flex flex-col items-center gap-32 max-w-[1200px] mx-auto">
         {/* Mapping sur les étapes */}
         <section className="md:px-20 flex flex-col items-center sm:items-start w-full">
           {echanges.map((step, index) => (
@@ -196,7 +196,7 @@ function NosEchanges() {
             >
               <section className="py-10">
                 <SubtitleNosEchanges text={step.title} />
-                <p className="md:text-lg font-montserrat text-zinc-300">
+                <p className="md:text-lg font-montserrat text-zinc-300 2 xl:text-xl">
                   {step.description.split("\n").map((line, i) => (
                     <React.Fragment key={i}>
                       {line}
