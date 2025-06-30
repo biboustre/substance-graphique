@@ -2,8 +2,8 @@
 
 import React from "react";
 import Carousel from "@/app/features/Carrousel";
-import SlideUpReveal from "@/app/features/SlideUpReveal";
 import TitleMain from "../../atoms/titles/TitleMain";
+import { motion } from "framer-motion";
 
 interface RetourExperiencesProps {
   className?: string;
@@ -31,14 +31,26 @@ const RetourExperiences: React.FC<RetourExperiencesProps> = ({
 
   return (
     <section className={`${classContainer} bg-black`}>
-      <SlideUpReveal>
-        <section
-          className={`overflow-hidden h-auto flex flex-col gap-20 py-20  ${className}`}
+      <section
+        className={`overflow-hidden h-auto flex flex-col gap-20 py-20  ${className}`}
+      >
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.05 }}
         >
           <TitleMain title="retour d'expériences" className="text-white" />
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.18 }}
+        >
           <Carousel texts={texts} settings={customSettings} />
-        </section>
-      </SlideUpReveal>
+        </motion.div>
+      </section>
     </section>
   );
 };

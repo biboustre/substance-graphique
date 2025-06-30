@@ -4,6 +4,7 @@ import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
 // import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "../../atoms/buttons/Btn";
+import {motion} from "framer-motion";
 
 interface PotentielProjetNativeProps {
   text: string;
@@ -115,17 +116,28 @@ function PotentielProjetNative({
 
       {/* Texte et bouton */}
       <section className="flex flex-col items-center justify-center gap-10 text-white h-full absolute inset-0 z-20 font-bigNoodle pb-36">
-        <h1
+        <motion.h1
           className={`uppercase text-white text-5xl xl:text-[70px]  text-center ${classTitle}`}
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.05 }}
         >
           {text}
-        </h1>
-        <Btn
-          href="contact"
-          className="text-3xl tracking-widest  px-7 py-2 text-white  "
+        </motion.h1>
+        <motion.section
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.18 }}
         >
-          CONTACT
-        </Btn>
+          <Btn
+            href="contact"
+            className="text-3xl tracking-widest  px-7 py-2 text-white  "
+          >
+            CONTACT
+          </Btn>
+        </motion.section>
         {/* Image de la boule de peinture */}
         <figure
           style={{
