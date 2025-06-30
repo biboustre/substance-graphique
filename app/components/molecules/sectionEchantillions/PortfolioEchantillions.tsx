@@ -8,6 +8,7 @@ import data from "@/app/data/datas";
 function PortfolioEchantillions() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-20% 0px" });
+
   return (
     <section
       ref={sectionRef}
@@ -32,18 +33,27 @@ function PortfolioEchantillions() {
         </h1>
       </motion.div>
 
-      <section className="relative grid grid-cols-1 gap-y-14 md:gap-y-36 px-1  py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] 2xl:max-w-[1900px] mx-auto">
+      <section className="relative grid grid-cols-1 gap-y-14 md:gap-y-36 px-4 py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] 2xl:max-w-[1900px] mx-auto">
         {data.echantillions.contentCards.map((card, index) => (
-          <CardsPortfolioEchantillion
-            key={index}
-            src={card.src}
-            alt={card.alt}
-            title={card.title}
-            text={card.text}
-            href={card.href}
-            number={card.number}
-            index={index} // Passer l'index pour la position alternée
-          />
+          <>
+            <CardsPortfolioEchantillion
+              key={index}
+              src={card.src}
+              alt={card.alt}
+              title={card.title}
+              text={card.text}
+              href={card.href}
+              number={card.number}
+              index={index} 
+            />
+            <figcaption className="md:hidden mb-10">
+              {card.title && (
+                <h2 className="text-5xl font-bigNoodle">
+                  {card.title}
+                </h2>
+              )}
+            </figcaption>
+          </>
         ))}
       </section>
     </section>

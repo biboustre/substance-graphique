@@ -44,7 +44,7 @@ function CardsPortfolioEchantillion({
   return (
     <motion.section
       ref={cardRef}
-      className={`relative group inline-block cursor-pointer rounded-xl w-full h-[300px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] hover-cards 2xl:max-w-[1000px] 2xl:max-h-[700px] ${
+      className={`relative group inline-block cursor-pointer rounded-xl w-full h-[220px] hover:rounded-none md:h-[35vw] md:w-[60vw] max-w-[700px] max-h-[470px] hover-cards 2xl:max-w-[1000px] 2xl:max-h-[700px] ${
         isLeft ? "mr-auto" : "ml-auto"
       } ${className}`}
       initial={{ opacity: 0, y: -50 }}
@@ -90,7 +90,7 @@ function CardsPortfolioEchantillion({
       </Link>
       {/* Figcaption avec position alternée */}
       <figcaption
-        className={`absolute overflow-hidden inset-0 text-center rounded-xl hover:rounded-none flex pt-[10%] 2xl:pt-[18%] ${
+        className={`absolute hidden overflow-hidden inset-0 text-center rounded-xl hover:rounded-none md:flex pt-[10%] 2xl:pt-[18%] ${
           isLeft
             ? "md:right-[-17%] md:justify-end md:text-right"
             : "md:left-[-17%] md:justify-start md:text-left"
