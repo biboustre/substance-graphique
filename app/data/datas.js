@@ -348,7 +348,7 @@ const dataTextes = {
   impression: {
     banner: {
       title: "l'impression réinventée",
-      bgSrc: "/images/native/impression-background.webp",
+      bgSrc: "/images/imprimerie/impression-background.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/banier-mobile-impression.webp",
       imgSrc: "/images/native/eclaboussure-impression.webp",
@@ -677,7 +677,7 @@ const dataTextes = {
     },
     marketing: {
       title: "Prêt à révolutionner votre marketing ?",
-      text: "Enssemble, explorons comment nos QR Codes dynamique et design peuvent propulser votre entreprise vers de nouveaux sommets de succès !",
+      text: "Ensemble, explorons comment nos QR Codes dynamique et design peuvent propulser votre entreprise vers de nouveaux sommets de succès !",
       imgSrc: "/images/native/bg-comportement-substance.webp",
     },
     liberezPotentielProjet: {
