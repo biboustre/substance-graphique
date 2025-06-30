@@ -58,14 +58,14 @@ function CardsPortfolioEchantillion({
     >
       <Link
         href={href}
-        className="size-full inline-block hover-cards relative hover:rounded-none overflow-hidden"
+        className="size-full inline-block hover-cards relative rounded-xl group-hover:rounded-none transition-all duration-300 overflow-hidden"
       >
         <motion.section
           initial={{ scale: 1.2 }}
           whileInView={{ scale: 1 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 1.5 }}
-          className="relative size-full hover:rounded-none"
+          className="relative size-full  hover:rounded-none"
         >
           {/* Parallax sur l'image */}
           <motion.figure
@@ -78,7 +78,7 @@ function CardsPortfolioEchantillion({
               fill
               quality={100}
               loading="lazy"
-              className="object-cover duration-500 group-hover:scale-110 hover:rounded-none"
+              className="object-cover duration-500  group-hover:scale-110 hover:rounded-none"
               style={{
                 borderRadius: "inherit",
                 pointerEvents: "none",
