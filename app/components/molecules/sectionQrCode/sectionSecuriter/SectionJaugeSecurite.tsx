@@ -88,7 +88,7 @@ function SectionJaugeSecurite() {
         transition={{ duration: 0.7, delay: 0 }}
       >
         <motion.figure
-          className="lg:h-full lg:w-[60vw] 2xl:w-2/3"
+          className="lg:h-full lg:w-[60vw] 2xl:w-2/3 flex justify-end lg:pr-20"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
@@ -101,7 +101,7 @@ function SectionJaugeSecurite() {
             height={700}
             quality={80}
             loading="lazy"
-            className="lg:h-full lg:w-full"
+            className=" lg:h-[450px] lg:w-[580px]"
           />
         </motion.figure>
         <motion.section
