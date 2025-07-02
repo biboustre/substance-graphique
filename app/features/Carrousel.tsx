@@ -1,13 +1,10 @@
-import React, { } from "react";
+import React from "react";
 import Slider, { Settings } from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Image from "next/image";
 import Link from "next/link";
 import TextDuCarrousel from "../components/molecules/carrousel/TextDuCarrousel";
-
-
-
 
 interface ImageData {
   src: string;
@@ -30,8 +27,6 @@ const Carousel: React.FC<CarouselProps> = ({
   className,
   children,
 }) => {
- 
-
   const defaultSettings = {
     dots: true,
     infinite: true,
@@ -43,6 +38,7 @@ const Carousel: React.FC<CarouselProps> = ({
     arrows: false,
     centerMode: true,
     centerPadding: "30%",
+    adaptiveHeight: true,
     // responsive: [
     //   {
     //     breakpoint: 950,
@@ -97,7 +93,6 @@ const Carousel: React.FC<CarouselProps> = ({
               key={index}
               text={text}
               className={`w-full text-center xl:py-10  ${className}`}
-              
             />
           ))}
         {children}
@@ -123,6 +118,12 @@ const Carousel: React.FC<CarouselProps> = ({
           padding-bottom: 50px;
         }
 
+        .slick-slider,
+        .slick-list,
+        .slick-track {
+          transition: height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
         @media (max-width: 600px) {
           .slick-center figure {
             opacity: 1 !important;
@@ -138,6 +139,5 @@ const Carousel: React.FC<CarouselProps> = ({
     </>
   );
 };
-
 
 export default Carousel;
