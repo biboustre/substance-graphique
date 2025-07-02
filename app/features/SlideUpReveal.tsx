@@ -68,7 +68,7 @@
 "use client";
 
 import React, { useEffect } from "react";
-import { motion, useAnimation } from "framer-motion";
+import {  useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import Image from "next/image";
 import TitleMain from "../components/atoms/titles/TitleMain";
@@ -126,15 +126,11 @@ const SlideUpReveal: React.FC<SlideUpRevealProps> = ({
       </figure>
 
       {title && <TitleMain title={title} />}
-      <motion.section
-        initial={{ y: 300, opacity: 0 }}
-        animate={controls}
-        style={{ willChange: "transform" }}
-        transition={{ type: "spring", stiffness: 50, damping: 20 }}
+      <section
         className={`${classNameMain}`}
       >
         {children}
-      </motion.section>
+      </section>
     </section>
   );
 };

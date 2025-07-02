@@ -44,9 +44,6 @@ function Impression() {
       <ReferencesSection />
       <RetourExperiences texts={data.impression.retourExperiencesImprimeri.textes.map((item) => item.text)} />
       <ServiceGraphique />
-      <section className="h-screen bg-slate-600">
-
-      </section>
     </>
   );
 }
