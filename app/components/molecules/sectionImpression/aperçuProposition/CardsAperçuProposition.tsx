@@ -108,10 +108,10 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
         </motion.figure>
 
         <figcaption className="absolute inset-0 flex flex-col items-center justify-center text-center  rounded-md hover:rounded-none md:px-2">
-          <h1 className="text-5xl sm:text-4xl text-white font-bigNoodle uppercase md:text-3xl xl:text-5xl 2xl:mb-5 group-hover:opacity-0 transition-opacity duration-300">
+          <h1 className="text-5xl sm:text-4xl text-white bg-black/60 rounded-xl font-bigNoodle uppercase md:text-3xl xl:text-5xl 2xl:mb-5 group-hover:opacity-0 transition-opacity duration-300">
             {title}
           </h1>
-          <section className="absolute inset-0 flex flex-col items-center justify-center text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/70 rounded-md hover:rounded-none md:px-2">
+          <section className="absolute inset-0 flex flex-col items-center justify-center text-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-md hover:rounded-none md:px-2">
             <p
               className={`text- font-montserrat text-white text-sm sm:text-base sm:px-10  md:text-xs
                xl:text-base 2xl:text-lg

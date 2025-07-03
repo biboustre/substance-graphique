@@ -87,7 +87,7 @@ function BoostezVosScan() {
       className="pb-28 pt-16 text-center flex flex-col gap-10 text-white parallaxe2"
     >
       <motion.h1
-        className="text-4xl md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle"
+        className="text-5xl md:text-[70px] tracking-wider pb-20 text-center font-bigNoodle"
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}

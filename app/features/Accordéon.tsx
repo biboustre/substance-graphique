@@ -24,8 +24,8 @@ const Accordéon: React.FC<AccordionProps> = ({
   subtitle,
   classContainerTitle,
   classSubtitle,
-  index,
-  lastIndex,
+  // index,
+  // lastIndex,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -48,16 +48,17 @@ const Accordéon: React.FC<AccordionProps> = ({
     //     index === lastIndex ? "border-b-2 " : ""
     //   }`}
     // >
-    <section className={`relative h-auto pl- md:pl-0 ${className}`}>
-      <section className="relative flex justify-between h-auto items-center  font-montserrat max-w-[1100px] mx-auto">
-      {/* Bordure top */}
-      <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
-      {/* Bordure bottom seulement pour le dernier */}
-      {index === lastIndex && (
+    <section className={`relative h-auto pl- md:pl-0 ${className} `}>
+      <section className={`relative flex justify-between h-auto items-center  font-montserrat max-w-[1100px] mx-auto `}>
+        {/* Bordure top */}
+        <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
+        {/* Bordure bottom seulement pour le dernier */}
+        {/* {index === lastIndex && (
         <div className="absolute left-0  bottom-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
-      )}
+        )} */}
+        
         <section
-          className={`flex flex-col gap-2 py-10 max-w-[900px] ${classContainerTitle}`}
+          className={`flex flex-col gap-2 py-10 max-w-[900px] ${classContainerTitle} `}
         >
           <h2
             className={`sm:text-start  font-bold max-w-[800px] 2xl:text- 2xl:max-w-[800px] ${classNameTitle}`}
@@ -90,7 +91,7 @@ const Accordéon: React.FC<AccordionProps> = ({
       )} */}
       <div
         ref={contentRef}
-        className="overflow-hidden duration-500 ease-in-out max-w-[1100px]"
+        className="overflow-hidden duration-500 ease-in-out max-w-[1100px] mx-auto"
       >
         <aside className="  text-zinc-300 font-montserrat w- pr-8 sm:pr-0 sm:text-start sm:w-[80%] text-sm sm:text-base md:text-[18px] 2xl:text-[20px] ">
           <p className="pb-6" style={{ lineHeight: 1.1 }}>

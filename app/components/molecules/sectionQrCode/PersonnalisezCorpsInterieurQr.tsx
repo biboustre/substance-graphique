@@ -61,7 +61,7 @@ function PersonnalisezCorpsInterieurQr() {
       style={{ backgroundImage: "url('/images/wave ok.webp')" }}
     >
       <motion.h1
-        className="text-[25px] pb-20 font-bold md:text-4xl 2xl:text-[50px] text-white text-center font-montserrat"
+        className="text-3xl pb-20 font-bold md:text-4xl 2xl:text-[50px] text-white text-center font-montserrat"
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
@@ -70,14 +70,14 @@ function PersonnalisezCorpsInterieurQr() {
         {datas.qrCode.personnalisezQrCodes.title}
       </motion.h1>
       <motion.section
-        className="flex flex-col items-center justify-center gap-2 md:gap-5 md:flex-row"
+        className="flex flex-col items-center justify-center gap-2 md:gap-10 md:flex-row"
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.7, delay: 0.2 }}
       >
         {datas.qrCode.personnalisezQrCodes.images.map((image, index) => (
-          <figure key={index} className="relative hover:scale-125 duration-300 ease-in-out">
+          <figure key={index} className={`relative hover:scale-125 duration-300 ease-in-out ${index === 0 || index === 4 ? "hidden md:block" : ""}`}>
             <Image
               src={image.src}
               alt={image.alt}
@@ -94,7 +94,7 @@ function PersonnalisezCorpsInterieurQr() {
               height={image.desktopSize.height}
               quality={80}
               loading="lazy"
-              className="hidden md:block"
+              className={`hidden md:block ${index === 0 ? "md:mb-8 xl:mb-14" : ""}`}
             />
           </figure>
         ))}

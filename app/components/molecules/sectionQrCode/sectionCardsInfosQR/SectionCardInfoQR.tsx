@@ -35,6 +35,7 @@ const SectionCardInfoQR: React.FC = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.3 }}
+            className="flex flex-col items-center justify-center"
           >
             <CardInfoQR
               iconSrc={card.iconSrc}

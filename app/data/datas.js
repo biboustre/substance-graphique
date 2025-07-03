@@ -456,13 +456,13 @@ const dataTextes = {
           ],
         },
         {
-          title: "Brochures",
+          title: "Etiquettes / stickers",
           text: "La brochure est un outil essentiel pour informer vos clients sur votre entreprise tout en renforçant votre image de marque. En optant pour un papier premium, une impression de qualité professionnelle et un design attrayant, vous valorisez considérablement votre offre. Nous pouvons facilement concevoir et imprimer votre brochure dans divers formats et types de reliure en utilisant des gabarits adaptés.",
           src: "/images/imprimerie/impress-stickers.webp",
           alt: "Stickers",
         },
         {
-          title: "etiquettes / stickers",
+          title: "Brochures",
           text: "Les étiquettes en plastique constituent une solution parfaite pour personnaliser vos produits avec des adhésifs robustes et durables. Disponibles en trois supports, elles sont recouvertes d'un vernis brillant qui protège efficacement contre les rayures et les rayons UV, les rendant idéales pour une utilisation en extérieur.",
           src: "/images/imprimerie/brochure.webp",
           alt: "Brochure",
@@ -475,7 +475,7 @@ const dataTextes = {
           ],
         },
         {
-          title: "Emballages",
+          title: "Adhésifs grands formats",
           text: "Envoyez vos marchandises dans un conditionnement personnalisé avec le logo de votre entreprise grâce aux options d'emballages de vente et cartons d'expédition, chaque emballage individuel devient un support publicitaire original, transformant votre envoi en une opportunité de promotion créative. Nous imprimons pour vous :",
           src: "/images/imprimerie/adhesifs.webp",
           alt: "Adhésifs",
@@ -489,7 +489,7 @@ const dataTextes = {
           ],
         },
         {
-          title: "Adhésifs grands formats",
+          title: "Emballages",
           text: "Parfaits pour revêtir toutes les surfaces lisses, courbes ou irrégulières, des véhicules aux vitrines, en passant par les sols et les murs. Haute qualité d'impression et longue durée de vie en extérieur.",
           src: "/images/imprimerie/impress-packaging.webp",
           alt: "Packaging",
@@ -884,7 +884,7 @@ const dataTextes = {
           src: "/images/QR/int5.webp",
           alt: "qr code",
           size: { width: 150, height: 150 },
-          desktopSize: { width: 150, height: 150 },
+          desktopSize: { width: 280, height: 150 },
         },
         {
           src: "/images/QR/int3.webp",

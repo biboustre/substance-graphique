@@ -19,7 +19,7 @@ function Marketing() {
           className="space-y-2 text-center"
         >
           <motion.h1
-            className="font-montserrat font-bold text-2xl sm:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"
+            className="font-montserrat font-bold text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"
             variants={{
               hidden: { opacity: 0, y: 80 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0 } },

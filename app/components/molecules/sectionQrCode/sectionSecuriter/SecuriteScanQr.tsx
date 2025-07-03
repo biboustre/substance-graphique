@@ -73,7 +73,7 @@ function SecuriteScanQr() {
     >
       <section className="pt-20 px-3">
         <motion.h1
-          className="text-[25px] font-bold md:text-4xl font-montserrat text-center max-w-[1000px] mx-auto 2xl:text-[50px] 2xl:max-w-[1400px]"
+          className="text-3xl font-bold md:text-4xl font-montserrat text-center max-w-[1000px] mx-auto 2xl:text-[50px] 2xl:max-w-[1400px]"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}

@@ -57,7 +57,7 @@ function QrCodesFormeUnique() {
     >
       <section className="py-28 text-white text-center flex flex-col gap-20">
         <motion.h1
-          className="text-[25px] font-bold md:text-4xl font-montserrat 2xl:text-[50px]"
+          className="text-3xl font-bold md:text-4xl font-montserrat 2xl:text-[50px]"
           initial={{ opacity: 0, y: 80 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}

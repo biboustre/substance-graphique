@@ -14,7 +14,7 @@ function QrCodesOptimiserFiable() {
       <section className="max-w- mx-auto flex flex-col items-center justify-center font-montserrat">
         <section className="flex flex-col gap-8">
           <motion.h1
-            className="text-[25px] text-center text-white font-bold px-1 md:text-4xl 2xl:text-[50px]"
+            className="text-3xl text-center text-white font-bold px-1 md:text-4xl 2xl:text-[50px]"
             initial={{ opacity: 0, y: 80 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}

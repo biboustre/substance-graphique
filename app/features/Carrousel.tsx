@@ -34,12 +34,12 @@ const Carousel: React.FC<CarouselProps> = ({
     slidesToShow: 1,
     slidesToScroll: 1,
     // autoplay: true,
-    autoplaySpeed: 2000,
+    // autoplaySpeed: 2000,
     arrows: false,
     centerMode: true,
     centerPadding: "30%",
     adaptiveHeight: true,
-    touchThreshold: 30,
+    touchThreshold: 60,
     // responsive: [
     //   {
     //     breakpoint: 950,
