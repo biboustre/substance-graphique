@@ -251,7 +251,6 @@ const Skillz = () => {
   const [scrollPosition, setScrollPosition] = useState(0);
   const [scrollWidth, setScrollWidth] = useState(1);
   const scrollPositionTextDefilant = useMotionValue(0);
- 
 
   // MotionValue pour le scroll horizontal
   const scrollX = useMotionValue(0);
@@ -346,95 +345,91 @@ const Skillz = () => {
   ];
 
   return (
-    <section className="relative h-screen">
-     
-        {/* image de fond */}
-        <Image
-          src={datas.aptitudes.skillz.bgSrc}
-          alt={datas.aptitudes.skillz.alt}
-          fill
-          className="object-cover -z-10"
-          loading="lazy"
-          quality={80}
-        />
+    <section className="relative h-screen overflow-y-hidden overflow-x-hidden">
+      {/* image de fond */}
+      <Image
+        src={datas.aptitudes.skillz.bgSrc}
+        alt={datas.aptitudes.skillz.alt}
+        fill
+        className="object-cover -z-10"
+        loading="lazy"
+        quality={80}
+      />
 
-        {/* section avec titre et texte */}
+      {/* section avec titre et texte */}
+      <section
+        ref={scrollContainerRef}
+        className="h-screen pt-40 flex overflow-y-hidden items-center hide-scrollbar w-auto"
+        style={{ transition: "0.5s ease-out" }}
+      >
         <section
-          ref={scrollContainerRef}
-          className="h-screen pt-40 flex overflow-y-hidden items-center hide-scrollbar w-auto"
-          style={{ transition: "0.5s ease-out" }}
+          className="text-white uppercase pl-5 lg:pl-14 h-full mr-40"
+          ref={sectionRef}
         >
-          <section
-            className="text-white uppercase pl-5 lg:pl-14 h-full mr-40"
-            ref={sectionRef}
+          {/*SECTION avec titre et sous-titre */}
+          <section className="pt-20">
+            <h1 className="text-6xl lg:text-[100px] font-bold leading-none tracking-wider">
+              {datas.aptitudes.skillz.title}
+            </h1>
+            <h2 className="text-2xl lg:text-[40px] font-extralight max-w-[550px] leading-none tracking-wider pt-8">
+              {datas.aptitudes.skillz.subtitle}
+            </h2>
+          </section>
+          {/*SECTION texte défilant en arrière-plan */}
+          <motion.h3
+            className="absolute top-44 left-44 w-full -z-10 tracking-wide uppercase opacity-60 whitespace-nowrap text-[300px] md:text-[400px] md:top-20 md:left-56 lg:left-[440px] xl:text-[500px] xl:top-0 2xl:top-52 2xl:text-[600px]"
+            style={{
+              x: xTransform,
+            }}
           >
-            {/*SECTION avec titre et sous-titre */}
-            <section className="pt-20">
-              <h1 className="text-6xl lg:text-[100px] font-bold leading-none tracking-wider">
-                {datas.aptitudes.skillz.title}
-              </h1>
-              <h2 className="text-2xl lg:text-[40px] font-extralight max-w-[550px] leading-none tracking-wider pt-8">
-                {datas.aptitudes.skillz.subtitle}
-              </h2>
-            </section>
-            {/*SECTION texte défilant en arrière-plan */}
-            <motion.h3
-              className="absolute top-44 left-44 w-full -z-10 tracking-wide uppercase opacity-60 whitespace-nowrap text-[300px] md:text-[400px] md:top-20 md:left-56 lg:left-[440px] xl:text-[500px] xl:top-0 2xl:top-52 2xl:text-[600px]"
+            <span
+              className="font-bigNoodle text-transparent stroke-white"
               style={{
-                x: xTransform,
+                WebkitTextStroke: "2px #581c87",
               }}
             >
-              <span
-                className="font-bigNoodle text-transparent stroke-white"
-                style={{
-                  WebkitTextStroke: "2px #581c87",
-                }}
-              >
-                {datas.aptitudes.skillz.grosText}
-              </span>
-            </motion.h3>
-          </section>
-          {/* section contenant les cartes */}
-          <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-">
-            {datas.aptitudes.cardsSkills.map((card, index) => (
-              <CardsSkills
-                key={index}
-                bgSrc={card.src}
-                title={card.title}
-                number={card.number}
-                scrollPosition={scrollPosition}
-              />
-            ))}
-          </section>
-          {/* Section avec textes qui glissent au scroll horizontal */}
-          <section
-            ref={section2Ref}
-            className="relative md:w-[120vw] h-screen flex items-center justify-center md:justify-start flex-shrink-0 flex-col pt-[12%]"
-          >
-            {TEXTS.map((text, i) => (
-              <motion.h3
-                key={i}
-                style={{
-                  x: xTransforms[i],
-                  position: "relative",
-                  lineHeight: 0.8,
-                }}
-                className="text-white uppercase
-                 text-4xl md:text-[120px] 2xl:text-[200px] text-center font-bold w-full font-montserrat"
-              >
-                {text}
-              </motion.h3>
-            ))}
-          </section>
-          <LiberezPotentielProjet
-            bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
-            classContent="w-[100vw] ml-64 mr-64"
-          />
-          <Footer
-            className="-rotate-90 fixed mr-32"
-            classNameTexts="w-[400px]"
-          />
+              {datas.aptitudes.skillz.grosText}
+            </span>
+          </motion.h3>
         </section>
+        {/* section contenant les cartes */}
+        <section className="flex pb-32 gap-20 md:gap-28 lg:gap-52 mr-">
+          {datas.aptitudes.cardsSkills.map((card, index) => (
+            <CardsSkills
+              key={index}
+              bgSrc={card.src}
+              title={card.title}
+              number={card.number}
+              scrollPosition={scrollPosition}
+            />
+          ))}
+        </section>
+        {/* Section avec textes qui glissent au scroll horizontal */}
+        <section
+          ref={section2Ref}
+          className="relative md:w-[120vw] h-screen flex items-center justify-center md:justify-start flex-shrink-0 flex-col pt-[12%] 2xl:w-[120vw]"
+        >
+          {TEXTS.map((text, i) => (
+            <motion.h3
+              key={i}
+              style={{
+                x: xTransforms[i],
+                position: "relative",
+                lineHeight: 0.8,
+              }}
+              className="text-white uppercase
+                 text-4xl md:text-[70px] xl:text-[120px] 2xl:text-[130px] text-center font-bold w-full font-montserrat"
+            >
+              {text}
+            </motion.h3>
+          ))}
+        </section>
+        <LiberezPotentielProjet
+          bgSrc={datas.qrCode.liberezPotentielProjet.bgSrc}
+          classContent="w-[100vw] mr-48 ml-16 lg:ml-64 lg:mr-64 2xl:ml-0"
+        />
+        <Footer className="-rotate-90 fixed mr-32" classNameTexts="w-[400px]" />
+      </section>
     </section>
   );
 };

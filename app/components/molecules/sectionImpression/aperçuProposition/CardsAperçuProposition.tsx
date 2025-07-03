@@ -36,7 +36,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
       case 2:
       case 5:
         const isEven = [1, 2, 5].indexOf(index) % 2 === 0;
-        return `h-[450px] w-full md:h-[28vw] md:w-[38vw] lg:w-[30vw] lg:h-[20vw] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
+        return `h-[450px] w-full md:h-[31vw] md:w-[38vw] lg:w-[30vw] lg:h-[20vw] 2xl:w-[32vw] max-w-[857px] max-h-[614px] ${
           isEven ? "ml-auto" : "mr-auto"
         }`;
       // return "h-[350px] w-full md:h-[18vw] md:w-[33vw]  max-w-[757px] max-h-[614px]";
@@ -124,7 +124,7 @@ const CardsAperçuProposition: React.FC<CardsAperçuPropositionProps> = ({
                 {list.map((item, i) => (
                   <li
                     key={i}
-                    className="flex items-center text-white text-left"
+                    className="flex items-center text-white text-left font-montserrat"
                   >
                     <span className="inline-block w-2 h-2 bg-white rounded-full mr-3"></span>
                     {item}
