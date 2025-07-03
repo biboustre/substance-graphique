@@ -6,7 +6,7 @@ import ClientFooter from "./layout/footer/ClientFooter";
 import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
 import PageTransition from "./features/PageTransition";
-// import GlobalLoading from "./components/molecules/loading/GlobalLoading";
+import GlobalLoading from "./components/molecules/loading/GlobalLoading";
 // import SmoothScroll from "./features/SmoothScroll";
 // import localFont from "next/font/local";
 
@@ -30,7 +30,7 @@ export default function RootLayout({
     <html lang="fr">
       <body className="h-auto bg-black relative">
         {" "}
-        {/* <GlobalLoading> */}
+        <GlobalLoading>
         <CursorProvider>
           <Header />
           <PageTransition>
@@ -43,7 +43,7 @@ export default function RootLayout({
           <ScrollToTopButton />
           <CursorCircle />
         </CursorProvider>
-        {/* </GlobalLoading> */}
+        </GlobalLoading>
       </body>
     </html>
   );
