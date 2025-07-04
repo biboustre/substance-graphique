@@ -7,6 +7,8 @@ import ScrollToTopButton from "./features/ScrollToTopBtn";
 import { CursorProvider } from "./contexts/CursorContext";
 import PageTransition from "./features/PageTransition";
 import GlobalLoading from "./components/molecules/loading/GlobalLoading";
+// import { TransitionProvider } from "./contexts/TransitionContext";
+
 // import SmoothScroll from "./features/SmoothScroll";
 // import localFont from "next/font/local";
 
@@ -30,20 +32,22 @@ export default function RootLayout({
     <html lang="fr">
       <body className="h-auto bg-black/95 relative">
         {" "}
-        <GlobalLoading>
-          <CursorProvider>
-            <Header />
-            <PageTransition>
-              <main className={`overflow-x-hidden page-transition`}>
-                {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
-                {children}
-              </main>
-            </PageTransition>
-            <ClientFooter />
-            <ScrollToTopButton />
-            <CursorCircle />
-          </CursorProvider>
-        </GlobalLoading>
+        {/* <TransitionProvider> */}
+          <GlobalLoading>
+            <CursorProvider>
+              <Header />
+              <PageTransition>
+                <main className={`overflow-x-hidden page-transition`}>
+                  {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
+                  {children}
+                </main>
+              </PageTransition>
+              <ClientFooter />
+              <ScrollToTopButton />
+              <CursorCircle />
+            </CursorProvider>
+          </GlobalLoading>
+        {/* </TransitionProvider> */}
       </body>
     </html>
   );

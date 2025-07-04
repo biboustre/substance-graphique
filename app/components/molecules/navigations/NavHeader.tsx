@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+// On n'utilise plus Link pour contrôler la navigation
 import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
 import datas from "@/app/data/datas";
+import { useRouter } from "next/navigation";
 
 interface NavHeaderProps {
   isOpen: boolean;
@@ -16,6 +17,8 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   const [isClosing, setIsClosing] = useState(false);
   const [showLinks, setShowLinks] = useState(false);
   const [showCloseBtn, setShowCloseBtn] = useState(true);
+
+  const router = useRouter();
 
   // Désactive le scroll vertical quand le menu est ouvert
   useEffect(() => {
@@ -39,6 +42,17 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
       setShowCloseBtn(false);
     }
   }, [isOpen]);
+
+  // Quand on clique sur un lien, on lance l'animation et on affiche le loader immédiatement
+  const handleLinkClick = (href: string) => (e: React.MouseEvent) => {
+    e.preventDefault();
+    setShowCloseBtn(false);
+    setIsClosing(true);
+    setHoveredLink(null);
+    // Affiche le loader immédiatement via navigation (pathname change)
+    router.push(href);
+    // Le menu se fermera naturellement après l'animation (si besoin)
+  };
 
   const handleCloseMenu = () => {
     setShowCloseBtn(false); // Masque la croix immédiatement avec animation
@@ -114,9 +128,9 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                 onMouseEnter={() => setHoveredLink(link.number)}
                 onMouseLeave={() => setHoveredLink(null)}
               >
-                <Link
+                <a
                   href={link.href}
-                  onClick={handleCloseMenu}
+                  onClick={handleLinkClick(link.href)}
                   className="flex items-center"
                 >
                   <span className="text-2xl transform -translate-y-1/2 text-zinc-600">
@@ -125,7 +139,7 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                   <span className="ml-6 text-center text-4xl sm:text-5xl 2xl:text-7xl">
                     {link.text}
                   </span>
-                </Link>
+                </a>
               </motion.li>
             ))}
         </AnimatePresence>

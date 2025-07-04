@@ -48,7 +48,7 @@ export default function GlobalLoading({
     const timer = setTimeout(() => {
       setShowCurtain(false);
       setShowContent(true);
-    }, 1200);
+    }, 2000);
 
     return () => clearTimeout(timer);
   }, [pathname]);
