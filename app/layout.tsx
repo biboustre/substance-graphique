@@ -28,21 +28,21 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className="h-auto bg-black relative">
+      <body className="h-auto bg-black/95 relative">
         {" "}
         <GlobalLoading>
-        <CursorProvider>
-          <Header />
-          <PageTransition>
-            <main className={`overflow-x-hidden page-transition`}>
-              {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
-              {children}
-            </main>
-          </PageTransition>
-          <ClientFooter />
-          <ScrollToTopButton />
-          <CursorCircle />
-        </CursorProvider>
+          <CursorProvider>
+            <Header />
+            <PageTransition>
+              <main className={`overflow-x-hidden page-transition`}>
+                {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
+                {children}
+              </main>
+            </PageTransition>
+            <ClientFooter />
+            <ScrollToTopButton />
+            <CursorCircle />
+          </CursorProvider>
         </GlobalLoading>
       </body>
     </html>
