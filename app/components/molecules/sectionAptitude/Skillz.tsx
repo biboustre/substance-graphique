@@ -407,7 +407,7 @@ const Skillz = () => {
         {/* Section avec textes qui glissent au scroll horizontal */}
         <section
           ref={section2Ref}
-          className="relative md:w-[120vw] h-screen flex items-center justify-center md:justify-start flex-shrink-0 flex-col pt-[12%] 2xl:w-[120vw]"
+          className="relative md:w-[] h-screen flex items-center justify-center pb-40  flex-shrink-0 flex-col 2xl:w-[120vw]"
         >
           {TEXTS.map((text, i) => (
             <motion.h3
@@ -418,7 +418,7 @@ const Skillz = () => {
                 lineHeight: 0.8,
               }}
               className="text-white uppercase
-                 text-4xl md:text-[70px] xl:text-[120px] 2xl:text-[130px] text-center font-bold w-full font-montserrat"
+                 text-8xl md:text-[120px] xl:text-[140px] 2xl:text-[170px] text-center font-bold w-full font-montserrat"
             >
               {text}
             </motion.h3>
