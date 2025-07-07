@@ -17,15 +17,15 @@ import BannerNative from "./components/molecules/sectionsNative/Baniere-nativ-2"
 
 const getClassNames = (index: number) => {
   return {
-    classNameImg: index === 1 ? "w-[60%]" : index === 4 ? "rotate- " : "",
+    classNameImg: index === 1 ? "w-[60%]" : index === 4 ? "rotate-45 " : "",
     classNameContainerFigure:
       index === 3
         ? "h-full items-end"
         : index === 4
-        ? "h-full items-end"
+        ? "h-full items-end -mb-36 sm:-mb-52 md:-mb-0 md:mt-56 2xl:-mb-72"
         : "",
     
-    classNameContainertxtImg: index === 3 ? "md:h-full" : index === 0 || index === 1 || index === 5 ? "pb-10 md:pb-0" : "",
+    classNameContainertxtImg: index === 3 || index === 4 ? "md:h-full" : index === 0 || index === 1 || index === 5 ? "pb-10 md:pb-0" : "",
     classNameContainerText: index === 4 ? "" : "",
     // className: index === 4 ? "h-[90vh]" : "",
   };

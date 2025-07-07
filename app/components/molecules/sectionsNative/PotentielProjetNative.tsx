@@ -161,7 +161,7 @@ function PotentielProjetNative({
             loading="lazy"
             width={1000}
             height={1000}
-            className="h-[250px] absolute -bottom-[570px] w-[350px] lg:h-[400px] lg:w-[580px] object-cover"
+            className="h-[250px] absolute -bottom-[400px] sm:-bottom-[500px] md:-bottom-[550px] lg:-bottom-[570px] w-[350px] md:h-[400px] md:w-[580px] object-cover"
           />
         </figure>
       </section>
