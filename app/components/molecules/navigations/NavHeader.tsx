@@ -6,6 +6,7 @@ import Btn from "../../atoms/buttons/Btn";
 import { motion, AnimatePresence } from "framer-motion";
 import datas from "@/app/data/datas";
 import { useRouter } from "next/navigation";
+// import { useTransition } from "@/app/contexts/TransitionContext";
 
 interface NavHeaderProps {
   isOpen: boolean;
@@ -44,15 +45,29 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
   }, [isOpen]);
 
   // Quand on clique sur un lien, on lance l'animation et on affiche le loader immédiatement
+  // const handleLinkClick = (href: string) => (e: React.MouseEvent) => {
+  //   e.preventDefault();
+  //   setShowCloseBtn(false);
+  //   setIsClosing(true);
+  //   setHoveredLink(null);
+  //   // Affiche le loader immédiatement via navigation (pathname change)
+  //   router.push(href);
+  //   // Le menu se fermera naturellement après l'animation (si besoin)
+  // };
+
   const handleLinkClick = (href: string) => (e: React.MouseEvent) => {
     e.preventDefault();
     setShowCloseBtn(false);
     setIsClosing(true);
     setHoveredLink(null);
-    // Affiche le loader immédiatement via navigation (pathname change)
-    router.push(href);
-    // Le menu se fermera naturellement après l'animation (si besoin)
+    // Attend la fin de l'animation avant de naviguer (et donc de déclencher le loader)
+    setTimeout(() => {
+      router.push(href);
+      // Le menu se fermera naturellement après l'animation (si besoin)
+    }, 700); // 1500ms = durée de l'animation de disparition des liens
   };
+
+
 
   const handleCloseMenu = () => {
     setShowCloseBtn(false); // Masque la croix immédiatement avec animation

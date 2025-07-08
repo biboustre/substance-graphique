@@ -77,7 +77,7 @@ function LiberezPotentielProjet({
       }}
     >
       <motion.section
-        ref={sectionRef}
+        // ref={sectionRef}
         initial={
           isAptitudePage ? { x: 100 } : { y: 100 }
         }

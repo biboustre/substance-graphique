@@ -35,9 +35,8 @@ function PortfolioEchantillions() {
 
       <section className="relative grid grid-cols-1 gap-y-14 md:gap-y-36 px-4 py-20 md:px-10 lg:px-32 xl:px-48 max-w-[1500px] 2xl:max-w-[1900px] mx-auto">
         {data.echantillions.contentCards.map((card, index) => (
-          <>
+          <React.Fragment key={index}>
             <CardsPortfolioEchantillion
-              key={index}
               src={card.src}
               alt={card.alt}
               title={card.title}
@@ -53,7 +52,7 @@ function PortfolioEchantillions() {
                 </h2>
               )}
             </figcaption>
-          </>
+          </React.Fragment>
         ))}
       </section>
     </section>
