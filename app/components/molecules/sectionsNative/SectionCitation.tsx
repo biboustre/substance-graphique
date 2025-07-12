@@ -106,6 +106,7 @@ interface SectionCitationProps {
   classNameMain?: string;
   classNameSection?: string;
   style?: object;
+  srcMobile?: string; // Ajout de la prop srcMobile
 }
 
 const anim = {
@@ -124,6 +125,7 @@ function SectionCitation({
   classNameMain,
   classNameSection,
   style,
+  srcMobile
 }: SectionCitationProps) {
   return (
     <section className="relative parallaxe2" style={style}>
@@ -131,6 +133,7 @@ function SectionCitation({
       <SlideUpReveal
         className={`${classNameMain} z-20 relative parallaxe2`}
         src={src}
+        srcMobile={srcMobile} 
       >
         <section
           className={`${classNameSection} relative h-auto py-20 px-2 flex flex-col items-center justify-center gap-8 text-center tracking-wider lg:gap-10`}

@@ -14,7 +14,15 @@ function ServiceGraphique() {
           fill
           quality={80}
           loading="lazy"
-          className="object-cover"
+          className="hidden object-cover md:block"
+        />
+        <Image
+          src={data.impression.serviceGraphique.srcMobile}
+          alt="Service Graphique"
+          fill
+          quality={80}
+          loading="lazy"
+          className="object-cover md:hidden"
         />
       </figure>
       <SectionCitation
