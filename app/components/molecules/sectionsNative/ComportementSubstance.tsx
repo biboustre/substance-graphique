@@ -51,7 +51,7 @@ const ComportementSubstance: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.18 }}
           >
             <SubtitleMain
-              className="text-center text-xl tracking-wider lg:text-2xl font-montserrat font-semibold"
+              className="text-center text-[25px] md:tracking-wider lg:text-2xl font-montserrat font-bold"
               subtitle="Du concept à la création, nous maîtrisons la formule"
             />
           </motion.div>
