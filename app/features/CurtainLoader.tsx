@@ -34,6 +34,7 @@
 "use client";
 import { motion, AnimatePresence } from "framer-motion";
 import Loading from "@/app/components/molecules/loading/loading";
+import { useEffect, useState } from "react";
 
 export default function CurtainLoader({
   show,
@@ -42,23 +43,36 @@ export default function CurtainLoader({
   show: boolean;
   onClose?: () => void;
 }) {
+  const [showLoading, setShowLoading] = useState(false);
+
+  useEffect(() => {
+    let timeout: NodeJS.Timeout;
+    if (show) {
+      timeout = setTimeout(() => setShowLoading(true), 600); // délai en ms
+    } else {
+      setShowLoading(false);
+    }
+    return () => clearTimeout(timeout);
+  }, [show]);
+
   return (
     <AnimatePresence>
       {show && (
-        <motion.div
-          key="curtain"
-          initial={{ y: "100%", scaleY: 1, opacity: 1 }}
-          animate={{ y: 0, scaleY: 1, opacity: 1 }}
-          exit={{ y: "-100%", scaleY: 0.7, opacity: 0 }}
-          transition={{ duration: 0.7, ease: [0.77, 0, 0.175, 1] }}
-          className="fixed left-0 bottom-0 w-full h-screen bg-black/20 z-[9999] flex items-end justify-center"
-          style={{ overflow: "hidden" }}
-          onAnimationComplete={(def) => {
-            if (def === "exit" && onClose) onClose();
-          }}
-        >
-          <Loading />
-        </motion.div>
+        <section>
+          <motion.div
+            key="curtain"
+            initial={{ y: "100%", scaleY: 1, opacity: 1 }}
+            animate={{ y: 0, scaleY: 1, opacity: 1 }}
+            exit={{ y: "-100%", scaleY: 0.7, opacity: 0 }}
+            transition={{ duration: 0.7, ease: [0.77, 0, 0.175, 1] }}
+            className="fixed left-0 bottom-0 w-full h-screen bg-black/20 z-[9999] flex items-end justify-center"
+            style={{ overflow: "hidden" }}
+            onAnimationComplete={(def) => {
+              if (def === "exit" && onClose) onClose();
+            }}
+          ></motion.div>
+          {showLoading && <Loading />}
+        </section>
       )}
     </AnimatePresence>
   );
