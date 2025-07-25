@@ -26,7 +26,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
       <hr className="w-full border-t-2 border-white" />
       <SubtitleMain
         subtitle={subtitle}
-        className="text-center md:text-start md:text-xl lg:text-[25px] 2xl:text-[30px] tracking-wide font-semibold font-montserrat"
+        className="text-center md:text-start md:text-xl lg:text-[25px] 2xl:text-[30px] lg:tracking-wide font-bold font-montserrat"
       />
       <TextWithLineBreaks
         className="text-center font-montserrat px-1 md:px-0 md:text-start mt-4 text-[17px] sm:text-[16px] lg:text-[17px] 2xl:text-[22px]"

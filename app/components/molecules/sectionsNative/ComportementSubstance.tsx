@@ -60,7 +60,7 @@ const ComportementSubstance: React.FC = () => {
           className="flex flex-col items-center h-auto relative"
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.5 }}
+          viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, delay: 0.32 }}
         >
           <Image
@@ -83,7 +83,7 @@ const ComportementSubstance: React.FC = () => {
           />
           <motion.figcaption
             ref={ref}
-            className="absolute bottom-5 md:bottom-14 w-full sm:flex text-white justify-between text-center md:gap-20 mt-4 md:mr-12 text-2xl px-14 uppercase tracking-widest font-bigNoodle"
+            className="absolute bottom-5 md:bottom-12 w-full sm:flex text-white justify-between text-center md:gap-20 mt-4 md:mr-12 text-2xl px-14 uppercase tracking-widest font-bigNoodle"
           >
             {texts.map((text, index) => (
               <motion.p

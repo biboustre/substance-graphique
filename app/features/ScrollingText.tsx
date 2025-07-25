@@ -47,7 +47,7 @@ const ScrollingText: React.FC<ScrollingTextProps> = ({
         {Array.from({ length: repeatCount }).map((_, index) => (
           <span
             key={index}
-            className="font-bigNoodle mr-10 h-full text-transparent stroke-white"
+            className="font-bigNoodle mr-4 lg:mr-10 h-full text-transparent stroke-white"
             style={{
               WebkitTextStroke: "2px white",
             }}

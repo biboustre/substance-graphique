@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import React, { useRef } from "react";
 import BannerMain from "../components/molecules/banner/BannerMain";
@@ -10,9 +10,12 @@ import { motion, useInView } from "framer-motion";
 function Contact() {
   const { title, bgSrc, bgSrcMobile } = dataTextes.contact.banner;
 
-    // Ref et animation pour ScrollingText
+  // Ref et animation pour ScrollingText
   const scrollingRef = useRef<HTMLDivElement>(null);
-  const inViewScrolling = useInView(scrollingRef, { once: true, margin: "-20% 0px" });
+  const inViewScrolling = useInView(scrollingRef, {
+    once: true,
+    margin: "-20% 0px",
+  });
 
   return (
     <>
@@ -31,7 +34,10 @@ function Contact() {
         animate={inViewScrolling ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
       >
-        <ScrollingText text=" - le laboratoire créatif substance graphique" className="bg-black" />
+        <ScrollingText
+          text="- le laboratoire créatif substance graphique"
+          className="bg-black"
+        />
       </motion.div>
     </>
   );

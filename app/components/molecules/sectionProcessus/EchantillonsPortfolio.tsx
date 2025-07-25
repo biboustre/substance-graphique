@@ -26,7 +26,7 @@ function EchantillonsPortfolio() {
         </p>
         <Btn
           href="/echantillions"
-          className="px-4 pb-3 pt-2 border-2 text-center text-white text-2xl font-montserra tracking-wider font-semibold rounded-full  hover:bg-white hover:text-black"
+          className="px-4 pb-3 pt-2 border-2 text-center text-white text-2xl font-montserra tracking-wider font-bold rounded-full  hover:bg-white hover:text-black"
         >
           Analyser
         </Btn>
