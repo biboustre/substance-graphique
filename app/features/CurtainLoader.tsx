@@ -36,13 +36,12 @@ import { motion, AnimatePresence } from "framer-motion";
 import Loading from "@/app/components/molecules/loading/loading";
 import { useEffect, useState } from "react";
 
-export default function CurtainLoader({
-  show,
-  onClose,
-}: {
+interface CurtainLoaderProps {
   show: boolean;
   onClose?: () => void;
-}) {
+}
+
+export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
   const [showLoading, setShowLoading] = useState(false);
 
   useEffect(() => {

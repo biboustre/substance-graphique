@@ -1,5 +1,3 @@
-
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -19,13 +17,18 @@ export default function GlobalLoading({
     setShowCurtain(true);
     setShowContent(false);
 
-    // Durée d'affichage du loader (ajuste si besoin)
-    const timer = setTimeout(() => {
+    // Le rideau disparaît 300ms avant le contenu
+    const curtainTimer = setTimeout(() => {
       setShowCurtain(false);
+    }, 1950);
+    const contentTimer = setTimeout(() => {
       setShowContent(true);
     }, 2000);
 
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(curtainTimer);
+      clearTimeout(contentTimer);
+    };
   }, [pathname]);
 
   return (
