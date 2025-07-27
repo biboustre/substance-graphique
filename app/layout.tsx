@@ -37,7 +37,7 @@ export default function RootLayout({
           <CursorProvider>
             <Header />
             <PageTransition>
-              <main className={`overflow-x-hidden page-transition`}>
+              <main className={`overflow-x-hidden page-transition bg-black`}>
                 {/* <CursorCircle />  a tester pour que le curseur soit derriere le textdefilant*/}
                 {children}
               </main>

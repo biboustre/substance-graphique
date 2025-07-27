@@ -4,7 +4,7 @@ import Image from "next/image";
 import React, { useRef, useState, useEffect } from "react";
 // import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
 import Btn from "../../atoms/buttons/Btn";
-import {motion} from "framer-motion";
+import { motion } from "framer-motion";
 
 interface PotentielProjetNativeProps {
   text: string;
@@ -29,23 +29,6 @@ function PotentielProjetNative({
 
   // Gestionnaire de défilement pour ajuster la position de l'image d'arrière-plan
   useEffect(() => {
-    // const handleScroll = () => {
-    //   if (sectionRef.current) {
-    //     const rect = sectionRef.current.getBoundingClientRect(); // Récupère la position de la section par rapport au viewport
-    //     const windowHeight = window.innerHeight; // Hauteur de la fenêtre visible
-
-    //     // Si la section est visible dans la fenêtre
-    //     if (rect.top < windowHeight && rect.bottom > 0) {
-    //       const progress =
-    //         1 - Math.min(Math.max(rect.top / windowHeight, 0), 1); // Calcule la progression de la section dans le viewport (entre 0 et 1)
-    //       setTranslateY((1 - progress) * 30); // Ajuste la position verticale de l'image en fonction de la progression
-
-    //       // Parallax pour la boule de peinture (ajuste le facteur pour l'effet)
-    //       setBouleY((1 - progress) * 100); // 100 = amplitude, ajuste selon besoin
-    //     }
-    //   }
-    // };
-
     const handleScroll = () => {
       if (sectionRef.current) {
         const rect = sectionRef.current.getBoundingClientRect();
@@ -54,7 +37,10 @@ function PotentielProjetNative({
         // Progression de la section dans le viewport (0 = en bas, 1 = en haut)
         const progress = 1 - Math.min(Math.max(rect.top / windowHeight, 0), 1);
 
-        setTranslateY((1 - progress) * 30);
+        // Détection de la largeur d'écran pour appliquer le bon facteur
+        const is2xlOrAbove = window.innerWidth >= 1736; 
+        const factor = is2xlOrAbove ? 10 : 30;
+        setTranslateY((1 - progress) * factor);
 
         // La boule commence à 90% de visibilité
         if (progress > 0.1) {
@@ -67,8 +53,11 @@ function PotentielProjetNative({
     };
 
     window.addEventListener("scroll", handleScroll); // Ajoute un écouteur pour détecter le défilement
+    window.addEventListener("resize", handleScroll); // Pour réagir au resize
+    handleScroll(); // Appel initial pour la bonne valeur au chargement
     return () => {
       window.removeEventListener("scroll", handleScroll); // Nettoie l'écouteur lors du démontage du composant
+      window.removeEventListener("resize", handleScroll);
     };
   }, []);
 
@@ -109,7 +98,7 @@ function PotentielProjetNative({
             fill
             quality={100}
             loading="lazy"
-            className=" object-cover scale-125"
+            className=" object-cover scale-125 "
           />
         </figure>
       )}
