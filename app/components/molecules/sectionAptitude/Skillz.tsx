@@ -351,7 +351,7 @@ const Skillz = () => {
         src={datas.aptitudes.skillz.bgSrc}
         alt={datas.aptitudes.skillz.alt}
         fill
-        className="object-cover -z-10 scale object-[10%] md:object-[0%"
+        className="object-cover -z-10 object-[10%] md:object-[0%]"
         loading="lazy"
         quality={100}
       />
