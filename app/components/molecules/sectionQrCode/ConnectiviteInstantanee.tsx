@@ -12,7 +12,7 @@ function ConnectiviteInstantanee() {
         loop
         muted
         playsInline
-        className="absolute inset-0 w-full h-full object-cover -z-10"
+        className="absolute inset-0 w-full h-full object-cover z-0"
       >
         <source
           src={data.qrCode.connectiviteInstantanee.videoSrc}
@@ -21,7 +21,7 @@ function ConnectiviteInstantanee() {
       </video>
       <div className="absolute inset-0 bg-black/50 -z-10"></div>
       <motion.section
-        className="max-w-[] h-auto py-32 px-2 md:px-[10%] md:mx-auto text-white flex flex-col items-center justify-center gap-10 2xl:py-60"
+        className="relative h-auto py-32 px-2 md:px-[10%] md:mx-auto text-white flex flex-col items-center justify-center gap-10 2xl:py-60 z-10"
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
