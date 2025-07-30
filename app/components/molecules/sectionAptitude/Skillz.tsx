@@ -345,13 +345,13 @@ const Skillz = () => {
   ];
 
   return (
-    <section className="relative h-screen overflow-y-hidden overflow-x-hidden 2xl:w-[100vw]">
+    <section className="relative h-screen overflow-y-hidden z-10 overflow-x-hidden 2xl:w-[100vw]">
       {/* image de fond */}
       <Image
         src={datas.aptitudes.skillz.bgSrc}
         alt={datas.aptitudes.skillz.alt}
         fill
-        className="object-cover -z-10"
+        className="object-cover -z-10 scale object-[10%] md:object-[0%"
         loading="lazy"
         quality={100}
       />

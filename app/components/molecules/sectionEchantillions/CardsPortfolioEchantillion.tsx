@@ -84,7 +84,7 @@ function CardsPortfolioEchantillion({
                 pointerEvents: "none",
               }}
             />
-            <div className={`${index === 6 || index === 5 ? "absolute inset-0  bg-black/30 pointer-events-none" : ""}`}></div>
+            {/* <div className={`${index === 6 || index === 5 ? "absolute inset-0  bg-black/30 pointer-events-none" : ""}`}></div> */}
           </motion.figure>
         </motion.section>
       </Link>
@@ -113,7 +113,9 @@ function CardsPortfolioEchantillion({
           }`}
         >
           <motion.span
-            className={`inline-block text-3xl text-gray-500  ${isLeft ? "-mr-5" : "-ml-5"}`}
+            className={`inline-block text-3xl text-gray-500  ${
+              isLeft ? "-mr-5" : "-ml-5"
+            }`}
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}

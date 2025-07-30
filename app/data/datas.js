@@ -85,7 +85,7 @@ const dataTextes = {
       },
       {
         id: 5,
-        bgSrcDesktop: "/images/impression-background.webp",
+        bgSrcDesktop: "/images/imprimerie/impression-background.webp",
         bgSrcMobile: "/images/native/impression-mobile.webp",
         imgSrc: "/images/native/imprim-native.webp",
         alt: "impression",
@@ -1100,16 +1100,12 @@ const dataTextes = {
     ],
   },
   aptitudes: {
-    banner: {
-      title: "APTITUDES",
-      bgSrc: "/images/native/aptitudes-background.webp",
-      alt: "image de fond avec pilules",
-    },
+
     skillz: {
       title: "Skills",
       subtitle: "Découvrez nos préstations",
       grosText: "aptitudes",
-      bgSrc: "/images/wave ok.webp",
+      bgSrc: "/images/wave-ok.webp",
       alt: "image de fond vague violette",
     },
     cardsSkills: [
