@@ -23,7 +23,7 @@ const SectionCardInfoQR: React.FC = () => {
         width={380}
         height={380}
         loading="lazy"
-        className="absolute inset-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-60 xl:opacity-100"
+        className="absolute inset-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 "
       />
       <section
         className="relative flex flex-col justify-center items-center gap-y-14 lg:flex-row sm:gap-x-0 lg:gap-x-[500px] flex-wrap w-full max-w-[1400px] mx-auto lg:px-"
