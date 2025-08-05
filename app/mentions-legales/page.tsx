@@ -5,6 +5,7 @@ import ScrollingText from "../features/ScrollingText";
 import datas from "../data/datas";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
+import TextAnimation from "../features/TextAnimation";
 
 interface SectionMentionProps {
   title: string;
@@ -56,9 +57,14 @@ function MentionLégale() {
     <section className="relative overflow-hidden bg-black/50">
       <section className="h-screen relative">
         <section className="absolute inset-0 flex items-center justify-center">
-          <p className=" uppercase font-bigNoodle color-text-defilant text-[17vw] sm:text-[110px] md:text-[130px] lg:text-[170px] 2xl:text-[210px]">
+          {/* <p className=" uppercase font-bigNoodle color-text-defilant text-[17vw] sm:text-[110px] md:text-[130px] lg:text-[170px] 2xl:text-[210px]">
             Mentions légales
-          </p>
+          </p> */}
+          <TextAnimation
+            text="Mentions légales"
+            className="uppercase font-bigNoodle text-[17vw] sm:text-[110px] md:text-[130px] lg:text-[170px] 2xl:text-[210px] color-text-defilant"
+          />
+
         </section>
         {/* Image qui suit le scroll vertical */}
         <motion.figure
@@ -75,9 +81,13 @@ function MentionLégale() {
           />
         </motion.figure>
         <section className="absolute inset-0 flex items-center justify-center top-[20%]">
-          <p className="text-white uppercase font-bigNoodle text-4xl sm:text-[80px] lg:text-[110px] 2xl:text-[120px]">
+          {/* <p className="text-white uppercase font-bigNoodle text-4xl sm:text-[80px] lg:text-[110px] 2xl:text-[120px]">
             Mentions légales
-          </p>
+          </p> */}
+          <TextAnimation
+            text="Mentions légales"
+            className="text-white uppercase font-bigNoodle text-4xl sm:text-[80px] lg:text-[110px] 2xl:text-[120px]"
+          />
         </section>
       </section>
       <section className=" text-white px-4 font-ubuntu">
