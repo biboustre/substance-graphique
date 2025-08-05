@@ -3,7 +3,7 @@ import React from "react";
 
 function loading() {
   return (
-    <figure className="absolute top-0 left-0 size-full h-screen z-40 flex justify-center items-center bg-slate-200/5">
+    <figure className="absolute top-0 left-0 size-full h-screen z-40 flex justify-center items-center bg-black/20">
       <Image
         src="/images/logo/logo.webp"
         alt="loading"

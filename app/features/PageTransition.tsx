@@ -38,7 +38,7 @@ export default function PageTransition({
           y: +100,
           transition: { duration: 0.5, ease: [0.65, 0, 0.35, 1] },
         }}
-        className="transition-wrapper relative"
+        className="transition-wrapper relative bg-black/20"
         // style={{ willChange: "opacity, transform" }}
       >
         {displayChildren}

@@ -28,7 +28,7 @@ function Marketing() {
             {data.qrCode.marketing.title}
           </motion.h1>
           <motion.p
-            className="font-montserrat font-semibold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl lg:text-2xl xl:text-4xl lg:max-w-[650px] xl:max-w-[865px] 2xl:text-5xl 2xl:max-w-[1100px]"
+            className="font-montserrat font-bold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl xl:text-4xl lg:max-w-[650px] xl:max-w-[865px] 2xl:text-5xl 2xl:max-w-[1100px]"
             variants={{
               hidden: { opacity: 0, y: 80 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0.5 } },

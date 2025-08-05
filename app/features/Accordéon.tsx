@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
+import { montserrat } from "../font";
 
 interface AccordionProps {
   title: string;
@@ -50,7 +51,7 @@ const Accordéon: React.FC<AccordionProps> = ({
     // >
     <section className={`relative h-auto pl- md:pl-0 ${className} `}>
       <section
-        className={`relative flex justify-between h-auto items-center  font-montserrat max-w-[1100px] mx-auto `}
+        className={`relative flex justify-between h-auto items-center  ${montserrat.className} max-w-[1100px] mx-auto `}
       >
         {/* Bordure top */}
         <div className="absolute left-0  top-0 w-[80%] h-0.5 bg-[#723e56] max-w-[900px] 2xl:" />
