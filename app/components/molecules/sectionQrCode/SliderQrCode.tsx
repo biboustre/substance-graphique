@@ -142,9 +142,7 @@
 
 // export default SliderQrCode;
 
-
-
-'use client';
+"use client";
 
 import React, { useRef, useState } from "react";
 import Image from "next/image";
@@ -185,7 +183,11 @@ function SliderQrCode() {
           className="text-3xl text-center md:text-start font-bold pb-14"
           variants={{
             hidden: { opacity: 0, y: 100 },
-            visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0 } },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0 },
+            },
           }}
         >
           Utilisations courantes de QR Codes
@@ -194,17 +196,26 @@ function SliderQrCode() {
           className="text-xl text-center md:text-start text-slate-400 pb-6"
           variants={{
             hidden: { opacity: 0, y: 100 },
-            visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0.2 } },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0.2 },
+            },
           }}
         >
-          Différentes solutions s&apos;offrent à vous, voici ici quelques exemples,
+          Différentes solutions s&apos;offrent à vous, voici ici quelques
+          exemples,
         </motion.p>
 
         <motion.section
           className="hidden lg:flex lg:justify-start flex-wrap gap-5 mb-10"
           variants={{
             hidden: { opacity: 0, y: 100 },
-            visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0.4 } },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0.4 },
+            },
           }}
         >
           {data.qrCode.sliderQrCode.map((btn, index) => (
@@ -232,12 +243,19 @@ function SliderQrCode() {
         <motion.div
           variants={{
             hidden: { opacity: 0, y: 100 },
-            visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0.6 } },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.7, delay: 0.6 },
+            },
           }}
         >
           <Slider ref={sliderRef} {...settings} className="">
             {data.qrCode.sliderQrCode.map((item, index) => (
-              <section key={item.id} className="sm:py-4 md:pt-0 h-auto xl:px-16">
+              <section
+                key={item.id}
+                className="sm:py-4 md:pt-0 h-auto xl:px-16"
+              >
                 <figure className="md:w-1/2">
                   <Image
                     src={item.imgSrc}
@@ -267,9 +285,18 @@ function SliderQrCode() {
                   <h3 className="text-xl text-center md:text-start mt-8 mb-6 font-bold sm:text-2xl md:text-3xl 2xl:text-4xl">
                     {item.subtitle}
                   </h3>
-                  <p className="text-base text-center max-w-[400px] md:text-start mt-4 text-slate-200 lg:text-[16px] 2xl:text-xl md:max-w-[800px]">
-                    {item.text}
-                  </p>
+                  <section>
+                    {item.text.split("\n\n").map((paragraph, i) => (
+                      <p key={i} className="pb-6" style={{ lineHeight: 1.1 }}>
+                        {paragraph.split("\n").map((line, j) => (
+                          <React.Fragment key={j}>
+                            {line}
+                            {j < paragraph.split("\n").length - 1 && <br />}
+                          </React.Fragment>
+                        ))}
+                      </p>
+                    ))}
+                  </section>
                 </aside>
               </section>
             ))}

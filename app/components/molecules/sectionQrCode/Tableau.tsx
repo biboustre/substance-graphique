@@ -16,6 +16,7 @@ function Tableau() {
           </p>
         ))}
       </section>
+      <p className="text-white text-lg py-20 text-center max-w-4xl mx-auto font-montserrat">*Lors de notre entretient, nous définiront la solution de QR code la plus adapté pour votre activité. La personnalisation des solutions ne représentent pas le même travail, pour une page multi liens, cela nous demandera plus de travail que pour un simple lien map par exemple et donc nous adaptons nos tarifs en fonction de la demande. </p>
     </section>
   );
 }

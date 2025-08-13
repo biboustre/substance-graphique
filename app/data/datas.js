@@ -666,7 +666,7 @@ const dataTextes = {
           subtitle:
             "Les QR codes statiques conservent les données de manière fixe tandis que les QR codes dynamiques permettent une mise à jour et une gestion flexibles des informations contenues.",
           content:
-            "QR Code Statique : Les QR codes statiques contiennent des données codées directement dans le code lui-même. Une fois créés, les informations qu'ils contiennent ne peuvent pas être modifiées. Ils sont généralement utilisés pour des informations permanentes comme des liens vers une URL, les numéros de téléphone, les adresses e-mail, etc. \nIls sont souvent utilisés lorsque les informations qu'ils représentent ne changent pas fréquemment. \nPour cette raison, les QR Codes statiques ne sont pas idéaux pour les entreprises ou les campagnes marketing. Ils ne permettent pas de suivre les métriques et ne peuvent pas être modifiés une fois créés, ce qui limite leur utilité pour l'adaptation aux besoins changeants d'une entreprise ou d'une campagne marketing. QR Code Dynamique : Les QR codes dynamiques sont créés via une plateforme qui permet de modifier les données qu'ils contiennent, même après qu'ils aient étés crées et imprimés. \nLes informations qu'ils contiennent ne sont pas stockées directement dans le code, mais plutôt sur un serveur distant. \nCela permet de modifier les informations contenues dans le QR code sans avoir besoin de créer un nouveau code. \nIls sont utiles dans des situations où les informations peuvent changer fréquemment, comme dans le cas de campagnes publicitaires, de menus de restaurants, de billets d'événements, etc. Les QR Codes dynamiques offrent la possibilité de mettre à jour, modifier et changer le type de QR Code autant de fois que nécessaire, ce qui en fait la solution idéale pour les besoins commerciaux et marketing. \n\nEn résumé, les QR codes statiques sont utilisés pour des informations permanentes et ne peuvent pas être modifiés une fois créés, tandis que les QR codes dynamiques offrent la flexibilité de modifier les données qu'ils contiennent à tout moment.",
+            "QR Code Statique : \n\nLes QR codes statiques contiennent des données codées directement dans le code lui-même. Une fois créés, les informations qu'ils contiennent ne peuvent pas être modifiées. Ils sont généralement utilisés pour des informations permanentes comme des liens vers une URL, les numéros de téléphone, les adresses e-mail, etc. \nIls sont souvent utilisés lorsque les informations qu'ils représentent ne changent pas fréquemment. \nPour cette raison, les QR Codes statiques ne sont pas idéaux pour les entreprises ou les campagnes marketing. Ils ne permettent pas de suivre les métriques et ne peuvent pas être modifiés une fois créés, ce qui limite leur utilité pour l'adaptation aux besoins changeants d'une entreprise ou d'une campagne marketing. \n\nQR Code Dynamique : \n\nLes QR codes dynamiques sont créés via une plateforme qui permet de modifier les données qu'ils contiennent, même après qu'ils aient étés crées et imprimés. \nLes informations qu'ils contiennent ne sont pas stockées directement dans le code, mais plutôt sur un serveur distant. \nCela permet de modifier les informations contenues dans le QR code sans avoir besoin de créer un nouveau code. \nIls sont utiles dans des situations où les informations peuvent changer fréquemment, comme dans le cas de campagnes publicitaires, de menus de restaurants, de billets d'événements, etc. Les QR Codes dynamiques offrent la possibilité de mettre à jour, modifier et changer le type de QR Code autant de fois que nécessaire, ce qui en fait la solution idéale pour les besoins commerciaux et marketing. \n\nEn résumé, les QR codes statiques sont utilisés pour des informations permanentes et ne peuvent pas être modifiés une fois créés, tandis que les QR codes dynamiques offrent la flexibilité de modifier les données qu'ils contiennent à tout moment.",
         },
         {
           title: "D'autres avantages des QR Codes Dynamiques ?",
@@ -716,7 +716,7 @@ const dataTextes = {
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Redirection vers votre page de paiement. ",
-        text: "Simplifiez les transactions avec nos QR codes pour paiements : Recevez des paiements rapidement et en toute sécurité.Optimisez vos encaissements et offrez une expérience sans friction !",
+        text: "Simplifiez les transactions avec nos QR codes pour paiements : \nRecevez des paiements rapidement et en toute sécurité. \nOptimisez vos encaissements et offrez une expérience sans friction !",
         iconSrc: "/images/imprimerie/icone/paiement.webp",
       },
       {
@@ -726,7 +726,7 @@ const dataTextes = {
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Indiquez un emplacement rapidement en un scan. ",
-        text: "Facilitez la navigation avec nos QR codes : localisez votre adresse ou celle de votre choix sur Google Maps en un instant. Offrez à vos clients un accès direct et sans effort à  l'emplacement  que vous désirer.",
+        text: "Facilitez la navigation avec nos QR codes : \nlocalisez votre adresse ou celle de votre choix sur Google Maps en un instant. \nOffrez à vos clients un accès direct et sans effort à  l'emplacement  que vous désirer.",
         iconSrc: "/images/imprimerie/icone/maps.webp",
       },
       {
@@ -736,7 +736,7 @@ const dataTextes = {
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Simplifiez l'accès à vos menus. ",
-        text: "Offrez à vos clients une consultation rapide et sans contact directement depuis leur smartphone.Touche un plus large public, permet un partage entre clients et fous fait gagner du temps .",
+        text: "Offrez à vos clients une consultation rapide et sans contact directement depuis leur smartphone. \nTouche un plus large public, permet un partage entre clients et fous fait gagner du temps .",
         iconSrc: "/images/imprimerie/icone/menu.webp",
       },
       {
@@ -746,7 +746,7 @@ const dataTextes = {
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Scanner pour immédiatement rediriger vers votre page.",
-        text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
+        text: "Facilitez le partage de vos URL avec nos QR codes ! \nOffrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
         iconSrc: "/images/imprimerie/icone/url.webp",
       },
       {
@@ -756,7 +756,7 @@ const dataTextes = {
         altIcon: "QR Code 1",
         alt: "QR Code 1",
         subtitle: "Redirigez vos prospects vers vos coupons de réduction .",
-        text: "Facilitez le partage de vos URL avec nos QR codes ! Offrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
+        text: "Facilitez le partage de vos URL avec nos QR codes ! \nOffrez un accès instantané à vos liens et simplifiez la diffusion de vos contenus en un scan.",
         iconSrc: "/images/imprimerie/icone/coupons.webp",
       },
       {
@@ -766,7 +766,7 @@ const dataTextes = {
         altIcon: "QR Code 2",
         alt: "QR Code 1",
         subtitle: "Connexion rapide et intuitive. ",
-        text: "Connectez vos invités à votre réseau Wi-Fi en un scan avec nos QR codes ! Simplifiez l'accès à votre connexion sans entrer de mot de passe.",
+        text: "Connectez vos invités à votre réseau Wi-Fi en un scan avec nos QR codes ! \nSimplifiez l'accès à votre connexion sans entrer de mot de passe.",
         iconSrc: "/images/imprimerie/icone/wifi.webp",
       },
       {
@@ -777,7 +777,7 @@ const dataTextes = {
         alt: "QR Code 1",
         subtitle:
           "Nous vous offrons une gamme diversifiée d'aptitudes pour donner vie à vos idées.",
-        text: "Centralisez toutes vos informations en un seul endroit avec nos QR codes : stockez et accédez facilement à plusieurs URLs, telles que celles de votre entreprise et de vos réseaux sociaux. Simplifiez le partage et l'accès en un scan !.",
+        text: "Centralisez toutes vos informations en un seul endroit avec nos QR codes : \nstockez et accédez facilement à plusieurs URLs, telles que celles de votre entreprise et de vos réseaux sociaux.\nSimplifiez le partage et l'accès en un scan !.",
         iconSrc: "/images/imprimerie/icone/multilink.webp",
       },
     ],
@@ -1016,20 +1016,19 @@ const dataTextes = {
     tableau: [
       "Gestion graphique",
       "Activation du Qr code",
-      "3 QR codes différents au choix",
-      "Fichier PDF ou PNG HD du QR code",
-      "QR code dynamique",
+      "2 QR codes dynamique différents au choix offre Usual & Hype",
+      "1 QR codes dynamique au choix offre ONE",
+      "Fichier pdf ou png HD du QR code",
       "Pas de page publicitaires",
-      "10 000 scans par mois par QR",
-      "Analyse de rapports avancés mensuel à la demande",
-      "URL en marque blanche",
+      "5000 scans par mois offre ONE",
+      "10 000 scans par mois par QR offre Usual & Hype",
+      "Analyse de rapports  mensuel à la demande offre Usual & Hype",
       "QR code avec logo de marque",
       "Design de personnalisation du QR",
       "Design de personnalisation de la page QR",
-      "Gestion de formulaire",
       "Assistance via Whatsapp",
       "Résolution téléchargement 20MB",
-      "1 modification par QR et par mois",
+      "1 modification par QR et par mois offre Usual & Hype",
     ],
   },
   echantillions: {

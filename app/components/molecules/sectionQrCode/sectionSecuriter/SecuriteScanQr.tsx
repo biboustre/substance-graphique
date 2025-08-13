@@ -79,7 +79,8 @@ function SecuriteScanQr() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7, delay: 0 }}
         >
-          {datas.qrCode.securitéScanQr.title}
+          {/* {datas.qrCode.securitéScanQr.title} */}
+          Votre tranquilité d&apos;esprit est notre priorité. <br />Vos scans sont en sécurité avec nous.
         </motion.h1>
         <motion.section
           className="flex flex-col items-center gap-20 pt-20 md:flex-row md:justify-center md:px-10 max-w-[1700px] mx-auto"

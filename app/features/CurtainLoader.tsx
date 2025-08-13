@@ -14,12 +14,12 @@
 //       {show && (
 //         <motion.div
 //           key="curtain"
-//           initial={{ scaleY: 0 }}
-//           animate={{ scaleY: 1 }}
-//           exit={{ scaleY: 0 }}
+//           initial={{ y: "100%", scaleY: 1, opacity: 1 }}
+//             animate={{ y: 0, scaleY: 1, opacity: 1 }}
+//             exit={{ y: "-100%", scaleY: 0.7, opacity: 0 }}
 //           transition={{ duration: 0.7, ease: [0.77, 0, 0.175, 1] }}
-//           className="fixed left-0 bottom-0 w-full h-screen bg-black/20 z-[9999] flex items-center justify-center"
-//           style={{ overflow: "hidden", transformOrigin: "bottom" }}
+//           className="fixed left-0 bottom-0 w-full h-screen bg-gray-800 z-[9999] flex items-center justify-center"
+//           style={{ overflow: "hidden", transformOrigin: "top" }}
 //           onAnimationComplete={(def) => {
 //             if (def === "exit" && onClose) onClose();
 //           }}
@@ -46,12 +46,17 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
 
   useEffect(() => {
     let timeout: NodeJS.Timeout;
+    let hideTimeout: NodeJS.Timeout;
     if (show) {
       timeout = setTimeout(() => setShowLoading(true), 600); // délai en ms
     } else {
-      setShowLoading(false);
+      // Cache le loader 150ms avant la fin de l'anim (anim = 700ms)
+      hideTimeout = setTimeout(() => setShowLoading(false), 550);
     }
-    return () => clearTimeout(timeout);
+    return () => {
+      clearTimeout(timeout);
+      clearTimeout(hideTimeout);
+    };
   }, [show]);
 
   return (
@@ -60,11 +65,11 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
         <section>
           <motion.div
             key="curtain"
-            initial={{ y: "100%", scaleY: 1, opacity: 1 }}
+            initial={{ y: "100%", scaleY: 0, opacity: 0 }}
             animate={{ y: 0, scaleY: 1, opacity: 1 }}
-            exit={{ y: "-100%", scaleY: 0.7, opacity: 0 }}
+            exit={{ y: "-100%", scaleY: 1, opacity: 1 }}
             transition={{ duration: 0.7, ease: [0.77, 0, 0.175, 1] }}
-            className="fixed left-0 bottom-0 w-full h-screen bg-black/20 z-[9999] flex items-end justify-center"
+            className="fixed left-0 bottom-0 w-full h-screen bg-slate-900 z-[9999] flex items-end justify-center"
             style={{ overflow: "hidden" }}
             onAnimationComplete={(def) => {
               if (def === "exit" && onClose) onClose();
