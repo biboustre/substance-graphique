@@ -141,11 +141,20 @@ const NavHeader: React.FC<NavHeaderProps> = ({ isOpen, closeMenu }) => {
                 }}
                 onMouseEnter={() => setHoveredLink(link.number)}
                 onMouseLeave={() => setHoveredLink(null)}
+                onClick={() => {
+                  setShowCloseBtn(false);
+                  setIsClosing(true);
+                  setHoveredLink(null);
+                  setTimeout(() => {
+                    closeMenu();
+                    setIsClosing(false);
+                  }, 1500);
+                }}
               >
                 <AnimatedLink
                   href={link.href}
                   className="flex items-center"
-                  onNavigate={closeMenu}
+                  delayBeforeCurtain={200}
                 >
                   <span className="text-2xl transform -translate-y-1/2 text-zinc-600">
                     {link.number}
