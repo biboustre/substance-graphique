@@ -144,7 +144,7 @@ import { motion } from "framer-motion";
 
 export function SubtitleNosEchanges({ text }: { text: string }) {
   return (
-    <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-bold">{text}</h2>
+    <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-montserrat font-bold">{text}</h2>
   );
 }
 
@@ -196,7 +196,7 @@ function NosEchanges() {
             >
               <section className="py-10">
                 <SubtitleNosEchanges text={step.title} />
-                <p className="md:text-lg font-montserrat text-zinc-300 2 xl:text-xl">
+                <p className="md:text-lg font-montserrat text-zinc-300 2xl:text-xl">
                   {step.description.split("\n").map((line, i) => (
                     <React.Fragment key={i}>
                       {line}
@@ -219,7 +219,7 @@ function NosEchanges() {
         >
           <SubtitleMain
             subtitle="Téléchargez le détail de toutes les étapes de nos échange lors de la prise en charge de votre projet"
-            className="text-center font-semibold text-lg sm:text-xl md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px] z-10"
+            className="text-center font-bold text-lg sm:text-xl md:text-3xl md:px-2 xl:text-4xl font-montserrat max-w-[1150px] z-10"
           />
 
           <motion.div

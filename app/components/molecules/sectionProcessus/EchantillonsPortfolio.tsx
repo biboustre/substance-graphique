@@ -21,7 +21,7 @@ function EchantillonsPortfolio() {
           />
           <h2 className="font-bigNoodle text-5xl md:text-7xl">PORTFOLIO</h2>
         </section>
-        <p className="text-2xl md:text-3xl 2xl:text-4xl max-w-[600px] md:max-w-[700px] font-montserrat font-semibold text-center px-2 sm:px-0 2xl:max-w-[900px]">
+        <p className="text-2xl md:text-3xl 2xl:text-4xl max-w-[600px] md:max-w-[700px] font-montserrat font-bold text-center px-2 sm:px-0 2xl:max-w-[900px]">
           {data.processus.echantillonPortfolio.text}
         </p>
         <Btn

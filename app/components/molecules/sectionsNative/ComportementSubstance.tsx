@@ -101,7 +101,7 @@ const ComportementSubstance: React.FC = () => {
         </motion.figure>
         <Btn
           href="/processus"
-          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold "
+          className="text-white border-2 rounded-full py-2 px-5 tracking-wider text-xl font-bold font-montserrat"
         >
           Le processus
         </Btn>

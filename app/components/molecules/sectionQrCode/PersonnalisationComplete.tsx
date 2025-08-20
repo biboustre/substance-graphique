@@ -50,7 +50,7 @@ function PersonnalisationComplete() {
         />
         <section className="space-y-2 text-center">
           <motion.h1
-            className="font-montserrat font-bold text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"
+            className="font-montserrat font-bold text-3xl lg:text-4xl xl:text-5xl 2xl:text-7xl"
             initial={{ opacity: 0, y: 80 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -59,7 +59,7 @@ function PersonnalisationComplete() {
             {data.qrCode.personnalisationComplete.title}
           </motion.h1>
           <motion.p
-            className="font-montserrat font-semibold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl lg:text-2xl xl:text-4xl lg:max-w-[650px] xl:max-w-[865px] 2xl:text-5xl 2xl:max-w-[1100px]"
+            className="font-montserrat font-bold text-xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-2xl lg:text-2xl xl:text-3xl lg:max-w-[650px] xl:max-w-[720px] 2xl:text-4xl 2xl:max-w-[860px]"
             initial={{ opacity: 0, y: 80 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}

@@ -7,7 +7,7 @@ import Image from "next/image";
 function ServiceGraphique() {
   return (
     <section className="relative w-full">
-      <figure className="absolute inset-0 -z-10 size-full">
+      <figure className="absolute inset-0 z-0 size-full">
         <Image
           src={data.impression.serviceGraphique.src}
           alt="Service Graphique"
@@ -32,13 +32,13 @@ function ServiceGraphique() {
 
         classNameHr="hidden"
         classNameTitle="lg:text-6xl font-bigNoodle"
-        classNameText="max-w-[1050px] text-xl md:text-xl px-3 font-semibold"
+        classNameText="max-w-[1050px] text-xl md:text-xl px-3 font-bold"
         classNameMain="2xl:h-[50vh] flex justify-center items-center"
         classNameSection="w-[100vw] "
       >
         <Btn
           href="/contact"
-          className=" text-white py-3 px-5 rounded-full font-semibold   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+          className=" text-white py-3 px-5 rounded-full font-bold   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
         >
           Contactez-nous
         </Btn>

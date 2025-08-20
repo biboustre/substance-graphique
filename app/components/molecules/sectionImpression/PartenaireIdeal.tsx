@@ -96,7 +96,7 @@ function PartenaireIdeal() {
         className="relative parallaxe2 z-20 h-auto"
         style={{ backgroundImage: 'url("/images/imprimerie/goutes.webp")' }}
       >
-        <div className="flex z-20 flex-col items-center justify-center gap-10 w-full text-center py-28">
+        <div className="flex z-20 flex-col items-center justify-center font-montserrat gap-10 w-full text-center py-28">
           <motion.div
             ref={titleRef}
             variants={anim}
@@ -112,7 +112,7 @@ function PartenaireIdeal() {
             variants={anim}
             initial="hidden"
             animate={isP1InView ? "visible" : "hidden"}
-            className="px-2 md:px-5 text-white text-semibold sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl"
+            className="px-2 md:px-5 text-white  sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl"
           >
             {firstPart}.
           </motion.p>
@@ -121,7 +121,7 @@ function PartenaireIdeal() {
             variants={anim}
             initial="hidden"
             animate={isP2InView ? "visible" : "hidden"}
-            className="px-2 md:px-5 text-white text-semibold sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl"
+            className="px-2 md:px-5 text-white  sm:text-xl  tracking-wide max-w-[900px] 2xl:max-w-[1100px] 2xl:text-2xl"
           >
             {secondPart}
           </motion.p>
@@ -133,7 +133,7 @@ function PartenaireIdeal() {
           >
             <Btn
               href="/contact"
-              className=" text-white py-3 px-5 rounded-full  font-semibold text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+              className=" text-white py-3 px-5 rounded-full  font-bold text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
             >
               Devis gratuit
             </Btn>

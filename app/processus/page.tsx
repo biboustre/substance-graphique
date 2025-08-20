@@ -50,7 +50,7 @@ function processus() {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            <p className="font-montserrat font-semibold text-2xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-3xl lg:text-4xl xl:text-5xl lg:max-w-[650px] xl:max-w-[850px] 2xl:text-6xl 2xl:max-w-[1100px]">
+            <p className="font-montserrat font-bold text-2xl max-w-[500px] sm:max-w-[550px] mx-auto sm:text-3xl lg:text-4xl xl:text-5xl lg:max-w-[650px] xl:max-w-[930px] 2xl:text-6xl 2xl:max-w-[1100px]">
               {datas.processus.citation.text}
             </p>
           </motion.section>
