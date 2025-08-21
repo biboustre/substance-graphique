@@ -69,7 +69,7 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
             animate={{ y: 0, scaleY: 1, opacity: 1 }}
             exit={{ y: "-100%", scaleY: 1, opacity: 1 }}
             transition={{ duration: 0.7, ease: [0.77, 0, 0.175, 1] }}
-            className="fixed left-0 bottom-0 w-full h-screen bg-[#1c1c1c] z-[9999] flex items-end justify-center"
+            className="fixed left-0 bottom-0 w-full h-screen bg-[#131313] z-[9999] flex items-end justify-center"
             style={{ overflow: "hidden" }}
             onAnimationComplete={(def) => {
               if (def === "exit" && onClose) onClose();

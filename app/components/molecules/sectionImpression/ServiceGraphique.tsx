@@ -1,8 +1,9 @@
+
 import React from "react";
 import SectionCitation from "../sectionsNative/SectionCitation";
 import data from "@/app/data/datas";
-import Btn from "../../atoms/buttons/Btn";
 import Image from "next/image";
+import AnimatedLink from "@/app/components/molecules/AnimatedLink";
 
 function ServiceGraphique() {
   return (
@@ -36,12 +37,12 @@ function ServiceGraphique() {
         classNameMain="2xl:h-[50vh] flex justify-center items-center"
         classNameSection="w-[100vw] "
       >
-        <Btn
+        <AnimatedLink
           href="/contact"
-          className=" text-white py-3 px-5 rounded-full font-bold   text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+          className="text-white py-3 px-5 rounded-full font-bold font-montserrat text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
         >
           Contactez-nous
-        </Btn>
+        </AnimatedLink>
       </SectionCitation>
     </section>
   );

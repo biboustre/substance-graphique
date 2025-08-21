@@ -15,7 +15,7 @@ function DownloadPDF() {
         classNameMain="py-14 2xl:h-[50vh]  flex flex-col items-center justify-center parallaxe2"
       >
         <Link href={datas.impression.uploadPDF.pdf} download>
-          <Btn className="px-4 py-3 border-2 text-center text-white text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black hover:scale-110 duration-300">
+          <Btn className="px-4 py-3 border-2 text-center text-white text-xl font-bold font-montserrat rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black hover:scale-110 duration-300">
             Download
           </Btn>
         </Link>

@@ -2,7 +2,7 @@ import data from "@/app/data/datas";
 // import Image from "next/image";
 import React from "react";
 import TitleMain from "../../atoms/titles/TitleMain";
-import Btn from "../../atoms/buttons/Btn";
+import AnimatedLink from "../AnimatedLink";
 
 function EchantillonsPortfolio() {
   return (
@@ -24,12 +24,12 @@ function EchantillonsPortfolio() {
         <p className="text-2xl md:text-3xl 2xl:text-4xl max-w-[600px] md:max-w-[700px] font-montserrat font-bold text-center px-2 sm:px-0 2xl:max-w-[900px]">
           {data.processus.echantillonPortfolio.text}
         </p>
-        <Btn
+        <AnimatedLink
           href="/echantillions"
-          className="px-4 pb-3 pt-2 border-2 text-center text-white text-2xl font-montserra tracking-wider font-bold rounded-full  hover:bg-white hover:text-black"
+          className="px-4 pb-3 pt-2 border-2 text-center text-white text-2xl font-montserrat tracking-wider font-bold rounded-full  hover:bg-white hover:text-black"
         >
           Analyser
-        </Btn>
+        </AnimatedLink>
       </section>
     </section>
   );

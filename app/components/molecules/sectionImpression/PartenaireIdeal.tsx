@@ -63,10 +63,10 @@
 
 "use client";
 
-import Btn from "../../atoms/buttons/Btn";
 import datas from "@/app/data/datas";
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
+import AnimatedLink from "../AnimatedLink";
 
 function PartenaireIdeal() {
   // Refs pour chaque bloc
@@ -131,12 +131,12 @@ function PartenaireIdeal() {
             initial="hidden"
             animate={isBtnInView ? "visible" : "hidden"}
           >
-            <Btn
+            <AnimatedLink
               href="/contact"
-              className=" text-white py-3 px-5 rounded-full  font-bold text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
+              className=" text-white py-3 px-5 rounded-full font-montserrat font-bold text-xl border-2 duration-300 hover:scale-110 hover:bg-white hover:text-black"
             >
               Devis gratuit
-            </Btn>
+            </AnimatedLink>
           </motion.div>
         </div>
       </section>

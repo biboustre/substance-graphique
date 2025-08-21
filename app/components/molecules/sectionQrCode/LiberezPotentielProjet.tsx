@@ -7,9 +7,9 @@ import data from "@/app/data/datas";
 import TitleMain from "../../atoms/titles/TitleMain";
 import { motion, useAnimation } from "framer-motion";
 import useScrollAnimation from "@/app/hooks/use-Scroll-Animation";
-import Link from "next/link";
 import ScrollingText from "@/app/features/ScrollingText";
 import { usePathname } from "next/navigation";
+import AnimatedLink from "../AnimatedLink";
 
 interface LiberezPotentielProjetProps {
   bgSrc: string;
@@ -86,7 +86,7 @@ function LiberezPotentielProjet({
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
         className="flex flex-col items-center justify-center pt-24 pb-20"
       >
-        <Link
+        <AnimatedLink
           href="/contact"
           onClick={(e) => {
             e.preventDefault(); // Empeche la navigation immédiate
@@ -129,7 +129,7 @@ function LiberezPotentielProjet({
               />
             </section>
           </section>
-        </Link>
+        </AnimatedLink>
       </motion.section>
     </section>
   );
