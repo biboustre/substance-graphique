@@ -88,13 +88,7 @@ function LiberezPotentielProjet({
       >
         <AnimatedLink
           href="/contact"
-          onClick={(e) => {
-            e.preventDefault(); // Empeche la navigation immédiate
-            resetCursor(); // Réinitialise le curseur
-            setTimeout(() => {
-              window.location.href = "/contact"; // Redirige après un court délai
-            }, 100); // Délai de 100ms pour réinitialiser le curseur
-          }}
+         
         >
           <section
             // ...

@@ -41,7 +41,7 @@ const Header: React.FC = () => {
   return (
     <header className="fixed z-30 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
-        <AnimatedLink href="/">
+        <AnimatedLink href="/" >
           <figure className="flex items-center gap-3 h-auto w-auto">
             <Image
               src="/images/logo/logo.webp"
