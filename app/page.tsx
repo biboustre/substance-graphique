@@ -14,6 +14,7 @@ import PotentielProjet from "./components/molecules/sectionsNative/PotentielProj
 import ScrollingText from "./features/ScrollingText";
 import data from "@/app/data/datas";
 import BannerNative from "./components/molecules/sectionsNative/Baniere-nativ-2";
+import Header from "./layout/header/Header";
 
 const getClassNames = (index: number) => {
   return {
@@ -56,6 +57,8 @@ const Home: React.FC = () => {
         );
       })} */}
 
+      <Header />
+
       <section className=" grid grid-cols-1 2xl:w-[100vw] bg-slate-600">
         {data.home.bannerSectionNative.map((card, index) => {
           const classNames = getClassNames(index);
@@ -76,6 +79,8 @@ const Home: React.FC = () => {
           );
         })}
       </section>
+
+
 
       <ScrollingText
         text="- le laboratoire créatif substance graphique"
