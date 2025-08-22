@@ -175,7 +175,7 @@ function NosEchanges() {
   return (
     <section
       className="h-auto relative pt-32 parallaxe2"
-      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+      style={{ backgroundImage: "url('/images/wave-ok.webp')" }}
     >
       <section className="text-white flex flex-col items-center gap-32 max-w-[1200px] mx-auto">
         {/* Mapping sur les étapes */}

@@ -58,7 +58,7 @@ function PersonnalisezCorpsInterieurQr() {
   return (
     <section
       className="py-20 md:px-5 md:py-36 parallaxe2"
-      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+      style={{ backgroundImage: "url('/images/wave-ok.webp')" }}
     >
       <motion.h1
         className="text-3xl pb-20 font-bold md:text-4xl 2xl:text-[50px] text-white text-center font-montserrat"

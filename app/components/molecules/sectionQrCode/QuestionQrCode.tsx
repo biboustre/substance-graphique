@@ -56,7 +56,7 @@ function QuestionQrCode() {
   return (
     <section
       className="h-auto relative text-white parallaxe2 pl-3 md:pl-0"
-      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+      style={{ backgroundImage: "url('/images/wave-ok.webp')" }}
     >
       <section className="sm:w-[90%] lg:w-[70%] max-w-[1500px] mx-auto py-36">
         {data.qrCode.questionQrCode.accordéons.map((question, index) => (

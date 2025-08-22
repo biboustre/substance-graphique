@@ -25,7 +25,7 @@ function Impression() {
         textDefilant="impression"
       />
       <SectionCitation
-        style={{ backgroundImage: 'url("/images/wave ok.webp")' }}
+        style={{ backgroundImage: 'url("/images/wave-ok.webp")' }}
         title={data.impression.citation.title}
         text={data.impression.citation.textMain}
         // src={data.impression.citation.src}

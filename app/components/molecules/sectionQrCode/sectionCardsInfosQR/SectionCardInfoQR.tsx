@@ -15,7 +15,7 @@ const SectionCardInfoQR: React.FC = () => {
   return (
     <section
       className="h-auto relative py-28 parallaxe2 "
-      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+      style={{ backgroundImage: "url('/images/wave-ok.webp')" }}
     >
       <Image
         src={dataTextes.qrCode.sectionCardInfoQR.imgSrc}

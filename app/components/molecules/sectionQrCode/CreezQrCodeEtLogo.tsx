@@ -48,7 +48,7 @@ function CreezQrCodeEtLogo() {
   return (
     <section
       className="parallaxe2"
-      style={{ backgroundImage: "url('/images/wave ok.webp')" }}
+      style={{ backgroundImage: "url('/images/wave-ok.webp')" }}
     >
       <section className="py-28 text-white max-w-[1540px] mx-auto font-montserrat">
         <motion.h1
