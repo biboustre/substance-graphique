@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import NavHeader from "@/app/components/molecules/navigations/NavHeader";
 import HamburgerBtn from "@/app/features/HamburgerBtn";
 import Image from "next/image";
-import Link from "next/link";
+// import Link from "next/link";
 import { usePathname } from "next/navigation";
 // import Btn from "@/app/components/atoms/buttons/Btn";
 import AnimatedLink from "@/app/components/molecules/AnimatedLink";
@@ -41,7 +41,7 @@ const Header: React.FC = () => {
   return (
     <header className="fixed z-30 w-full px-1 pt-5 md:px-2 xl:px-5 flex justify-between items-center bg-transparent">
       <section>
-        <AnimatedLink href="/" onClick={closeMenu}>
+        <AnimatedLink href="/">
           <figure className="flex items-center gap-3 h-auto w-auto">
             <Image
               src="/images/logo/logo.webp"
