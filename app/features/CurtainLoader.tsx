@@ -76,8 +76,9 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
             onAnimationComplete={(def) => {
               if (def === "exit" && onClose) onClose();
             }}
-          ></motion.div>
-          {showLoading && <Loading />}
+          >
+            {showLoading && <Loading />}
+          </motion.div>
         </section>
       )}
     </AnimatePresence>
