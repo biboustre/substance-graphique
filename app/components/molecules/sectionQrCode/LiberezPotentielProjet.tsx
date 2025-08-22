@@ -23,10 +23,10 @@ function LiberezPotentielProjet({
   classContent,
 }: LiberezPotentielProjetProps) {
   // const [showScrollingText, setShowScrollingText] = useState(false);
-  const { isHoveringHoverImage, setIsHoveringHoverImage, resetCursor } =
-    useCursor();
+  const { isHoveringHoverImage, setIsHoveringHoverImage } = useCursor();
   // const { resetCursor } = useCursor(); // Utilisation du contexte
   const [isMobile, setIsMobile] = useState<boolean>(false);
+  
 
   useEffect(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 500);
@@ -35,6 +35,8 @@ function LiberezPotentielProjet({
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
 
+
+
   const controls = useAnimation();
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -42,20 +44,24 @@ function LiberezPotentielProjet({
 
   const pathname = usePathname();
   const isAptitudePage = pathname === "/aptitudes";
+  
 
   useEffect(() => {
-  if (!sectionRef.current) return;
-  const onScroll = () => {
-    const rect = sectionRef.current!.getBoundingClientRect();
-    const inView = rect.top < window.innerHeight && rect.bottom > 0;
-    if (inView) {
-      controls.start(isAptitudePage ? { x: 0, opacity: 1 } : { y: 0, opacity: 1 });
-    }
-  };
-  window.addEventListener("scroll", onScroll);
-  onScroll();
-  return () => window.removeEventListener("scroll", onScroll);
-}, [controls, isAptitudePage]);
+    if (!sectionRef.current) return;
+    const onScroll = () => {
+      if (!sectionRef.current) return;
+      const rect = sectionRef.current.getBoundingClientRect();
+      const inView = rect.top < window.innerHeight && rect.bottom > 0;
+      if (inView) {
+        controls.start(
+          isAptitudePage ? { x: 0, opacity: 1 } : { y: 0, opacity: 1 }
+        );
+      }
+    };
+    window.addEventListener("scroll", onScroll);
+    onScroll();
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [controls, isAptitudePage]);
 
   return (
     <section
@@ -78,18 +84,13 @@ function LiberezPotentielProjet({
     >
       <motion.section
         // ref={sectionRef}
-        initial={
-          isAptitudePage ? { x: 100 } : { y: 100 }
-        }
+        initial={isAptitudePage ? { x: 100 } : { y: 100 }}
         animate={controls}
         style={{ willChange: "transform" }}
         transition={{ type: "spring", stiffness: 50, damping: 20 }}
         className="flex flex-col items-center justify-center pt-24 pb-20"
       >
-        <AnimatedLink
-          href="/contact"
-         
-        >
+        <AnimatedLink href="/contact">
           <section
             // ...
             onMouseEnter={() => setIsHoveringHoverImage(true)}
