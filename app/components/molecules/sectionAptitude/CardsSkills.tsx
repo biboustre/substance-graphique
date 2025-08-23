@@ -15,7 +15,9 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
   number,
   scrollPosition,
 }) => {
-  const [isVisible, setIsVisible] = useState(false); // État pour suivre la visibilité
+  const [isVisible, setIsVisible] = useState(false);
+  const [isXL, setIsXL] = useState(false);
+  const [isMd, setIsMd] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
   const calculateParallaxOffset = () => {
@@ -27,33 +29,42 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
   };
 
   const calculateSpanOffset = () => {
+    const baseOffset = isXL ? 400 : isMd ? 350 : 220;
     if (cardRef.current) {
-      const cardLeft = cardRef.current.offsetLeft; // Position de la carte dans le conteneur
-      // Déplacement dynamique du span dans la direction opposée au scroll
-      return 500 - (scrollPosition - cardLeft) * 0.3; // Éloigné de 500px à droite initialement
+      const cardLeft = cardRef.current.offsetLeft;
+      return baseOffset - (scrollPosition - cardLeft) * 0.3;
     }
-    return 500; // Position initiale éloignée
+    return baseOffset;
   };
 
-  const parallaxOffset = isVisible ? calculateParallaxOffset() : 0; // Applique l'effet uniquement si visible
-  const spanOffset = isVisible ? calculateSpanOffset() : 200; // Applique l'effet uniquement si visible
+  const parallaxOffset = isVisible ? calculateParallaxOffset() : 0;
+  const spanOffset = isVisible ? calculateSpanOffset() : isXL ? 400 : isMd ? 350 : 220;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        setIsVisible(entry.isIntersecting); // Met à jour la visibilité
+        setIsVisible(entry.isIntersecting);
       },
-      { threshold: 0 } // Déclenche lorsque la carte est visible
+      { threshold: 0 }
     );
 
     if (cardRef.current) {
       observer.observe(cardRef.current);
     }
 
+    // Gestion du resize pour XL
+    const handleResize = () => {
+      setIsXL(window.innerWidth >= 1280); // 1280px = xl en Tailwind
+      setIsMd(window.innerWidth >= 768 && window.innerWidth < 1280); // 768px = md en Tailwind
+    };
+    handleResize();
+    window.addEventListener("resize", handleResize);
+
     return () => {
       if (cardRef.current) {
         observer.unobserve(cardRef.current);
       }
+      window.removeEventListener("resize", handleResize);
     };
   }, []);
 
@@ -69,7 +80,7 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
     >
       {/* Span dynamique */}
       <span
-        className="absolute font-montserrat text-3xl font-bold text-white border-2 mb-2 w-14 h-14 hidden  xl:flex items-center justify-center "
+        className="absolute font-montserrat text-3xl font-bold text-white border-2 mb-2 w-14 h-14 flex items-center justify-center "
         style={{
           transform: `translateX(${spanOffset}px)`, // Le span suit le défilement horizontal dans la direction opposée
           transition: "transform 0.1s linear", // Transition fluide pour le span
