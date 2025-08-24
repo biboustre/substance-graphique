@@ -230,7 +230,7 @@ function NosEchanges() {
           >
             <Btn
               href="/PDF/Processus.pdf"
-              className="px-4 pb-3 p-2 border-2 absolute right-1/2 transform translate-x-1/2 z-20 cursor-pointer text-center text-white  text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
+              className="px-4 pb-2 p-2 border-2 absolute right-1/2 transform translate-x-1/2 z-20 cursor-pointer text-center text-white font-montserrat text-xl font-bold rounded-full w-40 mt-10 2xl:mt-20 hover:bg-white hover:text-black"
             >
               Download
             </Btn>
