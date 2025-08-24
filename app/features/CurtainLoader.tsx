@@ -19,7 +19,7 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
       showTimeout = setTimeout(() => {
         setShowLoading(true);
         // Le cache exactement 1 seconde après son apparition
-        hideTimeout = setTimeout(() => setShowLoading(false), 1400);
+        hideTimeout = setTimeout(() => setShowLoading(false), 900);
       }, 700);
     } else {
       // Si le rideau se ferme avant la fin de la seconde, on cache tout de suite
