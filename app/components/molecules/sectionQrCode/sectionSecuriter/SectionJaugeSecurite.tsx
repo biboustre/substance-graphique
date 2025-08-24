@@ -63,7 +63,7 @@
 
 import Image from "next/image";
 import datas from "../../../../data/datas";
-import JaugeSecurite from "@/app/components/atoms/JaugeSecurite";
+import JaugeSecurite from "@/app/components/atoms/JaugeSecuriteQrCode";
 import { motion } from "framer-motion";
 
 function SectionJaugeSecurite() {

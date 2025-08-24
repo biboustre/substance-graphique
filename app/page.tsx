@@ -4,7 +4,6 @@
 import React from "react";
 import datas from "./data/datas";
 // Composants internes
-// import SectionBannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionBannerNative";
 import BannerMain from "./components/molecules/banner/BannerMain";
 import SectionCitation from "./components/molecules/sectionsNative/SectionCitation";
 import ComportementSubstance from "./components/molecules/sectionsNative/ComportementSubstance";
@@ -12,9 +11,7 @@ import RetourExperiences from "./components/molecules/sectionsNative/RetourExper
 import ReferencesSection from "./components/molecules/sectionsNative/ReferencesSection";
 import PotentielProjet from "./components/molecules/sectionsNative/PotentielProjetNative";
 import ScrollingText from "./features/ScrollingText";
-import data from "@/app/data/datas";
-import BannerNative from "./components/molecules/sectionsNative/Baniere-nativ-2";
-import Header from "./layout/header/Header";
+import BannerNative from "./components/molecules/sectionsNative/sectionBannerNative/SectionsBannersNative";
 
 const getClassNames = (index: number) => {
   return {
@@ -25,10 +22,14 @@ const getClassNames = (index: number) => {
         : index === 4
         ? "h-full items-end -mb-36 sm:-mb-52 md:-mb-0 md:mt-56 2xl:-mb-72"
         : "",
-    
-    classNameContainertxtImg: index === 3 || index === 4 ? "md:h-full" : index === 0 || index === 1 || index === 5 ? "pb-10 md:pb-0" : "",
+
+    classNameContainertxtImg:
+      index === 3 || index === 4
+        ? "md:h-full"
+        : index === 0 || index === 1 || index === 5
+        ? "pb-10 md:pb-0"
+        : "",
     classNameContainerText: index === 4 ? "" : "",
-    // className: index === 4 ? "h-[90vh]" : "",
   };
 };
 
@@ -40,27 +41,8 @@ const Home: React.FC = () => {
         text={datas.home.banner.text}
         videoSrc={datas.home.banner.videoSrc}
       />
-      {/* {datas.home.bannerSectionNative.map((banner, index) => {
-        const classNames = getClassNames(index); // Récupère les classes conditionnelles pour cet index
-        return (
-          <SectionBannerNative
-            key={banner.id}
-            bgSrcDesktop={banner.bgSrcDesktop}
-            bgSrcMobile={banner.bgSrcMobile}
-            imgSrc={banner.imgSrc}
-            title={banner.title}
-            subtitle={banner.subtitle}
-            text={banner.text}
-            href={banner.href}
-            {...classNames}
-          />
-        );
-      })} */}
-
-      <Header />
-
       <section className=" grid grid-cols-1 2xl:w-[100vw] bg-slate-600">
-        {data.home.bannerSectionNative.map((card, index) => {
+        {datas.home.bannerSectionNative.map((card, index) => {
           const classNames = getClassNames(index);
           return (
             <BannerNative
@@ -79,8 +61,6 @@ const Home: React.FC = () => {
           );
         })}
       </section>
-
-
 
       <ScrollingText
         text="- le laboratoire créatif substance graphique"

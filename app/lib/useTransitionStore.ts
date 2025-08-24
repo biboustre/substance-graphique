@@ -11,8 +11,8 @@ export const useTransitionStore = create<TransitionStore>((set) => ({
   showCurtain: (callback) => {
     set({ isVisible: true });
     setTimeout(() => {
-      callback(); // Changement de route ici
-    }, 2000); // même durée que ton animation d'entrée
+      callback(); // Changement de route
+    }, 2000); // même durée que l'animation d'entrée
   },
   hideCurtain: () => set({ isVisible: false }),
 }));

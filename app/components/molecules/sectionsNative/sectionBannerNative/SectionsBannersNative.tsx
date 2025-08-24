@@ -3,8 +3,8 @@
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import TextSectionsNative from "./sectionBannerNative/TextSectionsNative";
-import ImageSectionNative from "./sectionBannerNative/ImageSectionNative";
+import TextSectionsNative from "./TextSectionsNative";
+import ImageSectionNative from "./ImageSectionNative";
 
 interface CardsPortfolioEchantillionProps {
   bgSrcDesktop: string;
