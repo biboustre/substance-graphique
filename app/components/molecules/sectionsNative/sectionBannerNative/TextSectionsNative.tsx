@@ -37,7 +37,7 @@ const TextSectionsNative: React.FC<NativeSectionTextProps> = ({
         <section className="mt-auto md:mt-0 flex justify-center md:justify-start">
           <AnimatedLink
             href={href}
-            className={`px-4 py-3 border-2 rounded-full hover:scale-95 hover:bg-white duration-300 hover:text-black text-center font-montserrat text-white text-xl font-semibold w-40 mt-10 2xl:mt-20 `}
+            className={`px-4 py-3 border-2 rounded-full hover:scale-95 hover:bg-white duration-300 hover:text-black text-center font-montserrat text-white text-xl font-bold w-40 mt-10 2xl:mt-20 `}
           >
             <span>Voir plus</span>
           </AnimatedLink>

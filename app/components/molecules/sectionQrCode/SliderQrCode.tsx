@@ -277,7 +277,7 @@ function SliderQrCode() {
                       width={50}
                       height={50}
                       className={`mx-auto h-[45px] w-[45px] ${
-                        [2, 6, 8].includes(index) ? "w-[60px] 2xl:w-[70px]" : ""
+                        [2, 6, 8].includes(index) ? "w-[70px] 2xl:w-[70px]" : index === 4 ? "h-[50px] " : ""
                       }`}
                       loading="lazy"
                     />
