@@ -633,7 +633,7 @@ const dataTextes = {
   },
   qrCode: {
     banner: {
-      title: "QR CODE",
+      title: "QR CODES",
       bgSrc: "/images/QR/banniere qr.webp",
       bgSrcMobile:
         "/images/New-images-&-mobile/bannieres-mobile/baniere-mobile-QR.webp",

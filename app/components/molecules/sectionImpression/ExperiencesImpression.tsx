@@ -73,7 +73,7 @@ function ExperiencesImpression() {
           key={index}
           number={Number(info.number)}
           text={info.text}
-          index={index} // Passer l'index pour le texte "ans"
+          index={index} // passe l'index pour le texte "ans"
         />
       ))}
     </section>

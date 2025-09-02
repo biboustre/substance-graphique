@@ -30,7 +30,7 @@ const ScrollToTopButton: React.FC<ScrollToTopButtonProps> = ({ className, isFoot
         width={64}
         height={64}
         className="md:mr-2 w-[64px] h-[70px]"
-        style={{ width: "auto", height: "auto" }} // Maintient le ratio d'aspect
+        style={{ width: "auto", height: "auto" }} 
         loading="lazy"
         quality={100}
       />

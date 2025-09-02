@@ -15,14 +15,11 @@ export default function CurtainLoader({ show, onClose }: CurtainLoaderProps) {
     let showTimeout: NodeJS.Timeout;
     let hideTimeout: NodeJS.Timeout;
     if (show) {
-      // Affiche le logo après l'ouverture du rideau (700ms)
       showTimeout = setTimeout(() => {
         setShowLoading(true);
-        // Le cache exactement 1 seconde après son apparition
         hideTimeout = setTimeout(() => setShowLoading(false), 1100);
       }, 700);
     } else {
-      // Si le rideau se ferme avant la fin de la seconde, on cache tout de suite
       setShowLoading(false);
     }
     return () => {

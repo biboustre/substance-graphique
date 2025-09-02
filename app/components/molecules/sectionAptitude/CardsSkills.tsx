@@ -54,8 +54,8 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
 
     // Gestion du resize pour XL
     const handleResize = () => {
-      setIsXL(window.innerWidth >= 1280); // 1280px = xl en Tailwind
-      setIsMd(window.innerWidth >= 768 && window.innerWidth < 1280); // 768px = md en Tailwind
+      setIsXL(window.innerWidth >= 1280);
+      setIsMd(window.innerWidth >= 768 && window.innerWidth < 1280);
     };
     handleResize();
     window.addEventListener("resize", handleResize);
@@ -74,16 +74,16 @@ const CardsSkills: React.FC<CardsSkillsProps> = ({
       className="relative flex items-end h-[350px] w-[280px] md:w-[400px] md:h-[450px] xl:w-[450px] xl:h-[500px] 2xl:w-[600px] 2xl:h-[700px] bg-[length:110%_100%] 2xl:bg-[length:120%_100%]"
       style={{
         backgroundImage: `url(${bgSrc})`,
-        backgroundPosition: `${parallaxOffset}px center`, // L'image suit le défilement horizontal
-        transition: "background-position 0.2s linear", // Transition fluide pour l'image
+        backgroundPosition: `${parallaxOffset}px center`, 
+        transition: "background-position 0.2s linear", 
       }}
     >
       {/* Span dynamique */}
       <span
         className="absolute font-montserrat text-3xl font-bold text-white border-2 mb-2 w-14 h-14 flex items-center justify-center "
         style={{
-          transform: `translateX(${spanOffset}px)`, // Le span suit le défilement horizontal dans la direction opposée
-          transition: "transform 0.1s linear", // Transition fluide pour le span
+          transform: `translateX(${spanOffset}px)`, 
+          transition: "transform 0.1s linear", 
         }}
       >
         {number}

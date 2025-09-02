@@ -40,16 +40,15 @@ const BannerMain: React.FC<BannerMainProps> = ({
   classNameContainer = "",
 }) => {
   const pathname = usePathname();
-  const isNative = pathname === "/"; // Vérification si le chemin est "/native"
+  const isNative = pathname === "/"; 
   const sectionRef = useRef<HTMLDivElement>(null);
 
-  // Utilisation de Framer Motion pour suivre le défilement
+
   const { scrollYProgress } = useScroll({
     target: sectionRef, // Suivre le défilement de cette section
-    offset: ["start end", "end start"], // Début et fin de l'animation
+    offset: ["start end", "end start"], 
   });
 
-  // Transformer la progression du défilement en mouvement horizontal
   const xTransform = useTransform(scrollYProgress, [0, 1], ["100%", "-100%"]);
 
   useEffect(() => {
@@ -104,7 +103,7 @@ const BannerMain: React.FC<BannerMainProps> = ({
       {/* Texte défilant en arrière-plan */}
       <motion.p
         className="absolute top-[25%] left-64 w-full text-center z-0 text-[200px] color-text-defilant  font-bigNoodle tracking-wide uppercase text-white opacity-10 whitespace-nowrap sm:text-[250px]"
-        style={{ x: xTransform }} // L'animation suit le défilement
+        style={{ x: xTransform }} 
       >
         {textDefilant}
       </motion.p>

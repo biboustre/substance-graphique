@@ -16,36 +16,3 @@ function loading() {
 }
 
 export default loading;
-
-// import Image from "next/image";
-// import React from "react";
-// import { motion } from "framer-motion";
-
-// function Loading() {
-//   return (
-//     <motion.figure
-//       initial={{ opacity: 0, y: 120 }}
-//       animate={{
-//         opacity: [0, 1, 1],
-//         y: [120, 40, 0],
-//         transition: {
-//           duration: 1,
-//           ease: [0.16, 1, 0.3, 1],
-//           opacity: { duration: 1, ease: "linear" },
-//         },
-//       }}
-//       className="fixed top-0 left-0 w-full h-screen z-90 flex justify-center items-center bg-black"
-//       style={{ willChange: "opacity, transform" }}
-//     >
-//       <Image
-//         src="/images/logo/logo.webp"
-//         alt="loading"
-//         width={100}
-//         height={100}
-//         className="opacity-pulse"
-//       />
-//     </motion.figure>
-//   );
-// }
-
-// export default Loading;

@@ -13,14 +13,14 @@ interface CardsPortfolioEchantillionProps {
   alt?: string;
   title: string;
   text?: string;
-  className?: string; // Ajout de la prop className pour la personnalisation
+  className?: string; 
   subtitle?: string;
   href?: string;
-  classNameContainerText?: string; // Ajout de la prop pour le style du conteneur de texte
-  classNameImg?: string; // Ajout de la prop pour le style de l'image
-  classNameContainerFigure?: string; // Ajout de la prop pour le style du conteneur de la figure
-  classNameFigure?: string; // Ajout de la prop pour le style de la figure
-  classNameContainertxtImg?: string; // Ajout de la prop pour le style du conteneur texte/image
+  classNameContainerText?: string; 
+  classNameImg?: string; 
+  classNameContainerFigure?: string; 
+  classNameFigure?: string; 
+  classNameContainertxtImg?: string; 
 }
 
 function BannerNative({
@@ -33,15 +33,15 @@ function BannerNative({
   subtitle = "",
   text = "",
   href = "",
-  classNameContainerText = "", // Valeur par défaut pour classNameContainerText
-  classNameImg = "", // Valeur par défaut pour classNameImg
-  classNameContainerFigure = "", // Valeur par défaut pour classNameContainerFigure
-  classNameFigure = "", // Valeur par défaut pour classNameFigure
-  classNameContainertxtImg = "", // Valeur par défaut pour classNameContainertxtImg
+  classNameContainerText = "", 
+  classNameImg = "", 
+  classNameContainerFigure = "", 
+  classNameFigure = "", 
+  classNameContainertxtImg = "", 
 }: CardsPortfolioEchantillionProps) {
   // Ref pour la carte
   const cardRef = useRef<HTMLDivElement>(null);
-  const [bgSrc, setBgSrc] = useState(bgSrcDesktop); // valeur par défaut
+  const [bgSrc, setBgSrc] = useState(bgSrcDesktop); 
 
   useEffect(() => {
     const handleResize = () => {
@@ -62,7 +62,7 @@ function BannerNative({
     offset: ["start end", "end start"],
   });
 
-  // L'image bouge plus vite que la carte (parallax)
+  // l'image bouge plus vite que la carte (parallax)
   // Ajuste les valeurs pour l'intensité de l'effet
   const imageY = useTransform(scrollYProgress, [0, 1], ["-130px", "130px"]);
 
