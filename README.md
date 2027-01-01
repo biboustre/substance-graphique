@@ -8,8 +8,8 @@ Technologies utilisées
 
 Versions résolues dans package-lock.json :
 
-- Next.js 15.1.5 avec l’App Router.
-- React et React DOM 19.0.0.
+- Next.js 15.5.31 avec l’App Router.
+- React et React DOM 19.0.9.
 - TypeScript 5.7.3 avec le mode strict activé.
 - Tailwind CSS 3.4.17.
 - Framer Motion 12.0.0.
@@ -17,7 +17,7 @@ Versions résolues dans package-lock.json :
 - React Slick 0.30.3 pour les carrousels.
 - React Fast Marquee 1.6.5 pour les bandeaux défilants.
 - React Intersection Observer 9.16.0 pour la détection des éléments visibles.
-- ESLint 9.18.0 avec la configuration Next.js.
+- ESLint 9.18.0 et eslint-config-next 15.5.31.
 
 Le dépôt utilise npm et un fichier package-lock.json pour verrouiller les dépendances.
 
